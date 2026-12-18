@@ -1,0 +1,16 @@
+Package: doez-cbs
+Version: 1.1.0
+Section: web
+Priority: optional
+Architecture: amd64
+Provides: kora-cbs
+Replaces: kora-cbs
+Maintainer: DOEZ Core Banking Team <admin@doez.io>
+Depends: python3 (>= 3.10), python3-pip, python3-venv, postgresql (>= 12) | postgresql, postgresql-client, nginx, openssl, curl, sudo, systemd
+Homepage: https://github.com/doez-cbs
+Description: DOEZ Core Banking System (CBS)
+ DOEZ CBS is an enterprise-grade Core Banking System providing
+ multi-currency accounts, real-time Chart of Accounts (COA) General Ledger,
+ teller shift and till cash balancing, loan underwriting and disbursements,
+ savings products, customer KYC onboarding, double-entry accounting,
+ and automated maker-checker dual-control governance.

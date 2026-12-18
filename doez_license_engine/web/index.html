@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doez License Authority Engine · Sovereign KMS (Port 8005)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dark-theme">
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Top Navigation Header -->
+    <header class="top-header">
+        <div class="header-left">
+            <div class="logo-box">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-glow"></span>
+            </div>
+            <div class="brand-info">
+                <div class="brand-title-row">
+                    <h1 class="brand-title">DOEZ LICENSE AUTHORITY</h1>
+                    <span class="badge badge-port">PORT 8005</span>
+                    <span class="badge badge-secure">ISOLATED KMS</span>
+                </div>
+                <p class="brand-subtitle">Sovereign Key Management & Cryptographic License Minting Engine</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <!-- Port 8005 Engine Status Pill -->
+            <div id="engine-status-pill" class="status-pill status-loading">
+                <span class="status-dot"></span>
+                <span id="engine-status-text">CONNECTING...</span>
+            </div>
+
+            <!-- Authority Key Config Button -->
+            <button id="btn-toggle-key-modal" class="btn btn-outline btn-sm">
+                <span>🔑</span>
+                <span id="key-status-label">Master Key</span>
+            </button>
+
+            <!-- CBS System Link -->
+            <a href="http://localhost:5173/licensing" target="_blank" rel="noopener noreferrer" class="btn btn-cbs btn-sm" title="Open Core Banking System UI on Port 5173">
+                <span>🏛️ CBS Client</span>
+                <span class="external-icon">↗</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Navigation Bar -->
+    <nav class="sub-nav">
+        <div class="nav-tabs">
+            <button class="nav-tab active" data-tab="mint">
+                <span class="tab-icon">⚡</span>
+                <span class="tab-label">Mint License Studio</span>
+            </button>
+            <button class="nav-tab" data-tab="audit">
+                <span class="tab-icon">🔍</span>
+                <span class="tab-label">Token Audit & Verification</span>
+            </button>
+            <button class="nav-tab" data-tab="telemetry">
+                <span class="tab-icon">📊</span>
+                <span class="tab-label">Engine Telemetry & Security Matrix</span>
+            </button>
+        </div>
+
+        <div class="nav-info">
+            <span class="tech-tag">HMAC-SHA256</span>
+            <span class="tech-tag">Armored Base64</span>
+            <span class="tech-tag">Hardware Binding</span>
+        </div>
+    </nav>
+
+    <!-- App Body Content -->
+    <main class="app-main">
+        <!-- ========================================================= -->
+        <!-- TAB 1: MINT LICENSE STUDIO                                -->
+        <!-- ========================================================= -->
+        <section id="tab-mint" class="tab-pane active">
+            <!-- Quick Preset Toolbar -->
+            <div class="preset-card card">
+                <div class="preset-header">
+                    <span class="preset-title">⚡ Banking Tier Presets:</span>
+                    <span class="preset-desc">Instantly populate regulatory quotas, capacity, and valid duration</span>
+                </div>
+                <div class="preset-buttons">
+                    <button type="button" class="preset-btn" data-preset="ENTERPRISE_TIER1">
+                        <span class="preset-icon">🏛️</span>
+                        <div class="preset-texts">
+                            <span class="preset-name">Commercial Bank (Tier 1)</span>
+                            <span class="preset-sub">50 Branches · 500 Staff · 250k Accounts</span>
+                        </div>
+                    </button>
+                    <button type="button" class="preset-btn" data-preset="SACCO_TIER2">
+                        <span class="preset-icon">🤝</span>
+                        <div class="preset-texts">
+                            <span class="preset-name">SACCO / MFI (Tier 2)</span>
+                            <span class="preset-sub">15 Branches · 60 Staff · 50k Accounts</span>
+                        </div>
+                    </button>
+                    <button type="button" class="preset-btn" data-preset="TRIAL_30">
+                        <span class="preset-icon">⏱️</span>
+                        <div class="preset-texts">
+                            <span class="preset-name">30-Day Evaluation</span>
+                            <span class="preset-sub">3 Branches · 15 Staff · Full Modules</span>
+                        </div>
+                    </button>
+                    <button type="button" class="preset-btn" data-preset="PERPETUAL">
+                        <span class="preset-icon">♾️</span>
+                        <div class="preset-texts">
+                            <span class="preset-name">Perpetual Lifetime</span>
+                            <span class="preset-sub">No Expiry · Unlimited Capacity</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Two-Column Studio Layout -->
+            <div class="studio-grid">
+                <!-- Left: Minting Form -->
+                <div class="card form-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">License Specifications</h2>
+                            <p class="card-desc">Configure cryptographic claims and hardware restrictions for the target node.</p>
+                        </div>
+                        <span class="badge badge-accent">Port 8005 Minting</span>
+                    </div>
+
+                    <form id="mint-form" class="studio-form">
+                        <!-- Institution Identity -->
+                        <div class="form-group">
+                            <label for="inst-name" class="form-label required">Institution Legal Name</label>
+                            <input type="text" id="inst-name" class="form-input" placeholder="e.g. Bank of Kigali / Doez Microfinance Ltd" required value="Doez Commercial Bank">
+                        </div>
+
+                        <!-- Grid: Type, Tier, Environment -->
+                        <div class="form-row form-row-3">
+                            <div class="form-group">
+                                <label for="license-type" class="form-label">License Type</label>
+                                <select id="license-type" class="form-select">
+                                    <option value="ENTERPRISE" selected>ENTERPRISE (Full Suite)</option>
+                                    <option value="STANDARD">STANDARD</option>
+                                    <option value="TRIAL">TRIAL (Evaluation)</option>
+                                    <option value="PERPETUAL">PERPETUAL (Lifetime)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="license-tier" class="form-label">Regulatory Tier</label>
+                                <select id="license-tier" class="form-select">
+                                    <option value="TIER_1" selected>TIER 1 (Commercial Banks)</option>
+                                    <option value="TIER_2">TIER 2 (SACCO / Microfinance)</option>
+                                    <option value="TIER_3">TIER 3 (Community Lending)</option>
+                                    <option value="TIER_4">TIER 4 (Fintech / Payment)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="license-env" class="form-label">Environment</label>
+                                <select id="license-env" class="form-select">
+                                    <option value="PRODUCTION" selected>PRODUCTION</option>
+                                    <option value="UAT">UAT / Staging</option>
+                                    <option value="PILOT">PILOT</option>
+                                    <option value="DEVELOPMENT">DEVELOPMENT</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Validity & Perpetual Controls -->
+                        <div class="form-row form-row-2">
+                            <div class="form-group">
+                                <div class="label-row">
+                                    <label for="valid-until" class="form-label">Expiration Date</label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" id="is-perpetual">
+                                        <span>Perpetual (No Expiry)</span>
+                                    </label>
+                                </div>
+                                <input type="date" id="valid-until" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="grace-period" class="form-label">Grace Period (Days)</label>
+                                <input type="number" id="grace-period" class="form-input" value="30" min="0" max="90">
+                            </div>
+                        </div>
+
+                        <!-- Hardware Node Binding -->
+                        <div class="form-group">
+                            <div class="label-row">
+                                <label for="hw-fingerprint" class="form-label">Hardware Node Binding Lock (SHA-256)</label>
+                                <button type="button" id="btn-autofill-hw" class="link-btn">
+                                    <span>🔍 Auto-detect Current Node</span>
+                                </button>
+                            </div>
+                            <input type="text" id="hw-fingerprint" class="form-input font-mono" placeholder="Optional: SHA-256 host hardware fingerprint (Leave blank for portable / multi-node)">
+                            <span class="field-hint">When provided, the CBS node will verify this exact SHA-256 machine signature before operating.</span>
+                        </div>
+
+                        <!-- Capacity Controls -->
+                        <div class="form-section-title">
+                            <span>Regulatory Quota & Scale Limits</span>
+                        </div>
+
+                        <div class="form-row form-row-4">
+                            <div class="form-group">
+                                <label for="max-branches" class="form-label">Max Branches</label>
+                                <input type="number" id="max-branches" class="form-input" value="50" min="1">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="max-users" class="form-label">Max Staff Users</label>
+                                <input type="number" id="max-users" class="form-input" value="500" min="1">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="max-accounts" class="form-label">Max Accounts</label>
+                                <input type="number" id="max-accounts" class="form-input" value="250000" min="1">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="max-clients" class="form-label">Max Clients</label>
+                                <input type="number" id="max-clients" class="form-input" value="100000" min="1">
+                            </div>
+                        </div>
+
+                        <!-- Modules Section -->
+                        <div class="form-section-title">
+                            <div class="label-row">
+                                <span>Authorized Core Banking Modules (<span id="modules-selected-count">21</span>/21)</span>
+                                <div class="module-actions">
+                                    <button type="button" id="btn-select-all-modules" class="link-btn">Select All</button>
+                                    <span class="dot-separator">•</span>
+                                    <button type="button" id="btn-clear-modules" class="link-btn text-muted">Clear All</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Module Categories Filter -->
+                        <div class="module-category-filter">
+                            <button type="button" class="filter-chip active" data-cat="ALL">All (21)</button>
+                            <button type="button" class="filter-chip" data-cat="Core Operations">Core Operations (5)</button>
+                            <button type="button" class="filter-chip" data-cat="Credit & Risk">Credit & Risk (3)</button>
+                            <button type="button" class="filter-chip" data-cat="Accounting & Treasury">Accounting & Treasury (4)</button>
+                            <button type="button" class="filter-chip" data-cat="Security & Governance">Security & Governance (9)</button>
+                        </div>
+
+                        <div id="module-grid" class="module-grid">
+                            <!-- Populated dynamically by app.js -->
+                        </div>
+
+                        <!-- Submit Action -->
+                        <div class="form-actions">
+                            <button type="submit" id="btn-generate-license" class="btn btn-primary btn-lg">
+                                <span class="btn-icon">⚡</span>
+                                <span>Sign & Issue Cryptographic License</span>
+                                <span class="btn-spinner"></span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right: Generated Output & Certificate Preview -->
+                <div class="card result-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Issued Certificate Package</h2>
+                            <p class="card-desc">Cryptographically signed output ready for distribution to CBS on Port 8000.</p>
+                        </div>
+                        <span id="output-badge" class="badge badge-inactive">Awaiting Issuance</span>
+                    </div>
+
+                    <!-- Placeholder state when nothing generated yet -->
+                    <div id="result-placeholder" class="result-placeholder">
+                        <div class="placeholder-icon">🔏</div>
+                        <h3>No License Issued Yet</h3>
+                        <p>Fill out the specifications on the left and click <strong>"Sign & Issue Cryptographic License"</strong> to mint a new armored .lic package.</p>
+                        <div class="placeholder-callout">
+                            <span class="callout-icon">💡</span>
+                            <span>The generated token contains HMAC-SHA256 encrypted signatures that can be activated immediately inside Doez CBS.</span>
+                        </div>
+                    </div>
+
+                    <!-- Populated Result View -->
+                    <div id="result-container" class="result-container hidden">
+                        <!-- Key Metadata Ribbon -->
+                        <div class="cert-summary-ribbon">
+                            <div class="cert-meta-item">
+                                <span class="meta-label">Serial Number</span>
+                                <span id="res-serial" class="meta-value font-mono">-</span>
+                            </div>
+                            <div class="cert-meta-item">
+                                <span class="meta-label">License Key</span>
+                                <span id="res-key" class="meta-value font-mono">-</span>
+                            </div>
+                            <div class="cert-meta-item">
+                                <span class="meta-label">Status</span>
+                                <span class="badge badge-valid">SIGNED & ACTIVE</span>
+                            </div>
+                        </div>
+
+                        <!-- Raw Armored Token Box -->
+                        <div class="token-box-wrapper">
+                            <div class="token-box-header">
+                                <span class="token-box-title">Armored Base64 License Token (.lic)</span>
+                                <span id="token-size-bytes" class="token-size font-mono">0 bytes</span>
+                            </div>
+                            <pre id="res-token" class="token-box font-mono" tabindex="0"></pre>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="result-actions">
+                            <button type="button" id="btn-copy-token" class="btn btn-secondary">
+                                <span>📋</span>
+                                <span>Copy Token</span>
+                            </button>
+                            <button type="button" id="btn-download-lic" class="btn btn-secondary">
+                                <span>📥</span>
+                                <span>Download .lic File</span>
+                            </button>
+                            <button type="button" id="btn-verify-issued" class="btn btn-outline">
+                                <span>🔍</span>
+                                <span>Audit in Verifier</span>
+                            </button>
+                        </div>
+
+                        <!-- Decoded Claims Inspection Tab -->
+                        <div class="claims-preview">
+                            <div class="claims-header">
+                                <span class="claims-title">Decoded Payload Claims</span>
+                                <span class="badge badge-subtle">Algorithm: HMAC-SHA256</span>
+                            </div>
+                            <div class="claims-grid">
+                                <div class="claim-item">
+                                    <span class="claim-label">Institution:</span>
+                                    <span id="claim-inst" class="claim-val">-</span>
+                                </div>
+                                <div class="claim-item">
+                                    <span class="claim-label">Tier / Type:</span>
+                                    <span id="claim-tier" class="claim-val">-</span>
+                                </div>
+                                <div class="claim-item">
+                                    <span class="claim-label">Environment:</span>
+                                    <span id="claim-env" class="claim-val">-</span>
+                                </div>
+                                <div class="claim-item">
+                                    <span class="claim-label">Expiration:</span>
+                                    <span id="claim-expiry" class="claim-val">-</span>
+                                </div>
+                                <div class="claim-item">
+                                    <span class="claim-label">Node Lock:</span>
+                                    <span id="claim-hw" class="claim-val font-mono">-</span>
+                                </div>
+                                <div class="claim-item">
+                                    <span class="claim-label">Active Modules:</span>
+                                    <span id="claim-modules" class="claim-val">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 2: TOKEN AUDIT & VERIFICATION                         -->
+        <!-- ========================================================= -->
+        <section id="tab-audit" class="tab-pane">
+            <div class="audit-grid">
+                <!-- Verifier Input Box -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Token Verification Lab</h2>
+                            <p class="card-desc">Paste an armored Base64 token or upload a .lic file to cryptographically verify its signature.</p>
+                        </div>
+                        <span class="badge badge-accent">Authority Audit</span>
+                    </div>
+
+                    <div class="audit-input-section">
+                        <!-- Dropzone for .lic file -->
+                        <div id="dropzone" class="dropzone">
+                            <span class="dropzone-icon">📁</span>
+                            <span class="dropzone-text">Drag & drop your <strong>.lic</strong> license file here</span>
+                            <span class="dropzone-sub">or click to browse from your workstation</span>
+                            <input type="file" id="file-upload" accept=".lic,.txt,.json" class="file-input-hidden">
+                        </div>
+
+                        <!-- Manual Token Paste -->
+                        <div class="form-group mt-4">
+                            <label for="audit-token-input" class="form-label">Or Paste Armored Token Directly</label>
+                            <textarea id="audit-token-input" class="form-textarea font-mono" rows="5" placeholder="eyJhbGciOiAiSE1BQy1TSEEyNTYi..."></textarea>
+                        </div>
+
+                        <div class="form-actions mt-4">
+                            <button type="button" id="btn-run-audit" class="btn btn-primary btn-lg">
+                                <span>🔍</span>
+                                <span>Audit & Inspect Token Signature</span>
+                                <span class="btn-spinner"></span>
+                            </button>
+                            <button type="button" id="btn-clear-audit" class="btn btn-outline">
+                                <span>Clear</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Verifier Output Box -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Cryptographic Audit Result</h2>
+                            <p class="card-desc">Real-time signature authenticity, expiration state, and tamper-resistance telemetry.</p>
+                        </div>
+                        <span id="audit-badge" class="badge badge-inactive">No Token Tested</span>
+                    </div>
+
+                    <!-- Placeholder -->
+                    <div id="audit-placeholder" class="result-placeholder">
+                        <div class="placeholder-icon">🛡️</div>
+                        <h3>No Audit Carried Out</h3>
+                        <p>Upload or paste a license certificate to audit HMAC-SHA256 signature validity, hardware binding, and regulatory quotas.</p>
+                    </div>
+
+                    <!-- Audit Details View -->
+                    <div id="audit-results" class="audit-results hidden">
+                        <!-- Verification Status Banner -->
+                        <div id="audit-status-banner" class="status-banner banner-valid">
+                            <span id="audit-status-icon" class="banner-icon">✓</span>
+                            <div>
+                                <h3 id="audit-status-title" class="banner-title">Cryptographic Signature Valid</h3>
+                                <p id="audit-status-desc" class="banner-desc">Token matches Master Authority HMAC-SHA256 signing secret key.</p>
+                            </div>
+                        </div>
+
+                        <!-- Audit Key Parameters Matrix -->
+                        <div class="audit-table-wrap">
+                            <table class="audit-table">
+                                <tbody>
+                                    <tr>
+                                        <td class="td-label">Algorithm:</td>
+                                        <td class="td-val font-mono"><span class="badge badge-accent">HMAC-SHA256</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Institution:</td>
+                                        <td id="aud-inst" class="td-val font-bold">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Serial Number:</td>
+                                        <td id="aud-serial" class="td-val font-mono">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">License Key:</td>
+                                        <td id="aud-key" class="td-val font-mono">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Tier / Type:</td>
+                                        <td id="aud-tier" class="td-val">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Expiration Status:</td>
+                                        <td id="aud-expiry" class="td-val">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Hardware Lock:</td>
+                                        <td id="aud-hw" class="td-val font-mono">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Module Bundle:</td>
+                                        <td id="aud-modules" class="td-val">-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="td-label">Signature Hash:</td>
+                                        <td id="aud-sig" class="td-val font-mono text-break">-</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 3: ENGINE TELEMETRY & SECURITY MATRIX                 -->
+        <!-- ========================================================= -->
+        <section id="tab-telemetry" class="tab-pane">
+            <div class="telemetry-grid">
+                <!-- Security Boundary Matrix Card -->
+                <div class="card full-width">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Strict Multi-Port Defense-in-Depth Architecture</h2>
+                            <p class="card-desc">Complete separation of concerns between operational banking and sovereign license issuance.</p>
+                        </div>
+                        <span class="badge badge-secure">Hardened Architecture</span>
+                    </div>
+
+                    <div class="arch-matrix-grid">
+                        <div class="arch-box arch-authority">
+                            <div class="arch-badge">PORT 8005</div>
+                            <div class="arch-icon">🛡️</div>
+                            <h3 class="arch-title">License Authority Engine</h3>
+                            <span class="arch-tag">Standalone Sovereign KMS</span>
+                            <ul class="arch-list">
+                                <li><strong>Minting Capability:</strong> Master Authority HMAC-SHA256 seeds.</li>
+                                <li><strong>Security Boundary:</strong> Isolated process & port.</li>
+                                <li><strong>Access Control:</strong> X-License-Authority-Key required.</li>
+                                <li><strong>Project Location:</strong> <code class="font-mono">doez_license_engine</code></li>
+                            </ul>
+                        </div>
+
+                        <div class="arch-box arch-cbs">
+                            <div class="arch-badge">PORT 8000</div>
+                            <div class="arch-icon">🏛️</div>
+                            <h3 class="arch-title">Core Banking System (CBS)</h3>
+                            <span class="arch-tag">Operational Banking Node</span>
+                            <ul class="arch-list">
+                                <li><strong>Minting Disabled:</strong> Prohibited from minting licenses (Returns 403 Forbidden).</li>
+                                <li><strong>Verification Only:</strong> Verifies incoming .lic packages.</li>
+                                <li><strong>Hardware Enforcement:</strong> Binds node CPU & MAC address.</li>
+                                <li><strong>Project Location:</strong> <code class="font-mono">Doez_CBS/backend</code></li>
+                            </ul>
+                        </div>
+
+                        <div class="arch-box arch-frontend">
+                            <div class="arch-badge">PORT 5173</div>
+                            <div class="arch-icon">💻</div>
+                            <h3 class="arch-title">Dedicated CBS Frontend</h3>
+                            <span class="arch-tag">Core Banking Web Client</span>
+                            <ul class="arch-list">
+                                <li><strong>Isolated UI:</strong> Contains zero generator forms.</li>
+                                <li><strong>Appliance Client:</strong> Displays node health and activation.</li>
+                                <li><strong>Tenant Switching:</strong> Multi-institution support.</li>
+                                <li><strong>Project Location:</strong> <code class="font-mono">Doez_CBS/frontend/doez</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engine Diagnostics & Telemetry Card -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Host Cryptographic Telemetry</h2>
+                        <span class="badge badge-accent">Host System</span>
+                    </div>
+
+                    <div class="telemetry-list">
+                        <div class="telem-row">
+                            <span class="telem-label">Host Node Fingerprint:</span>
+                            <span id="telem-hw-fingerprint" class="telem-val font-mono">-</span>
+                        </div>
+                        <div class="telem-row">
+                            <span class="telem-label">Signing Cipher:</span>
+                            <span class="telem-val font-mono">HMAC-SHA256 (64 hex digest)</span>
+                        </div>
+                        <div class="telem-row">
+                            <span class="telem-label">Authority Engine Port:</span>
+                            <span class="telem-val font-mono">TCP :8005</span>
+                        </div>
+                        <div class="telem-row">
+                            <span class="telem-label">Target Appliance OS:</span>
+                            <span class="telem-val">Debian 12 Bookworm / Ubuntu LTS</span>
+                        </div>
+                        <div class="telem-row">
+                            <span class="telem-label">Timestamp (UTC):</span>
+                            <span id="telem-timestamp" class="telem-val font-mono">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engine Settings & Master Key Modal/Card -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Authority Engine Configuration</h2>
+                        <span class="badge badge-outline">KMS Credentials</span>
+                    </div>
+
+                    <div class="engine-config-form">
+                        <div class="form-group">
+                            <label for="cfg-engine-url" class="form-label">Engine API Base URL</label>
+                            <input type="text" id="cfg-engine-url" class="form-input font-mono" value="http://localhost:8005">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cfg-master-key" class="form-label">Master Authority Secret Key</label>
+                            <input type="password" id="cfg-master-key" class="form-input font-mono" value="DOEZ-LIC-AUTHORITY-MASTER-2026">
+                            <span class="field-hint">Sent in <code class="font-mono">X-License-Authority-Key</code> header to authenticate minting requests.</span>
+                        </div>
+
+                        <div class="form-actions mt-4">
+                            <button type="button" id="btn-save-config" class="btn btn-secondary">
+                                <span>💾</span>
+                                <span>Save Parameters</span>
+                            </button>
+                            <button type="button" id="btn-ping-engine" class="btn btn-outline">
+                                <span>🔄</span>
+                                <span>Test Connection</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <div class="footer-left">
+            <span>Doez CBS Sovereign License Authority Engine</span>
+            <span class="dot-separator">•</span>
+            <span>Version 2.4.0 LTS</span>
+            <span class="dot-separator">•</span>
+            <span class="badge badge-secure-sm">Defense-in-Depth</span>
+        </div>
+        <div class="footer-right">
+            <span>Core Banking Isolation Boundary: <strong>Port 8000 (CBS)</strong> vs <strong>Port 8005 (KMS)</strong></span>
+        </div>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

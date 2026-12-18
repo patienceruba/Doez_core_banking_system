@@ -1,0 +1,17 @@
+Revenue_collection_Sub_Type_code	Revenue_collection_Sub_Type
+IT	Individual income taxes
+SE	Small enterpreneur business
+ELECTRIC	Electricity
+WATER	Water
+GAS	Gas 
+OTHERS	Others
+TRAIN	Train
+BUS	Bus
+PS	Public schools 
+GS	Government aided schools
+LIFE	Life
+HEALTH	Health
+LR	land registration
+C	Certificates for birth, marriage, death, etc
+DL	Driver's license (all associated fees) 
+NA	Not Applicable

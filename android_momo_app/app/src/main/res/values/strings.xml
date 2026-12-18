@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Doez MoMo</string>
+    <string name="title_home">Dashboard</string>
+    <string name="title_push">MoMo Push</string>
+    <string name="title_pull">MoMo Pull</string>
+    <string name="title_history">Transactions</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="wallet_balance_title">MoMo Float Balance</string>
+    <string name="currency_rwf">RWF</string>
+    <string name="push_button_label">Push (Collect)</string>
+    <string name="pull_button_label">Pull (Disburse)</string>
+    <string name="recent_transactions_header">Recent MoMo Activity</string>
+
+    <!-- Push / Pull Forms -->
+    <string name="amount_hint">Amount in RWF (e.g. 5,000)</string>
+    <string name="phone_hint">Mobile Number (e.g. 0788123456)</string>
+    <string name="cbs_account_hint">CBS Account Number (Optional)</string>
+    <string name="note_hint">Reason / Memo</string>
+    <string name="submit_push">Send MoMo Push Prompt</string>
+    <string name="submit_pull">Disburse Funds via Pull</string>
+
+    <!-- Statuses -->
+    <string name="status_successful">SUCCESSFUL</string>
+    <string name="status_pending">PENDING</string>
+    <string name="status_failed">FAILED</string>
+</resources>
+

@@ -1,0 +1,71 @@
+Transaction_Channel	Transaction_Channel_Deacription	Transaction_Code	Transaction_Code_Description	Explanations
+IB	Internet Banking	TC00020	A/c to A/c Funds Transfer	Account to Account Funds transfer within same bank
+IB	Internet Banking	TC00021	3rd Party A/c to A/c Funds Transfer	Account to Account Funds transfer with other banks
+IB	Internet Banking	TC00055	International A/c to A/c Funds Transfer	Account to Account International Funds transfer
+IB	Internet Banking	TC00027	Other Utility Bills Payment	Utility Bills: water, electricity, gas
+IB	Internet Banking	TC00041	Bank to MNO	Amount pulled from bank account to e-wallet
+IB	Internet Banking	TC00045	MNO to Bank	Amount pushed from e-wallet to Bank account
+IB	Internet Banking	TC00053	Payment Through Internet (Excl. Util. Bill Payments)	Online payment of Goods and Services excluding utility bills payment.
+MB	Mobile Banking	TC00020	A/c to A/c Funds Transfer	Identical as above
+MB	Mobile Banking	TC00021	3rd Party A/c to A/c Funds Transfer	
+MB	Mobile Banking	TC00055	International A/c to A/c Funds Transfer	
+MB	Mobile Banking	TC00027	Other Utility Bills Payment	
+MB	Mobile Banking	TC00041	Bank to MNO	
+MB	Mobile Banking	TC00045	MNO to Bank	
+MB	Mobile Banking	TC00053	Payment Through Mobile (Excl. Util. Bill Payments)	
+PBI	Paper Based Instruments or Teller	TC00001	Cheques - OnUs	cheques exchanged by clients from the same bank
+PBI	Paper Based Instruments or Teller	TC00002	Cheques - Cleared	cheques exchanged by clients from different banks
+PBI	Paper Based Instruments or Teller	TC00003	Credit - OnUs	direct payment of money from one bank account to another
+PBI	Paper Based Instruments or Teller	TC00004	Credit - Cleared 	Deleted. Code is no-longer active. Please use TC00005, TC00006 instead which is a breakdown of TC00004
+PBI	Paper Based Instruments or Teller	TC00005	Credit - Clearing ACH	e.g your employer may deposit your salary into your account or allow a broker to deposit your share dividends into your account. (Transaction passed through ACH)
+PBI	Paper Based Instruments or Teller	TC00006	Credit - Clearing RTGS	e.g your employer may deposit your salary into your account or allow a broker to deposit your share dividends into your account. (Transaction passed directly through RTGS)
+PBI	Paper Based Instruments or Teller	TC00007	Direct Debit	e.g you could give your insurance company authorisation to withdraw your regular premium from your account when it is due.
+PBI	Paper Based Instruments or Teller	TC00008	Standing Orders	an instruction a bank account holder gives to his or her bank to pay a set amount at regular intervals to another's account (At a fixed date).
+PBI	Paper Based Instruments or Teller	TC00009	Withdrawal Slips	withdrawals done using a bank slip
+PBI	Paper Based Instruments or Teller	TC00010	Deposite Slips	deposits done using a bank slip
+PBI	Paper Based Instruments or Teller	TC00011	Travel Cheques	transactions done using traveler's cheque
+PBI	Paper Based Instruments or Teller	TC00056	Payment Order - Local	Instruction given to a bank by a customer to transfer money to beneficiary account in same country
+PBI	Paper Based Instruments or Teller	TC00057	Payment Order - International	Instruction given to a bank by a customer to transfer money to beneficiary account in another country
+POS	Point of Sales	TC00014	Merchant POS Transaction - OnUs	Merchant payments done on POS from my bank
+POS	Point of Sales	TC00015	Merchant POS Transaction - Cleared	Merchant payments done on POS of another bank
+POS	Point of Sales	TC00016	Agent POS Transaction - Withdrawal	Withdrawals through agents
+POS	Point of Sales	TC00017	Agent POS Transaction - Deposit	Deposits done through agents
+POS	Point of Sales	TC00048	Transactions Executed in Rda but Settled outside Rda	Transactions done by foreigner' s cards in Rwanda on POS
+POS	Point of Sales	TC00049	Transactions Executed outside Rda but Settled in Rda	Transactions done by Rwandan outside of the country using cards on POS
+POS	Point of Sales	TC00050	Real Time A/c to A/c Funds Transfer 	Cross border account to account transfer through POS
+ATM	Automated Teller Machine	TC00012	ATM_Withdrwal_OnUS	Withdrawal from ATM of my bank
+ATM	Automated Teller Machine	TC00051	ATM_Withdrwal_Cleared	Withdrawal from ATM of another bank
+ATM	Automated Teller Machine	TC00013	ATM_Deposit_OnUS	Deposit to ATM of my bank
+ATM	Automated Teller Machine	TC00052	ATM_Deposit_Cleared	Deposit to ATM of other bank
+ATM	Automated Teller Machine	TC00048	Transactions Executed in Rda but Settled outside Rda	Transactions done by foreigner' s cards in Rwanda on ATM
+ATM	Automated Teller Machine	TC00049	Transactions Executed outside Rda but Settled in Rda	Transactions done by Rwandan outside of the country using cards on ATM
+ATM	Automated Teller Machine	TC00050	Real Time A/c to A/c Funds Transfer	Cross border account to account transfer through ATM
+MM	Mobile money	TC00012	Cash Withdrawal/Cash Out	Usage Local
+MM	Mobile money	TC00013	Cash Deposit/Cash In	
+MM	Mobile money	TC00022	Airtime purchase	
+MM	Mobile money	TC00023	Merchant (payments of goods to the shops, etc )	
+MM	Mobile money	TC00024	Bank transfers (Push and Pull)	
+MM	Mobile money	TC00025	Other services	
+MM	Mobile money	TC00026	Electricity payment	
+MM	Mobile money	TC00027	Other Utility Bills Payment e.g. TV subscription	
+MM	Mobile money	TC00028	Fuel payments	
+MM	Mobile money	TC00029	Other Merchant payment (other than petrol stations)	
+MM	Mobile money	TC00030	Saving service	
+MM	Mobile money	TC00054	Micro loans 	
+MM	Mobile money	TC00031	School fees payment	
+MM	Mobile money	TC00032	Water bill payment	
+MM	Mobile money	TC00037	Domestic Inwards Remittances	
+MM	Mobile money	TC00038	Domestic Outwards Remittances	
+MM	Mobile money	TC00039	B2G (Business to Government e.g. Tax)	
+MM	Mobile money	TC00040	B2P (Business to People e.g. Salary)	
+MM	Mobile money	TC00041	Bank to MNO (transactions from bank account to mobile wallet)	
+MM	Mobile money	TC00042	G2P (Government to People e.g: )	
+MM	Mobile money	TC00043	Inter-MNOs (Received) (MNO to MNO)	
+MM	Mobile money	TC00044	Inter-MNOs (Sent ) (MNO to MNO)	
+MM	Mobile money	TC00045	MNO to Bank (transactions from mobile wallet account to bank)	
+MM	Mobile money	TC00046	P2G (People to government e.g. tax payment)	
+MM	Mobile money	TC00047	P2P (On Us) (people to people money transfer)	
+MM	Mobile money	TC00033	International Inwards Remittances	International Remittances (transactions between MNO and other partner companies such as Western Union, World Remit, etc.)
+MM	Mobile money	TC00034	International Outwards Remittances	
+MM	Mobile money	TC00035	Cross Border Inwards Remittances	Cross Border Remittances (between MNOs e.g. MTN Rwanda and MTN Uganda)
+MM	Mobile money	TC00036	Cross Border Outwards Remittances	

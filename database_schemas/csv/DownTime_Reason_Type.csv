@@ -1,0 +1,9 @@
+DownTime_Reason_Type	DownTime_Reason_Type_Description
+PWR	Power
+COMM	Communication
+FUN	Function
+OUCAS	Out Of Cash
+OUSTN	Out Standing Cases
+AMTSUS	Amount In Suspense
+TOTHR	Total Hours
+NA	Not Applicable

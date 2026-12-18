@@ -1,0 +1,10 @@
+Switch_Session_Category	Switch_Session_Category_Description
+1	Down time of switch during the core time (From 8:00 a.m. to 8:00 p.m.).
+2	Down time of switch during the non-core time (From 8:00 p.m. to 8:00 a.m.).
+3	Down time of m-money/banking system during the core time (From 8:00 a.m. to 8:00 p.m.).
+4	Down time of m-money/banking system during the non-core time (From 8:00 p.m. to 8:00 a.m.).
+5	Down time of inter-switch connectivity during the core time (From 8:00 a.m. to 8:00 p.m.).
+6	Down time of inter-switch connectivity during the non-core time (From 8:00 p.m. to 8:00 a.m.).
+7	Down time of inter-system connectivity during the core time (From 8:00 a.m. to 8:00 p.m.).
+8	Down time of  inter-system  connectivity during the non-core time (From 8:00 p.m. to 8:00 a.m.).
+9999	Not Applicable

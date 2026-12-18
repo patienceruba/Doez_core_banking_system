@@ -1,0 +1,15 @@
+Account_Type	Account_Type_Description	
+CAA	Current Account	Account Type
+SBA	Saving Account	
+TDA	Term Deposit Account	
+SED	Security Deposit Account	
+LAA	Loan Account	
+OAB	Office Account/ Internal Account/ Accounts owned by the stakeholder itself	
+IP	Insurance Policy	
+TRUSTAC	Trust Account	
+MPSDC	Mandatory Pension Scheme - Defined Contributions	Pension Account Types
+MPSDB	Mandatory Pension Scheme - Defined Benefits	
+VCOPSDC	Voluntary Complementary Occupational Pension Scheme - Defined Contributions	
+VCOPSDB	Voluntary Complementary Occupational Pension Scheme - Defined Benefits	
+VPPSDC	Voluntary Personal Pension Scheme - Defined Contributions	
+VPPSDB	Voluntary Personal Pension Scheme - Defined Benefits	

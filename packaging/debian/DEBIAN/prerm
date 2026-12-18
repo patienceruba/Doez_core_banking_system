@@ -1,0 +1,15 @@
+#!/bin/bash
+set -e
+
+# Stop and disable systemd service prior to removal
+if systemctl is-active --quiet doez-cbs.service 2>/dev/null; then
+    echo " -> Stopping doez-cbs.service..."
+    systemctl stop doez-cbs.service || true
+fi
+
+if systemctl is-enabled --quiet doez-cbs.service 2>/dev/null; then
+    echo " -> Disabling doez-cbs.service..."
+    systemctl disable doez-cbs.service || true
+fi
+
+exit 0

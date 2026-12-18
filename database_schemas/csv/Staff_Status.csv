@@ -1,0 +1,13 @@
+Staff_Status	Staff_Status_Description
+1	Active
+2	Suspended
+3	Resigned Voluntarily
+4	Terminated
+5	Retired
+6	Deceased
+7	Probation
+8	End of Contract
+9	Disability
+10	Resigned under investigation
+11	Dismissed
+12	Deleted

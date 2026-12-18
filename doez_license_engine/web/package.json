@@ -1,0 +1,11 @@
+{
+  "name": "doez-license-authority-frontend",
+  "version": "2.4.0",
+  "description": "Standalone Frontend for Doez CBS Sovereign License Authority Engine",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve -l 5174 .",
+    "serve": "npx serve -l 5174 ."
+  },
+  "keywords": ["cbs", "licensing", "kms", "crypto"]
+}

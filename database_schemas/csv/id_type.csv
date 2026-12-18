@@ -1,0 +1,16 @@
+ID_Type	Description
+1	Driving_License
+2	National_ID  (Mandatory for Rwandan Nationals)
+3	Refugee ID
+4	Passport
+5	Foreigner's ID
+6	Registration Number (For companies, entities/organizations with legal personality)
+7	Government Institutions(BNR,RDB,etc.)
+8	Birth certificate for Minors(less than 16 years old), child_ID
+9	Groups/Clubs/Associations with no legal personality
+	
+	
+NOTE:	
+(a)	ID_Type of "6" applies to companies/entities/organizations registered under RDB, RCA and RGB
+(b)	ID_Type of "7" is applicable to government owned institutions that are not registered (examples; Ministries, Government schools, Hospitals, local government, etc..)
+(c )	For ID type "7" & "9",  the ID_Number and Legal_Status are not required

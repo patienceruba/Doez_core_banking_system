@@ -1,0 +1,39 @@
+#!/bin/bash
+set -e
+
+case "$1" in
+    purge)
+        echo " -> Purging DOEZ CBS configuration and logs..."
+        rm -f /etc/nginx/sites-enabled/doez-cbs.conf || true
+        rm -rf /var/log/doez-cbs || true
+        rm -rf /opt/doez-cbs || true
+        rm -rf /etc/doez-cbs || true
+
+        if getent passwd doez >/dev/null 2>&1; then
+            userdel doez 2>/dev/null || true
+        fi
+        if getent group doez >/dev/null 2>&1; then
+            groupdel doez 2>/dev/null || true
+        fi
+
+        if nginx -t >/dev/null 2>&1; then
+            systemctl reload nginx || true
+        fi
+        systemctl daemon-reload || true
+        ;;
+
+    remove|upgrade|failed-upgrade|abort-install|abort-upgrade|disappear)
+        rm -f /etc/nginx/sites-enabled/doez-cbs.conf || true
+        if nginx -t >/dev/null 2>&1; then
+            systemctl reload nginx || true
+        fi
+        systemctl daemon-reload || true
+        ;;
+
+    *)
+        echo "postrm called with unknown argument \`$1'" >&2
+        exit 1
+        ;;
+esac
+
+exit 0

@@ -1,0 +1,9 @@
+GL_Type	GL_Type_Description
+10	Asset
+20	Liability
+30	Equity
+50	Income
+60	Expense
+90	Contingent
+999	Dummy GL
+100	Memorandum

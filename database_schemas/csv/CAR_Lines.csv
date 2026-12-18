@@ -1,0 +1,125 @@
+CAR Lines	CAR Description
+CLR00001	On-balance sheet items (exclude derivatives; include collateral)
+CLR00002	(Assets deducted in determining Basel III Tier 1 capital)
+CLR00011	Replacement cost
+CLR00012	Add-on amount
+CLR00013	Gross up for derivatives collateral provided
+CLR00014	Gross notional credit derivatives sold
+CLR00015	(Notional offsets and add-on deductions for written credit derivatives)
+CLR00051	Off-balance sheet exposures with 100% credit conversion factors; of which:
+CLR00052	for example, “Commitments including liquidity facilities”
+CLR00061	Off-balance sheet exposures with 10% credit conversion factor; of which:
+CLR00062	for example, “ Credit card lines”
+CLR00071	Other off-balance sheet exposures
+CLR00081	Tier 1 capital (end of reporting period value)
+CCAR0001	Reclassification and or Augmentation of minimum capital ratios
+C2RC0001	Ordinary shares 
+C2RC0002	Share premium resulting from the issue of ordinary shares
+C2RC0051	Retained profit/loss brought forward from the previous financial year
+C2RC0052	Less: Interim and/or final dividend declared 
+C2RC0053	Less: Dividend paid in the current financial year
+C2RC0054	Less: Interim losses 
+C2RC0055	Add: Interim profits (subject to review/audit by external auditor, else 50% is considered)
+C2RC0056	(For information: Unaudited interim profits)
+C2RC0071	Unrealised gains and losses on 'available-for-sale' financial instruments 
+C2RC0072	Hedging reserve
+C2RC0073	Foreign exchange translation reserve 
+C2RC0074	Property revaluation reserve 
+C2RC0075	Actuarial gains and losses from defined benefit plan
+C2RC0076	Statutory reserve fund
+C2RC0077	Regulatory reserve
+C2RC0078	Profit equalisation reserve
+C2RC0079	All other remaining disclosed reserves
+C2RC0091	Share premium resulting from the issue of Additional Tier 1 capital instruments meeting all relevant criteria for inclusion
+C2RC0095	Share premium resulting from the issue of Tier 2 capital instruments meeting all relevant criteria for inclusion
+C2RC0097	Surplus eligible provisions over expected losses
+C2RC0098	Collective impairment provisions and regulatory reserves
+C3RC0001	Total gross value of goodwill
+C3RC0002	Less: Associated deferred tax liability
+C3RC0011	Total gross value of other intangibles 
+C3RC0012	Less: Associated deferred tax liability
+C3RC0021	Total gross value of deferred tax assets
+C3RC0022	Less: Associated deferred tax liability
+C3RC0031	Defined benefit pension scheme that is an asset on the balance sheet
+C3RC0032	Less: Associated deferred tax liability 
+C3RC0033	Less: Assets which the banking institution has unrestricted and unfettered access 
+C3RC0041	Direct investments in own ordinary shares (gross)
+C3RC0042	Less: Permitted offsetting short positions if the short positions involve no counterparty risk
+C3RC0043	Indirect and synthetic holdings of own ordinary shares (gross)
+C3RC0044	Less: Permitted offsetting short positions
+C3RC0045	Own ordinary shares which the banking institution is contractually obliged to purchase
+C3RC0046	Financing provided for the purchase of own ordinary shares
+C3RC0047	Amount of cash flow hedge reserve that relates to the hedging of items that are not fair valued on the balance sheet (including projected cash flows) (if gain report as positive; if loss report as negative)
+C3RC0051	Gross holdings of CET 1 capital instruments
+C3RC0052	Less: Permitted offsetting short positions
+C3RC0071	Gross holdings of CET 1 capital instruments
+C3RC0072	Less: Permitted offsetting short positions
+C3RC0081	Gross holdings of CET 1 capital instruments in excess of 10% of the banking institution's common equity
+C3RC0082	Less: Permitted offsetting short positions
+C3RC0091	Gross holdings of reciprocal cross holdings of Additional Tier 1 capital instruments 
+C3RC0092	Less: Permitted offsetting short positions
+C3RC0101	Direct investments in own Additional Tier 1 capital instruments (gross)
+C3RC0102	Less: Permitted offsetting short positions if the short positions involve no counterparty risk
+C3RC0103	Indirect and synthetic holdings of own Additional Tier 1 capital instruments (gross)
+C3RC0104	Less: Permitted offsetting short positions
+C3RC0105	Own Additional Tier 1 capital instruments which the banking institution is contractually obliged to purchase
+C3RC0106	Financing provided for the purchase of own Additional Tier 1 capital instruments
+C3RC0111	Gross holdings of reciprocal cross holdings of Additional Tier 1 capital instruments 
+C3RC0112	Less: Permitted offsetting short positions
+C3RC0121	Gross holdings of Additional Tier 1 capital instruments
+C3RC0122	Less: Permitted offsetting short positions
+C3RC0131	Gross holdings of Additional Tier 1 capital instruments
+C3RC0132	Less: Permitted offsetting short positions
+C3RC0141	Gross holdings of Additional Tier 1 capital instruments in excess of 10% of the banking institution's common equity
+C3RC0142	Less: Permitted offsetting short positions
+C3RC0151	Direct investments in own Tier 2 capital instruments (gross)
+C3RC0152	Less: Permitted offsetting short positions if the short positions involve no counterparty risk
+C3RC0153	Indirect and synthetic holdings of own Tier 2 capital instruments (gross)
+C3RC0154	Less: Permitted offsetting short positions
+C3RC0155	Own Tier 2 capital instruments which the banking institution is contractually obliged to purchase
+C3RC0156	Financing provided for the purchase of own Tier 2 capital instruments
+C3RC0161	Gross holdings of reciprocal cross holdings of Tier 2 capital instruments
+C3RC0162	Less: Permitted offsetting short positions
+C3RC0171	Gross holdings of Tier 2 capital instruments
+C3RC0172	Less: Permitted offsetting short positions
+C3RC0181	Gross holdings of Tier 2 capital instruments
+C3RC0182	Less: Permitted offsetting short positions
+C3RC0191	Gross holdings of Tier 2 capital instruments in excess of 10% of the banking institution's common equity
+C3RC0192	Less: Permitted offsetting short positions
+C5MI0001	Principal activity 
+C5MI0002	Country of incorporation 
+C5MI0011	Total CET1 Capital of the banking subsidiary, after application of regulatory adjustments^
+C5MI0012	Paid up amount plus related reserves/retained earnings owned by group prior to application of regulatory adjustments
+C5MI0013	Paid up amount plus related reserves/retained earnings owned by third parties prior to application of regulatory adjustments
+C5MI0014	Total Tier 1 (CET1 + AT1) of the subsidiary, after application of regulatory adjustments^
+C5MI0015	Paid up amount plus related reserves/retained earnings owned by group prior to application of regulatory adjustments
+C5MI0016	Paid up amount plus related reserves/retained earnings owned by third parties prior to application of regulatory adjustments
+C5MI0017	Total Capital (CET1 + AT1 + T2) of the subsidiary, after application of regulatory adjustments^
+C5MI0018	Paid up amount plus related reserves/retained earnings owned by group prior to application of regulatory adjustments
+C5MI0019	Paid up amount plus related reserves/retained earnings owned by third parties prior to application of regulatory adjustments
+C5MI0020	Total RWA of the subsidiary
+C5MI0021	RWA of the consolidated group that relates to the subsidiary (i.e. RWA of the subsidiary excluding intra-group transactions)
+COBS1001	Exchange-traded derivatives (traded on recognised exchanges)
+COBS1005	1.2.1. Forwards
+COBS1009	1.2.2. Swaps
+COBS1013	1.2.3. Bought option positions
+COBS1017	1.2.4. Written option positions
+COBS1021	1.2.5. Credit derivatives - bought protection
+COBS1025	1.2.6. Credit derivatives - sold protection
+COBS1029	1.2.7. Other
+COBS1035	1.3.1.1. Parent entity
+COBS1039	1.3.1.2. Controlled entities 
+COBS1045	1.3.1.3. Associates / joint ventures
+COBS1049	1.3.1.4. Other related parties
+COBS2001	2.1. Exchange-traded derivatives (traded on recognised exchanges)
+COBS2005	2.2.1. Forwards
+COBS2009	2.2.2. Swaps
+COBS2013	2.2.3. Bought option positions
+COBS2017	2.2.4. Written option positions
+COBS2021	2.2.5. Credit derivatives - bought protection
+COBS2025	2.2.6. Credit derivatives - sold protection
+COBS2029	2.2.7. Other
+COBS2041	2.3.1.1. Parent entity
+COBS2045	2.3.1.2. Controlled entities 
+COBS2049	2.3.1.3. Associates / joint ventures
+COBS2053	2.3.1.4. Other related parties

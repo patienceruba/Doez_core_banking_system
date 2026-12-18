@@ -1,0 +1,11 @@
+# Security Physical Separation: Never bake Sovereign License Authority into Client Images
+doez_license_engine/
+.env.vendor
+*.key
+*.pem
+.git/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,26 @@
+Relationship_Type	Relationship_Type_Description
+1	Spouse
+2	Husband
+3	Wife
+4	Father
+5	Mother
+6	Son
+7	Daughter
+8	Brother
+9	Sister
+10	Grandfather
+11	Grandmother
+12	Grandson
+13	Granddaughter
+14	Uncle
+15	Aunt
+16	Cousin
+17	Nephew
+18	Niece
+19	Father-in-law
+20	Mother-in-law
+21	Brother-in-law
+22	Sister-in-law
+23	Self
+24	Direct or indirect relationship with the bank
+25	Non Related Party

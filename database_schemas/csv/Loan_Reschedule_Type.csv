@@ -1,0 +1,9 @@
+Loan_Reschedule_Type	Loan_Reschedule_Type Description
+1	Principal Amount
+2	Interest Rate
+3	Tenor
+4	Repayment Frequency - Principal
+5	Repayment Frequency - Interest
+6	Repayment Frequency - EMI
+9999	Not Applicable
+8888	Invalid Value

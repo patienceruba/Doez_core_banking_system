@@ -1,0 +1,36 @@
+Institutional_Sector_Code	Institutional_Sector_Code_Description	Super_Class
+CENBNK	Central Bank	Central Bank & Sovereigns
+CENGOV	Government - Central Government(Local)	
+CENGOVF	Government - Central Government(Foreign)	
+LOCGOV	Government - Local Government	
+PFGOV	Government - Pension Funds	
+NFCPUB	Non Financial Companies - Public	
+PSE	Public Sector Entity-PSE (Government owned or controlled)	
+PSBA	Supranational/Multilateral Banks(Parent, Subsidiaries and Branches Abroad)	Banks
+MLDB	Multilateral Development Bank	
+COMBNK	Commerical Banks	
+INVB	Investment Banks	
+DEVB	Development Bank	
+MFB	Micro Finance Bank	
+COOPB	Cooperative Bank	
+ISLB	Islamic Bank	
+BHRA	Housing Bank & Assimilated	
+MFI	MFI/SACCO (Deposit Taking)	
+INS	Insurance	Other Financial Institutions
+SEC	Securities	
+BROK	Brokerages	
+PEN	Pension	
+MFT	Mutual Funds/Trusts	
+MFIND	MFI/SACCO (Non-Deposit Taking)	
+CDHA	CDH & Assimilated	
+FXB	Forex Bureaus	
+NMMIF	Non-money markets investment funds	
+OFIOTH	Other financial intemediaries - Others	
+NFCPVT	Non Financial Companies - Private	Corporates
+OLENT	Other Large Enterprises	
+MENT	Micro Enterprises	Retail & SME's
+SENT	Small Enterprises	
+NPMO	Non Profit Making Organisations	
+SAVG	Saving Groups (For MFI's/Sacco's)	
+NSAVG	Non-Saving Groups (For MFI's/Sacco's)	
+INDIV	Individuals	

@@ -1,0 +1,15 @@
+Repayment_Frequency	Repayment_Frequency Description 
+ODD	On Demand
+DLY	Daily
+WKY	Weekly
+FNY	Fortnightly
+MTH	Monthly
+QTR	Quarterly
+HYR	Half-Yearly
+ANN	Annually
+BUL	Bullet (one lump sum upon maturity)
+REV	Revolving (eg. for revolving credit, letter of credit, trade and foreign exchange contract)
+IDF	Indefinite (eg. for overdraft)
+IRR	Irregular Schedule
+	Other frequency not specified above
+NA	Not Applicable

@@ -1,0 +1,5 @@
+Age_Bucket	Age_Bucket_Description
+BELOW16	Age <= 16
+ABO16BEL35	Age 16 > and <= 35
+ABOVE35	Age > 35
+NA	Not Applicable

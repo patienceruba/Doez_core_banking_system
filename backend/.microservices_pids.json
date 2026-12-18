@@ -1,0 +1,42 @@
+[
+    {
+        "Port":  8001,
+        "Pid":  8204,
+        "Name":  "identity"
+    },
+    {
+        "Port":  8002,
+        "Pid":  31188,
+        "Name":  "accounts"
+    },
+    {
+        "Port":  8003,
+        "Pid":  6392,
+        "Name":  "ledger"
+    },
+    {
+        "Port":  8004,
+        "Pid":  21844,
+        "Name":  "loans"
+    },
+    {
+        "Port":  8006,
+        "Pid":  32448,
+        "Name":  "assets"
+    },
+    {
+        "Port":  8007,
+        "Pid":  5160,
+        "Name":  "payments"
+    },
+    {
+        "Port":  8009,
+        "Pid":  27488,
+        "Name":  "reporting"
+    },
+    {
+        "Port":  8000,
+        "Pid":  31108,
+        "Name":  "gateway"
+    }
+]

@@ -1,0 +1,344 @@
+#!/bin/bash
+# ==============================================================================
+# DOEZ Core Banking System (CBS) - Administration CLI Helper
+# Location: /usr/bin/doez-cbs
+# ==============================================================================
+
+set -e
+
+INSTALL_DIR="/opt/doez-cbs"
+VENV_PYTHON="$INSTALL_DIR/venv/bin/python"
+CONF_FILE="/etc/doez-cbs/doez-cbs.env"
+SERVICE_NAME="doez-cbs.service"
+ENGINE_SERVICE_NAME="doez-cbs-license-engine.service"
+
+# Ensure Python path and PostgreSQL SSL mode defaults for all CLI invocations
+export PYTHONPATH="$INSTALL_DIR/backend${PYTHONPATH:+:$PYTHONPATH}"
+export PGSSLMODE="disable"
+
+show_help() {
+    echo "=================================================================="
+    echo "  DOEZ Core Banking System (CBS) - Management CLI"
+    echo "=================================================================="
+    echo " Usage: sudo doez-cbs [COMMAND]"
+    echo ""
+    echo " Service Commands:"
+    echo "   start                  Start the CBS backend service (Port 8000)"
+    echo "   stop                   Stop the CBS backend service"
+    echo "   restart                Restart the CBS backend service"
+    echo "   status                 Check status of backend and Nginx services"
+    echo "   logs [-f]              View live backend service logs"
+    echo ""
+    echo " Database & Operations:"
+    echo "   init-db                Initialize database tables and seed permissions/lookups"
+    echo "   backup                 Create a timestamped PostgreSQL database backup"
+    echo "   shell                  Launch an interactive Python shell with CBS database context"
+    echo ""
+    echo " Licensing:"
+    echo "   license status                 Display active license health, quotas, and modules"
+    echo "   license fingerprint            Show node hardware fingerprint for license binding"
+    echo "   license activate <file>        Activate cryptographic .lic license file"
+    echo "   license issue                  Notice on Sovereign Authority license generation"
+    echo ""
+    echo " SSL & Security:"
+    echo "   ssl status               Display TLS/SSL certificate details"
+    echo "   ssl renew-selfsigned     Generate/renew self-signed TLS cert for Port 443"
+    echo "   ssl certbot <domain>     Provision official Let's Encrypt SSL certificate"
+    echo ""
+    echo " System:"
+    echo "   version       Display installed Doez CBS version"
+    echo "   help          Show this help message"
+    echo "=================================================================="
+}
+
+check_root() {
+    if [ "$EUID" -ne 0 ] && [ "$1" != "version" ] && [ "$1" != "-v" ] && [ "$1" != "--version" ] && [ "$1" != "help" ] && [ "$1" != "--help" ] && [ "$1" != "-h" ]; then
+        echo "[!] Error: Root/sudo privileges required to execute '$1'." >&2
+        exit 1
+    fi
+}
+
+CMD="${1:-help}"
+check_root "$CMD"
+
+case "$CMD" in
+    start)
+        echo " -> Starting DOEZ CBS backend..."
+        systemctl start "$SERVICE_NAME"
+        systemctl status "$SERVICE_NAME" --no-pager
+        ;;
+
+    stop)
+        echo " -> Stopping DOEZ CBS backend..."
+        systemctl stop "$SERVICE_NAME"
+        ;;
+
+    restart)
+        echo " -> Restarting DOEZ CBS backend..."
+        systemctl restart "$SERVICE_NAME"
+        systemctl status "$SERVICE_NAME" --no-pager
+        ;;
+
+    status)
+        echo "=== [ Backend Service Status ] ==="
+        systemctl status "$SERVICE_NAME" --no-pager || true
+        echo ""
+        echo "=== [ Nginx Reverse Proxy Status ] ==="
+        systemctl status nginx --no-pager || true
+        ;;
+
+    logs)
+        if [ "$2" = "-f" ] || [ "$2" = "--follow" ]; then
+            journalctl -u "$SERVICE_NAME" -f
+        else
+            journalctl -u "$SERVICE_NAME" -n 50 --no-pager
+        fi
+        ;;
+
+    init-db)
+        if [ ! -f "$CONF_FILE" ]; then
+            echo "[!] Error: Configuration file $CONF_FILE not found." >&2
+            exit 1
+        fi
+        echo " -> Loading environment variables from $CONF_FILE..."
+        export $(grep -v '^#' "$CONF_FILE" | xargs)
+
+        echo " -> Initializing database tables and seed data..."
+        cd "$INSTALL_DIR/backend"
+        sudo -E -u doez "$VENV_PYTHON" -c "
+import sys
+from pathlib import Path
+sys.path.insert(0, '$INSTALL_DIR/backend')
+try:
+    import doez_loader
+    doez_loader.install()
+except Exception as _err:
+    pass
+
+# Import models to ensure all tables are registered with SQLAlchemy Base
+try:
+    import main
+except Exception:
+    import app.config.database
+    import app.institution.models
+    import app.account.models
+    import app.client.models
+    import app.transactions.models
+
+from app.database import engine, Base
+from app.seeders.seed_permissions import seed_permissions
+from app.database import SessionLocal
+
+print(' * Creating tables via SQLAlchemy...')
+Base.metadata.create_all(bind=engine)
+
+print(' * Seeding permissions catalog...')
+db = SessionLocal()
+try:
+    res = seed_permissions(db)
+    print(f' * Permissions synchronized: {res}')
+except Exception as _seed_err:
+    print(f' * Seeding note: {_seed_err}')
+finally:
+    db.close()
+print(' ✓ Database initialization complete.')
+"
+        echo " -> Database initialization completed successfully."
+        ;;
+
+    backup)
+        if [ ! -f "$CONF_FILE" ]; then
+            echo "[!] Error: Configuration file $CONF_FILE not found." >&2
+            exit 1
+        fi
+        export $(grep -v '^#' "$CONF_FILE" | xargs)
+        BACKUP_DIR="$INSTALL_DIR/backups"
+        mkdir -p "$BACKUP_DIR"
+        TIMESTAMP=$(date +%Y%m%d_%H%M%S)
+        BACKUP_FILE="$BACKUP_DIR/doez_cbs_backup_${TIMESTAMP}.sql"
+
+        echo " -> Backing up PostgreSQL database '$DB_NAME' to $BACKUP_FILE..."
+        PGPASSWORD="$DB_PASSWORD" pg_dump -h "$DB_HOST" -p "$DB_PORT" -U "$DB_USER" "$DB_NAME" > "$BACKUP_FILE"
+        echo " ✓ Backup saved successfully: $BACKUP_FILE ($(du -h "$BACKUP_FILE" | cut -f1))"
+        ;;
+
+    shell)
+        echo " -> Launching DOEZ CBS interactive Python console..."
+        cd "$INSTALL_DIR/backend"
+        if [ -f "$CONF_FILE" ]; then
+            export $(grep -v '^#' "$CONF_FILE" | xargs)
+        fi
+        sudo -E -u doez "$VENV_PYTHON" -i -c "
+import sys
+sys.path.insert(0, '$INSTALL_DIR/backend')
+try:
+    import doez_loader
+    doez_loader.install()
+except Exception:
+    pass
+
+from app.database import SessionLocal, engine
+from app.institution.models import User, Institution, Branch
+from app.account.models import Account
+from app.teller.models import TillDrawer, TellerSession
+db = SessionLocal()
+print('DOEZ CBS Console Initialized. Session available as \`db\`.')
+"
+        ;;
+
+    license)
+        SUBCMD="$2"
+        shift 2 || true
+        cd "$INSTALL_DIR/backend"
+        if [ -f "$CONF_FILE" ]; then
+            export $(grep -v '^#' "$CONF_FILE" | xargs)
+        fi
+        case "$SUBCMD" in
+            fingerprint)
+                sudo -E -u doez "$VENV_PYTHON" -c "
+import sys
+sys.path.insert(0, '$INSTALL_DIR/backend')
+try:
+    import doez_loader
+    doez_loader.install()
+except Exception:
+    pass
+from app.licensing.crypto import get_hardware_fingerprint
+print(f'Server Node Fingerprint: {get_hardware_fingerprint()}')
+"
+                ;;
+            status)
+                sudo -E -u doez "$VENV_PYTHON" -c "
+import sys
+sys.path.insert(0, '$INSTALL_DIR/backend')
+try:
+    import doez_loader
+    doez_loader.install()
+except Exception:
+    pass
+from app.database import SessionLocal
+from app.licensing.services import get_license_summary
+db = SessionLocal()
+try:
+    s = get_license_summary(db)
+    print('='*50)
+    print('DOEZ CBS LICENSE STATUS')
+    print('='*50)
+    print(f'Status:       {s.status.upper()}')
+    print(f'Organization: {s.organization_name}')
+    print(f'Tier:         {s.license_type.upper()}')
+    print(f'Expires At:   {s.expires_at or \"Perpetual\"}')
+    print(f'Days Left:    {s.days_remaining if s.days_remaining is not None else \"N/A\"}')
+    print('-'*50)
+    print('Resource Quotas:')
+    print(f'  Branches: {s.quotas.branches.used}/{s.quotas.branches.limit or \"Unlimited\"}')
+    print(f'  Users:    {s.quotas.users.used}/{s.quotas.users.limit or \"Unlimited\"}')
+    print(f'  Accounts: {s.quotas.accounts.used}/{s.quotas.accounts.limit or \"Unlimited\"}')
+    print(f'  Clients:  {s.quotas.clients.used}/{s.quotas.clients.limit or \"Unlimited\"}')
+    print('-'*50)
+    print(f'Enabled Modules ({len(s.enabled_modules)}):')
+    print(', '.join(s.enabled_modules))
+    print('='*50)
+finally:
+    db.close()
+"
+                ;;
+            activate)
+                LIC_FILE="$1"
+                if [ -z "$LIC_FILE" ] || [ ! -f "$LIC_FILE" ]; then
+                    echo "[!] Error: License file not specified or file does not exist: $LIC_FILE" >&2
+                    echo "    Usage: sudo doez-cbs license activate /path/to/license.lic" >&2
+                    exit 1
+                fi
+                sudo -E -u doez "$VENV_PYTHON" -c "
+import sys
+sys.path.insert(0, '$INSTALL_DIR/backend')
+try:
+    import doez_loader
+    doez_loader.install()
+except Exception:
+    pass
+from app.database import SessionLocal
+from app.licensing.services import activate_license
+with open('$LIC_FILE', 'r') as f:
+    token = f.read().strip()
+db = SessionLocal()
+try:
+    res = activate_license(db, token)
+    print(' ✓ License successfully activated!')
+    print(f'   Organization: {res.organization_name}')
+    print(f'   Type:         {res.license_type.upper()}')
+    print(f'   Modules:      {len(res.enabled_modules)} enabled')
+except Exception as e:
+    print(f'[!] Activation failed: {e}', file=sys.stderr)
+    sys.exit(1)
+finally:
+    db.close()
+"
+                ;;
+            issue)
+                echo "[!] Notice: License minting is restricted to the Sovereign Authority Engine (Port 8005) or Vendor Authority CLI." >&2
+                echo "    To activate an issued license file on this appliance, run: sudo doez-cbs license activate <file.lic>" >&2
+                ;;
+            *)
+                echo "Usage: sudo doez-cbs license [fingerprint | status | activate <file.lic> | issue]"
+                ;;
+        esac
+        ;;
+
+    ssl)
+        SUBCMD="$2"
+        shift 2 || true
+        case "$SUBCMD" in
+            status)
+                echo "=== [ SSL / TLS Certificate Status ] ==="
+                if [ -f "/etc/ssl/certs/doez-cbs.crt" ]; then
+                    echo "Certificate: /etc/ssl/certs/doez-cbs.crt"
+                    echo "Key:         /etc/ssl/private/doez-cbs.key"
+                    openssl x509 -in /etc/ssl/certs/doez-cbs.crt -noout -subject -issuer -dates
+                else
+                    echo "[!] No certificate found at /etc/ssl/certs/doez-cbs.crt"
+                fi
+                ;;
+            renew-selfsigned)
+                echo " -> Generating fresh self-signed certificate for Port 443..."
+                mkdir -p /etc/ssl/certs /etc/ssl/private
+                chmod 700 /etc/ssl/private
+                openssl req -x509 -nodes -days 3650 -newkey rsa:2048 \
+                    -keyout /etc/ssl/private/doez-cbs.key \
+                    -out /etc/ssl/certs/doez-cbs.crt \
+                    -subj "/C=RW/ST=Kigali/L=Kigali/O=DOEZ CBS/OU=Core Banking System/CN=localhost"
+                chmod 600 /etc/ssl/private/doez-cbs.key
+                chmod 644 /etc/ssl/certs/doez-cbs.crt
+                systemctl reload nginx || true
+                echo " ✓ Fresh self-signed SSL certificate installed and Nginx reloaded."
+                ;;
+            certbot)
+                DOMAIN="$1"
+                if [ -z "$DOMAIN" ]; then
+                    echo "Usage: sudo doez-cbs ssl certbot <your-domain.com>" >&2
+                    exit 1
+                fi
+                if ! command -v certbot &> /dev/null; then
+                    echo " -> Installing certbot and python3-certbot-nginx..."
+                    apt-get update && apt-get install -y certbot python3-certbot-nginx
+                fi
+                echo " -> Requesting official Let's Encrypt SSL certificate for $DOMAIN..."
+                certbot --nginx -d "$DOMAIN" --non-interactive --agree-tos --register-unsafely-without-email || certbot --nginx -d "$DOMAIN"
+                ;;
+            *)
+                echo "Usage: sudo doez-cbs ssl [status | renew-selfsigned | certbot <domain>]"
+                ;;
+        esac
+        ;;
+
+    version|--version|-v)
+        echo "DOEZ Core Banking System (CBS) v1.1.0"
+        ;;
+
+    help|--help|-h|*)
+        show_help
+        ;;
+esac
+
+exit 0

@@ -1,0 +1,8 @@
+REGIME  	REGIME Description 
+B	Imports
+C	Imports
+E	Exports
+X	Exports
+R	Re - Exports
+S	Temporary Exports(SUSPENSIVE)
+NA	NOT APPLICABLE

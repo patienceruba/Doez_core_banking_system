@@ -1,0 +1,7 @@
+Transaction_Type_Code	Transaction_Type
+MM	Mobile money
+MB	Mobile banking 
+IB	Internet banking 
+CASH	Cash 
+OTHER	Others 
+NA	Not Applicable

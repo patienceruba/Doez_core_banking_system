@@ -1,0 +1,1 @@
+"""Cheques Management Module."""

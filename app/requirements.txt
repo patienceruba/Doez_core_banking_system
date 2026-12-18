@@ -1,0 +1,10 @@
+fastapi[standard]
+uvicorn
+psycopg2-binary
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+bcrypt
+passlib[bcrypt]
+pillow

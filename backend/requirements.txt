@@ -1,0 +1,13 @@
+fastapi[standard]
+uvicorn
+psycopg2-binary
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+bcrypt
+passlib[bcrypt]
+python-jose[cryptography]
+pillow
+numpy
+pandas

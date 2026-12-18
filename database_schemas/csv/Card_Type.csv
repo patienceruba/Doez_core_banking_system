@@ -1,0 +1,6 @@
+Card_Type	Card_Type_Description 
+DC	Debit Card
+CC	Credit Card
+PC	Prepaid Card
+SC	Smart Card
+AC	ATM Only Card

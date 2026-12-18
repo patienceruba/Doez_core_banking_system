@@ -1,0 +1,2457 @@
+FRL_LINE	FRL_DESCRIPTION	FRL_TYPE	FRL Type description	FRL LINE TC-KIRA	FRL_DESCRIPTION TC-KIRA	FRL_TYPE	FRL Type description
+F1110010	Cash - In -Hand (LCY)	10	Asset				
+F1110020	Cash - In -Hand (FCY)	10	Asset				
+F1110030	Cash - In -Vault (LCY)	10	Asset	101111	Cash in Vault at Main outlet                                        	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101112	Teller 1/FRW                                                                	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101113	Teller 2/FRW	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101114	Teller 3/FRW	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101211	Cash in Vault at Nyabugogo outlet -RWF	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101212	Teller 1/FRW                                                                	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101213	Teller 2/FRW	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101214	Teller 3/FRW	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101221	Cash in Vault at Nyabugogo-Gatenga outlet-RWF	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101222	Teller 1/FRW                                                                	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101223	Teller 2/FRW	AC	
+F1110030	Cash - In -Vault (LCY)	10	Asset	101224	Teller 3/FRW	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101111	Cash in Vault at Main outlet-EUR	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101112	Teller 1/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101113	Teller 2/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101114	Teller 3/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101111	Cash in Vault at Main outlet-GBP	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101112	Teller 1/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101113	Teller 2/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101114	Teller 3/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101111	Cash in Vault at Main outlet-USD	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101112	Teller 1/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101113	Teller 2/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101114	Teller 3/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101211	Cash in Vault at Nyabugogo outlet -EUR	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101212	Teller 1/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101213	Teller 2/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101214	Teller 3/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101211	Cash in Vault at Nyabugogo outlet -GBP	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101212	Teller 1/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101213	Teller 2/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101214	Teller 3/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101211	Cash in Vault at Nyabugogo outlet -USD	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101212	Teller 1/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101213	Teller 2/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101214	Teller 3/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101221	Cash in Vault at Nyabugogo-Gatenga outlet-EUR	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101222	Teller 1/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101223	Teller 2/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101224	Teller 3/EURO                                                               	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101221	Cash in Vault at Nyabugogo-Gatenga outlet-GBP	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101222	Teller 1/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101223	Teller 2/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101224	Teller 3/GBP                                                         	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101221	Cash in Vault at Nyabugogo-Gatenga outlet-USD	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101222	Teller 1/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101223	Teller 2/USD                                                             	AC	
+F1110040	Cash - In -Vault (FCY)	10	Asset	101224	Teller 3/USD                                                             	AC	
+F1110050	Cash - In -ATM (LCY)	10	Asset				
+F1110060	Cash - In -ATM (FCY)	10	Asset				
+F1110070	Cash - In -Transit (LCY)	10	Asset				
+F1110080	Cash - In -Transit (FCY)	10	Asset				
+F1110090	Cash and cash equivalents	10	Asset				
+F1110100	Cash items in the process of collection LCY	10	Asset				
+F1110110	Cash items in the process of collection FCY	10	Asset				
+F1110120	Precious Metal	10	Asset				
+	Total Cash Balances	10	Asset				
+F1120210	Balances with Central Bank (LCY)	10	Asset				
+F1120220	Balances with Central Bank (FCY)	10	Asset				
+F1120230	Regulatory Reserve with Central Bank	10	Asset				
+F1120290	Other  demand deposits  with BNR	10	Asset				
+	Balances with Central Bank	10	Asset				
+F1120310	Balances with Banks in Rwanda (LCY)	10	Asset	121111	Current account_I&M Bank Rwanda Ltd                                      	AC	
+F1120310	Balances with Banks in Rwanda (LCY)	10	Asset	121112	Current account_Bank of Kigali Ltd                                       	AC	
+F1120310	Balances with Banks in Rwanda (LCY)	10	Asset	121113	Current account_BPR                                                      	AC	
+F1120310	Balances with Banks in Rwanda (LCY)	10	Asset	121114	Current account_Equity Bank Rwanda Ltd                                   	AC	
+F1120310	Balances with Banks in Rwanda (LCY)	10	Asset	121115	I&M Bank-VISA CARD	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121121	Current account_I&M Bank Rwanda Ltd/USD                                    	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121122	Current account_Bank of Kigali Ltd/USD                                      	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121123	Current account_BPR/USD                                                   	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121124	Current account_Equity Bank Rwanda Ltd/USD                                	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121125	Current account_I&M Bank Rwanda Ltd/EURO                                   	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121126	Current account_Bank of Kigali Ltd/EURO                                    	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121127	Current account_BPR/EURO                                                   	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121128	Current account_Equity Bank Rwanda Ltd/EURO                                	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	121129	Current account_I&M Bank Rwanda Ltd/GBP                              	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	1211210	Current account_Bank of Kigali Ltd/GBP                                   	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	1211211	Current account_BPR/GBP                                               	AC	
+F1120315	Balances with Banks in Rwanda (FCY)	10	Asset	1211212	Current account_Equity Bank Rwanda Ltd/GBP                             	AC	
+F1120317	Fixed Term Deposits With Banks In Rwanda (LCY)	10	Asset	121311	Fixed term account_I&M Bank Rwanda Ltd                                      	AC	
+F1120317	Fixed Term Deposits With Banks In Rwanda (LCY)	10	Asset	121312	Fixed term account_Bank of Kigali Ltd                                       	AC	
+F1120317	Fixed Term Deposits With Banks In Rwanda (LCY)	10	Asset	121313	Fixed term account_BPR                                                      	AC	
+F1120317	Fixed Term Deposits With Banks In Rwanda (LCY)	10	Asset	121314	Fixed term account_Equity Bank Rwanda Ltd                                   	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121321	Fixed term account_I&M Bank Rwanda Ltd/USD                                    	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121322	Fixed term account_Bank of Kigali Ltd/USD                                      	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121323	Fixed term account_BPR/USD                                                   	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121324	Fixed term account_Equity Bank Rwanda Ltd/USD                                	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121325	Fixed term account_I&M Bank Rwanda Ltd/EURO                                   	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121326	Fixed term account_Bank of Kigali Ltd/EURO                                    	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121327	Fixed term account_BPR/EURO                                                   	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121328	Fixed term account_Equity Bank Rwanda Ltd/EURO                                	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	121329	Fixed term account_I&M Bank Rwanda Ltd/GBP                          	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	1213210	Fixed term account_Bank of Kigali Ltd/GBP                               	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	1213211	Fixed term account_BPR/GBP                                           	AC	
+F1120319	Fixed Term Deposits With Banks In Rwanda (FCY)	10	Asset	1213212	Fixed term account_Equity Bank Rwanda Ltd/GBP                                    	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1221	MTN Mobile Money                                                        	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1222	Airtel Money                                                  	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1223	MOBICASH                                                                 	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1224	MTN push and pull	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1225	Airtel push and pull                                                  	AC	
+F1120330	Balances with assimilated banks and other FI in Rwanda (LCY)	10	Asset	1226	Ecash transactions	AC	
+F1120335	Balances with assimilated banks and other FI in Rwanda (FCY)	10	Asset				
+F1120340	Postal Accounts (LCY)	10	Asset				
+F1120345	Postal Accounts (FCY)	10	Asset				
+F1120350	Due from Central Banks, banks and other FI abroad (LCY)	10	Asset				
+F1120355	Due from Central Banks, banks and other FI abroad (FCY)	10	Asset				
+F1120360	Other demand deposits with Central Banks, banks and other FI abroad	10	Asset				
+F1120365	Accrual receivable interests with the banks & other FI (LCY)	10	Asset	121219	Accrual receivable interests on saving in FRW	AC	
+F1120370	Accrual receivable interests with the banks & other FI (FCY)	10	Asset	1213219	Accrual receivable interests on fixed term account in USD                              	AC	
+F1120370	Accrual receivable interests with the banks & other FI (FCY)	10	Asset	1213219	Accrual receivable interests on fixed term account in EURO                            	AC	
+F1120370	Accrual receivable interests with the banks & other FI (FCY)	10	Asset	1213219	Accrual receivable interests on fixed term account in GBP                          	AC	
+	Balance with Banks and Other FIs	10	Asset				
+F1120410	Nostro Accounts USD	10	Asset				
+F1120415	Nostro Accounts GBP	10	Asset				
+F1120420	Nostro Accounts EUR	10	Asset				
+F1120425	Nostro Accounts JPY	10	Asset				
+F1120430	Nostro Accounts ZAR	10	Asset				
+F1120435	Nostro Accounts CHF	10	Asset				
+F1120440	Nostro Accounts CNY	10	Asset				
+F1120445	Nostro Accounts Other Currencies	10	Asset				
+F1120450	Nostro Local Banks	10	Asset				
+	Nostro Accounts with Banks	10	Asset				
+F1120510	Fixed Term Deposits with Banks Abroad  USD	10	Asset				
+F1120515	Fixed Term Deposits with Banks Abroad  GBP	10	Asset				
+F1120520	Fixed Term Deposits with Banks Abroad  EUR	10	Asset				
+F1120525	Fixed Term Deposits with Banks Abroad  JPY	10	Asset				
+F1120530	Fixed Term Deposits with Banks Abroad  ZAR	10	Asset				
+F1120535	Fixed Term Deposits with Banks Abroad  CHF	10	Asset				
+F1120540	Fixed Term Deposits with Banks Abroad  CNY	10	Asset				
+F1120545	Fixed Term Deposits with Banks Abroad  Other Currencies	10	Asset				
+	Fixed Term Deposits with Banks Banks Abroad	10	Asset				
+F1120610	IMF Quota	10	Asset				
+F1120615	Due from Government of Rwanda	10	Asset				
+F1120620	Consolidated Debt to Government	10	Asset				
+F1120625	Interest on Government Overdraft	10	Asset				
+	IMF and Govt Debts	10	Asset				
+	Cash and Bank Balances	10	Asset				
+F1150010	Overnight reverse repurchase agreement BNR	10	Asset				
+F1150015	Overnight reverse repurchase agreement Other Banks	10	Asset				
+F1150020	Term reverse repurchase agreement BNR	10	Asset				
+F1150025	Term reverse repurchase agreement Other Banks	10	Asset				
+F1150030	Clients reverse repurchase agreement (LCY)	10	Asset				
+F1150035	Clients reverse repurchase agreement (FCY)	10	Asset				
+F1150040	Finance loans to banks and other FI (LCY)	10	Asset				
+F1150045	Finance loans to banks and other FI (FCY)	10	Asset				
+F1150050	Subordinated loans to banks and other FI (LCY)	10	Asset				
+F1150055	Subordinated loans to banks and other FI (FCY)	10	Asset				
+F1150060	Other overdrawn accounts (LCY)	10	Asset				
+F1150065	Other overdrawn accounts (FCY)	10	Asset				
+F1150070	Accrual receivable interest on REPO, loans and other OD accounts (LCY)	10	Asset				
+F1150075	Accrual receivable interest on REPO, loans and other OD accounts (FCY)	10	Asset				
+	Reverse repurchase agreement, loans and other OD accounts	10	Asset				
+F1150110	Sovereigns and Central Banks	10	Asset				
+F1150115	Non  Central  Government Public Sector Entities (PSEs)	10	Asset				
+F1150120	Multilateral Development Banks Sector (MDBs)	10	Asset				
+F1150125	Group Bank- Parent, Branch, Subsidiary or Affiliate	10	Asset				
+F1150130	Group non-bank entities	10	Asset				
+F1150135	Other banks	10	Asset				
+F1150140	Non-Financial Corporations-Industrial & commercial private sector	10	Asset				
+F1150145	Non-Financial Corporations-Financial Intermediaries & auxiliaries	10	Asset				
+F1150150	Non-Financial Corporations-Securities Firms	10	Asset				
+	FINANCIAL  ASSETS AT FAIR VALUE  THROUGH  PROFIT AND LOSS	10	Asset				
+F1150210	Assets in Union Credit Group (LCY)	10	Asset				
+F1150220	Assets in Union Credit Group (FCY)	10	Asset				
+	Total Assets in Union Credit Group	10	Asset				
+F1200010	Due from inter-group (LCY)	10	Asset				
+F1200020	Due from inter-group (FCY)	10	Asset				
+F1200030	Finances with Subsidiries Abroad (LCY)	10	Asset				
+F1200040	Finances with Subsidiries Abroad (FCY)	10	Asset				
+F1200050	Loans and receivables Insurers	10	Asset				
+F1200060	Loans and receivables RDB	10	Asset				
+	Inter-group Operations with Parent, Subsidiaries and Branches abroad)	10	Asset				
+F1200110	Receivables in transit on Travellers Cheque	10	Asset				
+F1200120	Receivables in transit on unpaid cheques returned to Clearing	10	Asset				
+F1200130	Other receivables in transit on payment facilities	10	Asset				
+F1200140	Other receivables in transit	10	Asset				
+	Receivables in Transit	10	Asset				
+F1200210	Substandard, doubtful and loss loans (LCY)	10	Asset				
+F1200220	Substandard, doubtful and loss loans (FCY)	10	Asset				
+F1200230	Suspended interests (LCY)	10	Asset				
+F1200240	Suspended interests (FCY)	10	Asset				
+F1200250	Accrual receivable interests (LCY)	10	Asset				
+F1200260	Accrual receivable interests (FCY)	10	Asset				
+	Non Performing Debts	10	Asset				
+F1200310	Treasury Bills AFS	10	Asset				
+F1200311	Debt Securities HTM Unquoted	10	Asset				
+F1200312	Debt Securities HTM quoted	10	Asset				
+F1200313	Debt Securities	10	Asset				
+F1200314	Accr re interests on financial instrument HTM	10	Asset				
+F1200315	Other debt securities	10	Asset				
+F1200320	Securities of portfolio activity	10	Asset				
+F1200325	Other registered securities available for sale	10	Asset				
+F1200330	Accrual receivable interests on financial instruments AFS	10	Asset				
+F1200335	Sovereigns and Central Banks	10	Asset				
+F1200340	Non Central Government Public Sector Entities (PSEs)	10	Asset				
+F1200345	Multilateral Development Banks Sector (MDBs)	10	Asset				
+F1200350	Group Bank- Parent, Branch, Subsidiary Or Affiliate	10	Asset				
+F1200355	Group Non-Bank Entities	10	Asset				
+F1200360	Other Banks	10	Asset				
+F1200365	Non-Financial Corporations-Industrial & Commercial Private Sector	10	Asset				
+F1200370	Non-Financial Corporations-Financial Intermediaries & Auxiliaries	10	Asset				
+F1200375	Non-Financial Corporations-Securities Firms	10	Asset				
+	Financial Instruments Available for Sale	10	Asset				
+F1200410	Treasury Bills HFT	10	Asset	3013	Other treasury bills                                                     	AC	
+F1200411	Equities HFT	10	Asset	3017	Equity investments                                                       	AC	
+F1200412	Government ,Treasury Bonds HFT	10	Asset	3011	Government treasury bills                                                	AC	
+F1200412	Government ,Treasury Bonds HFT	10	Asset	3012	Government bonds                                                         	AC	
+F1200420	Other Debt Securities	10	Asset	3014	Other bonds and debentures                                               	AC	
+F1200420	Other Debt Securities	10	Asset	3015	Other securities                                                         	AC	
+F1200420	Other Debt Securities	10	Asset	3016	Hedged assets                                                            	AC	
+F1200430	Registered securities	10	Asset				
+F1200440	Borrowed securities	10	Asset				
+F1200450	Accrual receivable interests on financial instruments HFT	10	Asset	3018	Accrual receivable from financial investment                               	AC	
+	Financial instruments Held for Trading	10	Asset				
+F1200510	Treasury Bills HTM	10	Asset				
+F1200511	Government ,Treasury Bonds HTM	10	Asset				
+F1200515	Other Debt Securities	10	Asset				
+F1200520	Accrual receivable interests on financial instruments HTM	10	Asset				
+F1200525	Central Banks	10	Asset				
+F1200530	Non Central Government Public Sector Entities (PSEs)	10	Asset				
+F1200535	Multilateral Development Banks Sector (MDBS)	10	Asset				
+F1200540	Group Bank- Parent, Branch, Subsidiary Or Affiliate	10	Asset				
+F1200545	Group Non-Bank Entities	10	Asset				
+F1200550	Other Banks	10	Asset				
+F1200555	Non-Financial Corporations-Industrial & Commercial Private Sector	10	Asset				
+F1200560	Non-Financial Corporations-Financial Intermediaries & Auxiliaries	10	Asset				
+	Financial Instruments Held to Maturity	10	Asset				
+F1200610	Government ,Treasury Bonds HFT	10	Asset				
+F1200615	Derivatives HTF	10	Asset				
+F1200620	Equity instruments HFT Quoted	10	Asset				
+F1200625	Debt securities HTF Quoted	10	Asset				
+F1200630	Equity instruments HFT Unquoted	10	Asset				
+F1200635	Debt securities HTF Unquoted	10	Asset				
+F1200640	Derivatives Pledged as collateral	10	Asset				
+F1200645	Equity instruments Pledged as collateral	10	Asset				
+F1200650	Debt securities Pledged as collateral	10	Asset				
+F1200655	Derivatives FVTPL	10	Asset				
+F1200660	Equity instruments FVTPL	10	Asset				
+F1200665	Debt securities FVTPL	10	Asset				
+F1200670	Government ,Treasury Bonds AFS	10	Asset				
+F1200675	Equity instruments AFS Quoted	10	Asset				
+F1200680	Debt securities AFS Quoted	10	Asset				
+F1200685	Equity instruments AFS Unquoted	10	Asset				
+F1200690	Debt securities AFS Unquoted	10	Asset				
+F1200695	Accrual receivable interests on fin instr AFS	10	Asset				
+F1200700	Equity instruments AFS Pledged as collateral	10	Asset				
+F1200705	Debt securities AFS Pledged as collateral	10	Asset				
+	Financial Assets HFT	10	Asset				
+	Total Financial Instruments	10	Asset				
+F1210010	Equity investment	10	Asset				
+F1210015	Investment in subsidiaries	10	Asset				
+F1210020	Investment in securities/equities	10	Asset				
+F1210025	Investments in affiliates	10	Asset				
+F1210030	Investments in properties	10	Asset				
+F1210035	Allowance to abroad branches	10	Asset				
+F1210040	Sovereigns And Central Banks	10	Asset				
+F1210045	Non Central Government Public Sector Entities (Pses)	10	Asset				
+F1210050	Multilateral Development Banks Sector (MDBSs)	10	Asset				
+F1210055	Group Bank- Parent, Branch, Subsidiary Or Affiliate	10	Asset				
+F1210060	Group Non-Bank Entities	10	Asset				
+F1210065	Other Banks	10	Asset				
+F1210070	Non-Financial Corporations-Industrial & Commercial Private Sector	10	Asset				
+F1210075	Non-Financial Corporations-Financial Intermediaries & Auxiliaries	10	Asset				
+F1210080	Non-Financial Corporations-Securities Firms	10	Asset				
+	Total Other Investments	10	Asset				
+F1210110	Foreign Investment In USD	10	Asset				
+F1210115	Foreign Investment In EUR	10	Asset				
+F1210120	Foreign Investment In GBP	10	Asset				
+F1210125	Foreign Investment In JPY	10	Asset				
+F1210130	Foreign Investment In CNY	10	Asset				
+F1210135	Foreign Investment In CHF	10	Asset				
+F1210140	Foreign Investment In ZAR	10	Asset				
+F1210190	Foreign Investment In Other Ccy	10	Asset				
+	Total Foreign Investments	10	Asset				
+F1210210	Covers Receivable USD	10	Asset				
+F1210215	Covers Receivable GBP	10	Asset				
+F1210220	Covers Receivable EUR	10	Asset				
+F1210225	Covers Receivable JPY	10	Asset				
+F1210230	Covers Receivable CHF	10	Asset				
+F1210235	Covers Receivable CNY	10	Asset				
+F1210240	Covers Receivable ZAR	10	Asset				
+F1210290	Covers Receivable Other Currencies	10	Asset				
+	Total Covers Receivable	10	Asset				
+F1210310	Accrued Interest USD	10	Asset				
+F1210315	Accrued Interest USD	10	Asset				
+F1210320	Accrued Interest GBP	10	Asset				
+F1210325	Accrued Interest EUR	10	Asset				
+F1210330	Accrued Interest JPY	10	Asset				
+F1210335	Accrued Interest CHF	10	Asset				
+F1210340	Accrued Interest CNY	10	Asset				
+F1210345	Accrued Interest ZAR	10	Asset				
+F1210350	Accrued Interest Other Currencies	10	Asset				
+F1210355	Traveller Cheque American Express  In USD	10	Asset				
+F1210360	Traveller Cheque  American Express En Eur	10	Asset				
+F1210365	Other Foreign Assets	10	Asset				
+F1210370	Local Assets in Foreign currencies	10	Asset				
+F1210375	REPSS recovery Accounts	10	Asset				
+F1210380	Unpaid in DTS	10	Asset				
+F1210395	Other Local Assets in Foreign Currencies	10	Asset				
+	Total Accrued Interest and Other Foreign Assets	10	Asset				
+F1210410	Substandard, doubtful and loss loans	10	Asset				
+F1210420	Suspended interests	10	Asset				
+F1210430	Depreciation	10	Asset				
+F1210440	Accrual receivable interests	10	Asset				
+	Non Performing Debts	10	Asset				
+F1210510	Deposit receipts	10	Asset				
+F1210520	Issued deposit certificates	10	Asset				
+F1210530	Issued Bonds	10	Asset				
+F1210540	Other issued debt securities	10	Asset				
+F1210550	Accrual payable interests	10	Asset				
+	Issued debt securities	10	Asset				
+	Total Investment Securities	10	Asset				
+F1500010	Overdrawn Accounts (LCY)	10	Asset				
+F1500011	Provisions on NPL Overdrawn accounts(LCY)	10	Asset				
+F1500012	Non performing Overdrwawn accounts(LCY)	10	Asset				
+F1500013	Overdraft Accounts (FCY)	10	Asset				
+F1500014	Provisions on NPL Overdrawn accounts(FCY)	10	Asset				
+F1500015	Non performing Overdrawn accounts(FCY)	10	Asset				
+F1500016	Suspended Interest on Overdrawn A/C (LCY)	10	Asset				
+F1500017	Suspended Interest on Overdrawn A/C (FCY)	10	Asset				
+F1500018	Accrual Receivable Interest On Overdrawn Accounts (LCY)	10	Asset				
+F1500019	Accrual Receivable Interest On Overdrawn Accounts (FCY)	10	Asset				
+	Total Overdrawn Accounts	10	Asset				
+F1500050	Commercial debts on Rwanda (LCY)	10	Asset				
+F1500055	Commercial debts on Rwanda (FCY)	10	Asset				
+F1500060	Factoring Debts (LCY)	10	Asset				
+F1500065	Factoring Debts (FCY)	10	Asset				
+F1500070	Export loans (LCY)	10	Asset				
+F1500075	Export loans (FCY)	10	Asset				
+F1500080	Overnight Treasury Loans	10	Asset				
+F1500085	Term treasury loans (LCY)	10	Asset	2111	Overdraft & treasury loans                                                          	AC	
+F1500085	Term treasury loans (LCY)	10	Asset	2911	Watch loans for overdraft & treasury loans	AC	
+F1500085	Term treasury loans (LCY)	10	Asset	2912	Watch loans for overdraft & treasury loans                                                    	AC	
+F1500086	Non performing loans Treasury Loans(LCY)	10	Asset	2922	Substandards-NPLs overdraft & treasury loans                                                     	AC	
+F1500086	Non performing loans Treasury Loans(LCY)	10	Asset	2932	Doubtful-NPLs overdraft & treasury loans                                                     	AC	
+F1500086	Non performing loans Treasury Loans(LCY)	10	Asset	2952	Loss-NPLs overdraft & treasury loans                                                     	AC	
+F1500087	Provisions on NPL Treasury Loans(LCY)	10	Asset	29911	BS Provisions on normal-NPLs overdraft & treasury loans                                                   	AC	
+F1500087	Provisions on NPL Treasury Loans(LCY)	10	Asset	29921	BS Provisions on watch-NPLs overdraft & treasury loans                                                   	AC	
+F1500087	Provisions on NPL Treasury Loans(LCY)	10	Asset	29931	BS Provisions on substandards-NPLs overdraft & treasury loans                                                   	AC	
+F1500087	Provisions on NPL Treasury Loans(LCY)	10	Asset	29941	BS Provisions on doubtful-NPLs overdraft & treasury loans                                                   	AC	
+F1500087	Provisions on NPL Treasury Loans(LCY)	10	Asset	29951	BS Provisions on loss-NPLs overdraft & treasury loans                                                   	AC	
+F1500088	Suspended Interest on Treasury Loans (LCY)	10	Asset				
+F1500090	Term treasury loans (FCY)	10	Asset				
+F1500091	Non performing loans Treasury Loans(FCY)	10	Asset				
+F1500092	Provisions on NPL Treasury Loans(FCY)	10	Asset				
+F1500093	Suspended Interest on Treasury Loans (FCY)	10	Asset				
+F1500095	Seasonal and Stock Financing Loans (LCY)	10	Asset				
+F1500100	Seasonal and Stock Financing Loans (FCY)	10	Asset				
+F1500105	Market Financing Loans (LCY)	10	Asset				
+F1500110	Market Financing Loans (FCY)	10	Asset				
+F1500115	Advances on Financial Assets (LCY)	10	Asset				
+F1500120	Advances on Financial Assets (FCY)	10	Asset				
+F1500125	Treasury loans  Subsidiries Abroad (LCY)	10	Asset				
+F1500130	Treasury loans  Subsidiries Abroad (FCY)	10	Asset				
+F1500135	Other Treasury Loans (LCY)	10	Asset				
+F1500140	Other Treasury Loans (FCY)	10	Asset				
+F1500145	Accrual Receivable Interest on Treasury Loans (LCY)	10	Asset	2191	Accrual receivable interests on loans                                      		
+F1500150	Accrual Receivable Interest on Treasury Loans (FCY)	10	Asset				
+	Total Treasury loans	10	Asset				
+F1500210	Equipment loans (LCY)	10	Asset	2112	Equipment loans                                                         	AC	
+F1500210	Equipment loans (LCY)	10	Asset	2913	Watch loans for equipment loans	AC	
+F1500211	Non performing loans Equipment Loans(LCY)	10	Asset	2923	Substandards-NPLs equipment loans                                                     	AC	
+F1500211	Non performing loans Equipment Loans(LCY)	10	Asset	2933	Doubtful-NPLs equipment loans                                                     	AC	
+F1500211	Non performing loans Equipment Loans(LCY)	10	Asset	2953	Loss-NPLs equipment loans                                                     	AC	
+F1500212	Provisions on NPL Equipment Loans(LCY)	10	Asset	2991	BS Provisions on normal-NPLs equipment loans	AC	
+F1500212	Provisions on NPL Equipment Loans(LCY)	10	Asset	2992	BS Provisions on watch-NPLs equipment loans	AC	
+F1500212	Provisions on NPL Equipment Loans(LCY)	10	Asset	2993	BS Provisions on substandards-NPLs equipment loans	AC	
+F1500212	Provisions on NPL Equipment Loans(LCY)	10	Asset	2994	BS Provisions on doubtful-NPLs equipment loans	AC	
+F1500212	Provisions on NPL Equipment Loans(LCY)	10	Asset	2995	BS Provisions on loss-NPLs equipment loans	AC	
+F1500213	Suspended Interest on Equipment Loans (LCY)	10	Asset				
+F1500220	Equipment loans (FCY)	10	Asset				
+F1500221	Non performing loans Equipment Loans(FCY)	10	Asset				
+F1500222	Provisions on NPL Equipment Loans(FCY)	10	Asset				
+F1500223	Suspended Interest on Equipment Loans (FCY)	10	Asset				
+F1500230	Equipment Loans to Companies (LCY)	10	Asset				
+F1500240	Equipment Loans to Companies (FCY)	10	Asset				
+F1500250	Equipment Loans to Local Government (LCY)	10	Asset				
+F1500260	Equipment Loans to Local Government (FCY)	10	Asset				
+F1500270	Syndicated Equipment Loans (LCY)	10	Asset				
+F1500280	Syndicated Equipment Loans (FCY)	10	Asset				
+F1500290	Other Equipment Loans (LCY)	10	Asset				
+F1500300	Other Equipment Loans (FCY)	10	Asset				
+F1500310	Accrual Receivable Interest on Equipment Loans (LCY)	10	Asset				
+F1500320	Accrual Receivable Interest on Equipment Loans (FCY)	10	Asset				
+	Total Equipment loans	10	Asset				
+F1500410	Consumer loans (LCY)	10	Asset	2113	Consumer loans                                                           	AC	
+F1500410	Consumer loans (LCY)	10	Asset	2115	Other loans	AC	
+F1500410	Consumer loans (LCY)	10	Asset	2914	Watch loans for consumer loans	AC	
+F1500410	Consumer loans (LCY)	10	Asset	2916	Watch loans for other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2924	Substandards-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2926	Substandards-NPLs for other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2934	Doubtful-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2936	Doubtful-NPLs for other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2954	Loss-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	2956	Loss-NPLs for other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29913	BS Provisions on normal-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29915	BS Provisions on normal-NPLs other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29923	BS Provisions on watch-NPLs Consumer Loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29925	BS Provisions on watch-NPLs other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29933	BS Provisions on substandards-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29935	BS Provisions on substandards-NPLs other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29943	BS Provisions on doubtful-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29945	BS Provisions on doubtful-NPLs other loans                                       	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29953	BS Provisions on loss-NPLs consumer loans	AC	
+F1500411	Non performing loans Consumer Loans(LCY)	10	Asset	29955	BS Provisions on loss-NPLs other loans                                       	AC	
+F1500413	Suspended Interests On Consumer Loans (LCY)	10	Asset				
+F1500420	Consumer loans (FCY)	10	Asset				
+F1500421	Non performing loans Consumer Loans(FCY)	10	Asset				
+F1500422	Provisions on NPL Consumer Loans(FCY)	10	Asset				
+F1500423	Suspended Interests On Consumer Loans (FCY)	10	Asset				
+F1500430	Allocated Consumer Loans (LCY)	10	Asset				
+F1500440	Allocated Consumer Loans (FCY)	10	Asset				
+F1500450	Non Allocated Consumer Loans (LCY)	10	Asset				
+F1500460	Non Allocated Consumer Loans (FCY)	10	Asset				
+F1500470	Retail lending/Consumer Loans-Households	10	Asset				
+F1500480	Accrual Receivable Interests on Consumer Loans (LCY)	10	Asset				
+F1500490	Accrual Receivable Interests On Consumer Loans (LCY)	10	Asset				
+	Total Consumer loans	10	Asset				
+F1500510	Mortgage Loans (LCY)	10	Asset	2114	Mortgage loans                                                           	AC	
+F1500510	Mortgage Loans (LCY)	10	Asset	2915	Watch loans for mortgage loans	AC	
+F1500511	Non performing loans Mortgage Loan (LCY)	10	Asset	2925	Substandards-NPLs mortgage loans	AC	
+F1500511	Non performing loans Mortgage Loan (LCY)	10	Asset	2935	Doubtful-NPLs mortgage loans	AC	
+F1500511	Non performing loans Mortgage Loan (LCY)	10	Asset	2955	Loss-NPLs mortgage loans	AC	
+F1500512	Provisions on NPL Mortgage Loan(LCY)	10	Asset	29914	BS Provisions on normal-NPLs mortgage loans	AC	
+F1500512	Provisions on NPL Mortgage Loan(LCY)	10	Asset	29924	BS Provisions on watch-NPLs mortgage loans	AC	
+F1500512	Provisions on NPL Mortgage Loan(LCY)	10	Asset	29934	BS Provisions on substandards-NPLs mortgage loans	AC	
+F1500512	Provisions on NPL Mortgage Loan(LCY)	10	Asset	29944	BS Provisions on doubtful-NPLs mortgage loans	AC	
+F1500512	Provisions on NPL Mortgage Loan(LCY)	10	Asset	29954	BS Provisions on loss-NPLs mortgage loans	AC	
+F1500513	Suspended Interests on Mortgage Loan (LCY)	10	Asset				
+F1500515	Mortgage Loans (FCY)	10	Asset				
+F1500516	Non performing loans Mortgage Loan (FCY)	10	Asset				
+F1500517	Provisions on NPL Mortgage Loan(FCY)	10	Asset				
+F1500518	Suspended Interests on Mortgage Loan (FCY)	10	Asset				
+F1500520	Residential Mortgage Loans (LCY)	10	Asset				
+F1500525	Residential Mortgage Loans (FCY)	10	Asset				
+F1500530	Mortgage Loans to Promoters (LCY)	10	Asset				
+F1500535	Mortgage Loans To Promoters (LCY)	10	Asset				
+F1500540	Non-Financial Corporations-Commercial Mortgages	10	Asset				
+F1500545	Residential  Mortgages-Households	10	Asset				
+F1500550	Accrual Receivable Interests on Mortgage Loan (LCY)	10	Asset				
+F1500555	Accrual Receivable Interests on Mortgage Loan (FCY)	10	Asset				
+	Total Mortgage loans	10	Asset				
+F1500610	Finance Lease (LCY)	10	Asset				
+F1500611	Non performing loans Finance Lease(LCY)	10	Asset				
+F1500612	Provisions on NPL Finance Lease(LCY)	10	Asset				
+F1500613	Suspended Interests on Finance Lease (LCY)	10	Asset				
+F1500620	Finance Lease (FCY)	10	Asset				
+F1500621	Non performing loans Finance Lease(FCY)	10	Asset				
+F1500622	Provisions on NPL Finance Lease(FCY)	10	Asset				
+F1500623	Suspended Interests on Finance Lease (FCY)	10	Asset				
+F1500630	Intangible Fixed Assets Finance Lease (LCY)	10	Asset				
+F1500640	Intangible Fixed Assets Finance Lease (FCY)	10	Asset				
+F1500650	Furniture Finance Lease (LCY)	10	Asset				
+F1500660	Furniture Finance Lease (FCY)	10	Asset				
+F1500670	Tangible Fixed Assets Finance Lease (LCY)	10	Asset				
+F1500680	Tangible Fixed Assets Finance Lease (FCY)	10	Asset				
+F1500690	Accrual Receivable Interests on Finance Lease (LCY)	10	Asset				
+F1500700	Accrual Receivable Interests on Finance Lease (FCY)	10	Asset				
+	Total Finance Lease	10	Asset				
+F1500810	Loans And Advances To Banks	10	Asset				
+F1500815	Loans To The Agriculture Sector And Agro Business Sector	10	Asset				
+F1500820	Other Loans To Banks	10	Asset				
+F1500825	Accrued Interest On Loans To Banks	10	Asset				
+F1500830	Loans And Advances To Staff	10	Asset				
+F1500835	Car Loans	10	Asset				
+F1500840	Housing Loans	10	Asset				
+F1500845	Motorcycle Loans	10	Asset				
+F1500850	Pension Fund Advance	10	Asset				
+F1500855	Special Advance	10	Asset				
+F1500860	Salary Advance	10	Asset				
+F1500865	Advance To Agaciro	10	Asset				
+F1500870	Other Advances To The Staff In Place	10	Asset				
+F1500875	Medical Fees To Be Deducted On Staff Salary	10	Asset				
+F1500880	House Insurance To Be Deducted On Staff Salary	10	Asset				
+F1500885	Car Insurance To Be Deducted On Staff Salary	10	Asset				
+F1500890	Medical Fees Form Staff	10	Asset				
+F1500895	Car Insur Form Staff	10	Asset				
+F1500900	House Insur Form Staff	10	Asset				
+F1500905	Loans And Advances To Former Staff	10	Asset				
+F1500910	Former Staff - Car Loans	10	Asset				
+F1500915	Former Staff - Housing Loans	10	Asset				
+F1500920	Former Staff - Motorcycle Loans	10	Asset				
+F1500925	Former Staff - Pension Fund Advance	10	Asset				
+F1500930	Former Staff - Special Advance	10	Asset				
+F1500935	Former Staff - Salary Advance	10	Asset				
+F1500940	Former Staff - Advance To Agaciro	10	Asset				
+F1500945	Former Staff - Other Advances To The Staff In Place	10	Asset				
+F1500950	Outstanding On  Housing Loan	10	Asset				
+F1500955	Outstanding On Motor Vehicles Loan	10	Asset				
+F1500960	Outstanding On Salary Advance	10	Asset				
+F1500965	Former Staff Medical Fees	10	Asset				
+F1500970	Former Staff Fire Insurance	10	Asset				
+F1500975	Former Staff Car Insurance	10	Asset				
+F1500980	Other Loans of Clients (LCY)	10	Asset				
+F1500985	Other Loans of Clients (FCY)	10	Asset				
+F1500990	Reverse Repurchase Agreement with Clients (LCY)	10	Asset				
+F1500995	Reverse Repurchase Agreement with Clients (FCY)	10	Asset				
+F1501000	Loans to Financial Clients (LCY)	10	Asset				
+F1501005	Loans to Financial Clients (FCY)	10	Asset				
+F1501010	Subordinated Loans to Clients (LCY)	10	Asset				
+F1501015	Subordinated Loans to Clients (FCY)	10	Asset				
+F1501020	Other Debts to Clients (LCY)	10	Asset				
+F1501025	Other Debts to Clients (FCY)	10	Asset				
+F1501030	Accrual Receivable Interests on other Loans of Clients (LCY)	10	Asset				
+F1501035	Accrual Receivable Interests on other Loans of Clients (FCY)	10	Asset				
+F1501040	Other loans and advances	10	Asset				
+F1501041	Due from Insurance Brokers	10	Asset				
+	Total Other Loans to Clients and Banks	10	Asset				
+F1510010	Receivables in transit on payment facilities	10	Asset				
+F1510020	Other Receivables In Transit	10	Asset				
+	Receivables In Transit	10	Asset				
+F1510110	Non performing loans (LCY)	10	Asset				
+F1510120	Non performing loans (FCY)	10	Asset				
+	Non Performing Loans	10	Asset				
+F1510210	Substandard, Doubtful And Loss Loans (LCY)	10	Asset				
+F1510220	Substandard, Doubtful And Loss Loans (FCY)	10	Asset				
+	Total Substandard, doubtful and loss loans	10	Asset				
+F1510310	Suspended Interests (LCY)	10	Asset				
+F1510320	Suspended Interests (FCY)	10	Asset				
+F1510330	Allowance for Bad Debts	10	Asset				
+	Total Suspended Interest	10	Asset				
+F1510410	Depreciation NPLs (LCY)	10	Asset				
+F1510420	Depreciation NPLs (FCY)	10	Asset				
+	Total Depreciation	10	Asset				
+	Net Advances	10	Asset				
+F1600350	Reinsurance receivables	10	Asset				
+F1600435	Def comm expenses-Broker-at end of period	10	Asset				
+F1600530	Def comm expenses-Agent-at end of period	10	Asset				
+F1600625	Due from Insurance Brokers	10	Asset				
+F1600630	Due from insurance Agents	10	Asset				
+F1600635	Due from insurance companies	10	Asset				
+F1600640	Due from RDB	10	Asset				
+F1600645	Due from Connected person	10	Asset				
+F1600650	Deferred acquisition cost	10	Asset				
+F1600660	Premium receivables from policyholders	10	Asset				
+F1600665	Premium receivable from insurance companies 	10	Asset				
+F1600670	Re  Share in UPR	10	Asset				
+F1600675	Re Share in prov for Unexp risk 	10	Asset				
+F1600680	Re Share in reported claims 	10	Asset				
+F1600685	Re Share in Gross IBNR 	10	Asset				
+	Insurance 	10	Asset				
+F1700010	Land	10	Asset	41111	Land                                                                     	AC	
+F1700011	Accumulated Dep. - Land	10	Asset				
+F1700015	Properties, Buildings and Offices	10	Asset	41112	Buildings                                                                	AC	
+F1700016	Accumulated Dep. - Properties, Buildings And Offices	10	Asset	41121	Accumulated Depreciation Buildings                                                                	AC	
+F1700020	Share (Part) of Housing Companies	10	Asset				
+F1700021	Accumulated Dep. - Share (Part) Of Housing Companies	10	Asset				
+F1700025	Equipments, Furniture and IT	10	Asset	41114	IT Equipment	AC	
+F1700026	Accumulated Dep. - Equipment, Furniture And It	10	Asset	41123	Accumulated Depreciation IT Equipment                                                     	AC	
+F1700030	Vehicles	10	Asset	41115	Vehicles & motorcyles                                                              	AC	
+F1700031	Accumulated Dep. - Vehicles	10	Asset	41124	Accumulated Depreciation Vehicles & Motorcyles                                                              	AC	
+F1700035	Refurbishment and Installation	10	Asset				
+F1700036	Accumulated Dep. - Refurbishment And Installation	10	Asset				
+F1700040	Other tangible fixed assets	10	Asset	41116	Other Assets	AC	
+F1700041	Accumulated Dep. - Other Tangible Fixed Assets	10	Asset	41125	Accumulated Depreciation Other Assets	AC	
+F1700045	Operating lease	10	Asset				
+F1700046	Accumulated Dep. - Operating Lease	10	Asset				
+F1700047	Right-of-Use assets(ROU)	10	Asset				
+F1700048	Accumulated Dep-ROU asset	10	Asset				
+F1700049	Impairment  of ROU Asset	10	Asset				
+F1700050	Property, Plant and Equipment	10	Asset				
+F1700051	Accumulated Dep. - Property, Plant And Equipment	10	Asset				
+F1700055	Investment property	10	Asset				
+F1700056	Accumulated Dep. - Investment Property	10	Asset				
+F1700060	Fixed Assets in progress	10	Asset				
+F1700061	Accumulated Dep. - Fixed Assets In Progress	10	Asset				
+F1700065	WIP Buildings	10	Asset				
+F1700066	Accumulated Dep. - WIP Buildings	10	Asset				
+F1700070	WIP Motorvehicle	10	Asset				
+F1700071	Accumulated Dep. - WIP Motor vehicle	10	Asset				
+F1700075	WIP Freehold Land	10	Asset				
+F1700076	Accumulated Dep. - WIP Freehold Land	10	Asset				
+F1700080	WIP Softwares	10	Asset	41113	Computer software                                                   	AC	
+F1700081	Accumulated Dep. - WIP Software	10	Asset	41122	Accumulated Depreciation Computer Software                                                   	AC	
+F1700085	WIP Security Equipment	10	Asset				
+F1700086	Accumulated Dep. - WIP Security Equipment	10	Asset				
+F1700090	WIP Machine	10	Asset				
+F1700091	Accumulated Dep. - WIP Machine	10	Asset				
+F1700095	WIP Furniture And Fittings	10	Asset				
+F1700096	Accumulated Dep. - WIP Furniture And Fittings	10	Asset				
+F1700100	WIP Lift Equipment	10	Asset				
+F1700101	Accumulated Dep. - WIP Lift Equipment	10	Asset				
+F1700105	WIP Computer Equipment	10	Asset				
+F1700106	Accumulated Dep. - WIP Computer Equipment	10	Asset				
+F1700110	WIP-Nop Furniture&Fittings	10	Asset				
+F1700111	Accumulated Dep. - WIP Nop Furniture & Fittings	10	Asset				
+F1700115	WIP-Medical Equipment	10	Asset				
+F1700116	Accumulated Dep. - WIP Medical Equipment	10	Asset				
+F1700120	WIP Multimedia	10	Asset				
+F1700121	Accumulated Dep. - WIP Multimedia	10	Asset				
+F1700125	WIP-Investment Property	10	Asset				
+F1700126	Accumulated Dep. - WIP Investment Property	10	Asset				
+F1700130	Asset Clearing Account	10	Asset				
+F1700131	Accumulated Dep. - Asset Clearing Account	10	Asset				
+F1700135	Land Asset Clearing	10	Asset				
+F1700136	Accumulated Dep. - Land Asset Clearing	10	Asset				
+F1700140	Buildings Asset Clearing	10	Asset				
+F1700141	Accumulated Dep. - Buildings Asset Clearing	10	Asset				
+F1700145	Vehicles Asset Clearing	10	Asset				
+F1700146	Accumulated Dep. - Vehicles Asset Clearing	10	Asset				
+F1700150	Computer Equipment Asset Clearing	10	Asset				
+F1700151	Accumulated Dep. - Computer Equipment Asset Clearing	10	Asset				
+F1700155	Security Equipment Asset Clearing	10	Asset				
+F1700156	Accumulated Dep. - Security Equipment Asset Clearing	10	Asset				
+F1700160	Machines Asset Clearing	10	Asset				
+F1700161	Accumulated Dep. - Machines Asset Clearing	10	Asset				
+F1700165	Furniture And Fittings Asset Clearing	10	Asset				
+F1700166	Accumulated Dep. - Furniture And Fittings Asset Clearing	10	Asset				
+F1700170	Lift Equipment Asset Clearing	10	Asset				
+F1700171	Accumulated Dep. - Lift Equipment Asset Clearing	10	Asset				
+F1700175	Ripps Software Asset Clearing	10	Asset				
+F1700176	Accumulated Dep. - RIPPS Software Asset Clearing	10	Asset				
+F1700180	Software Asset Clearing	10	Asset				
+F1700181	Accumulated Dep. - Software Asset Clearing	10	Asset				
+F1700185	Deffered Cost/ Print Notes Clearing	10	Asset				
+F1700186	Accumulated Dep. - Deferred Cost/ Print Notes Clearing	10	Asset				
+F1700190	Deffered Cost/ Coins Clearing	10	Asset				
+F1700191	Accumulated Dep. - Deferred Cost/ Coins Clearing	10	Asset				
+F1700195	T24-Erp Systems	10	Asset				
+F1700196	Accumulated Dep. - T24-ERP Systems	10	Asset				
+F1700200	Nop Furn.&Fitt Clearing	10	Asset				
+F1700201	Accumulated Dep. - Nop Furn.&Fitt Clearing	10	Asset				
+F1700205	Medical Equipment Clearing	10	Asset				
+F1700206	Accumulated Dep. - Medical Equipment Clearing	10	Asset				
+F1700210	Multimedia Asset Clearing	10	Asset				
+F1700211	Accumulated Dep. - Multimedia Asset Clearing	10	Asset				
+F1700215	Investment Property Clearing	10	Asset				
+F1700216	Accumulated Dep. - Investment Property Clearing	10	Asset				
+F1700220	WIP Clearing	10	Asset				
+F1700221	Accumulated Dep. - WIP Clearing	10	Asset				
+F1700225	CIP Clearing- Building	10	Asset				
+F1700226	Accumulated Dep. - CIP Clearing- Building	10	Asset				
+F1700230	CIP Clearing- Motor Vechicle	10	Asset				
+F1700231	Accumulated Dep. - CIP Clearing- Motor Vehicle	10	Asset				
+F1700235	CIP Freehold Land	10	Asset				
+F1700236	Accumulated Dep. - CIP Freehold Land	10	Asset				
+F1700240	CIP Software Clearing	10	Asset				
+F1700241	Accumulated Dep. - CIP Software Clearing	10	Asset				
+F1700245	WIP Security Equip.Clearing	10	Asset				
+F1700246	Accumulated Dep. - WIP Security Equip. Clearing	10	Asset				
+F1700250	WIP Machinery Clearing	10	Asset				
+F1700251	Accumulated Dep. - WIP Machinery Clearing	10	Asset				
+F1700255	WIP Furn.&Fittings Clearing	10	Asset				
+F1700256	Accumulated Dep. - WIP Furn.&Fittings Clearing	10	Asset				
+F1700260	WIP Lift Clearing	10	Asset				
+F1700261	Accumulated Dep. - WIP Lift Clearing	10	Asset				
+F1700265	WIP Computer Eqip. Clearing	10	Asset				
+F1700266	Accumulated Dep. - WIP Computer Eqip. Clearing	10	Asset				
+F1700270	WIP Multimedia Clearing Account	10	Asset				
+F1700271	Accumulated Dep. - WIP Multimedia Clearing Account	10	Asset				
+F1700275	Advance On Fixed Asset Order In Progress	10	Asset				
+F1700276	Accumulated Dep. - Advance On Fixed Asset Order In Progress	10	Asset				
+F1700280	Machinery - Advance On Orders In Progress	10	Asset				
+F1700281	Accumulated Dep. - Machinery - Advance On Orders In Progress	10	Asset				
+	Fixed Tangible Assets	10	Asset				
+F1700310	Land of placement	10	Asset				
+F1700320	Building of Placement	10	Asset				
+F1700330	Other tangible fixed assets of placement	10	Asset				
+F1700340	Properties of Placement in progress	10	Asset				
+	Properties of Placement	10	Asset				
+F1700410	Depreciation of fixed tangible assets	10	Asset				
+F1700420	Depreciation of properties of placement	10	Asset				
+	Depreciation of Fixed Assets	10	Asset				
+F1700510	Impairment of fixed tangible assets	10	Asset				
+F1700520	Impairment of properties of placement	10	Asset				
+	Impairment of Fixed Assets	10	Asset				
+F1700610	Amortization Software	10	Asset				
+F1700620	RIPPS Software	10	Asset	41211	Completed software                                                       	AC	
+F1700630	Goodwill	10	Asset	41213	Goodwill	AC	
+F1700690	Other Intangible assets	10	Asset	41212	Software in progress                                                     	AC	
+F1700690	Other Intangible assets	10	Asset	41214	Brand                                                                    	AC	
+F1700690	Other Intangible assets	10	Asset	41215	Capitalized development costs                                            	AC	
+F1700690	Other Intangible assets	10	Asset	41216	Other capitalized costs                                                  	AC	
+	Total Intangible Assets	10	Asset				
+	Total Property: Plant & Equipment	10	Asset				
+F1800010	Amount due from Government	10	Asset				
+F1800020	Current Tax Assets	10	Asset	432	Current tax assets                                                       	AC	
+F1800030	Deferred tax assets	10	Asset	4410	Recoverable VAT (refund) 	AC	
+F1800040	Amount due from pension funds	10	Asset				
+F1800050	Amount due from employees	10	Asset	443	Receivables from staffs                                                   	AC	
+F1800060	Client accounts for non banking services	10	Asset				
+F1800070	Contributions and other Receivables	10	Asset				
+F1800095	Other debtors	10	Asset	433	Liaison Accounts                                                         	AC	
+F1800095	Other debtors	10	Asset	434	Assets under legal process                                               	AC	
+F1800095	Other debtors	10	Asset	441	Expenses paid in advance                                                 	AC	
+F1800095	Other debtors	10	Asset	442	Rent receivable                                                          	AC	
+F1800095	Other debtors	10	Asset	444	Other receivables                                                        	AC	
+F1800095	Other debtors	10	Asset	445	Income receivable other than interests                                   	AC	
+F1800095	Other debtors	10	Asset	446	Cash deficit                                                             	AC	
+F1800095	Other debtors	10	Asset	447	Embezzled funds recoverable                                              	AC	
+F1800095	Other debtors	10	Asset	448	Negative belance	AC	
+F1800095	Other debtors	10	Asset	449	Deductible VAT (VAT claimed as refund/RRA)                                                             	AC	
+F1800095	Other debtors	10	Asset	4411	Non Banking Benefit Customers Accounts                                   	AC	
+F1800095	Other debtors	10	Asset	4412	Operation Push and Pull with MTN Mobile Money                            	AC	
+F1800095	Other debtors	10	Asset	4413	Operation Push and Pull with Airtel Mobile Money                         	AC	
+	Receivable Accounts	10	Asset				
+F1800110	Accrued expenses	10	Asset				
+F1800120	Deferred revenues	10	Asset				
+	Accrued expenses and deferred revenues	10	Asset				
+F1800210	Accrued revenues	10	Asset				
+F1800220	Prepaid expenses	10	Asset				
+	Accrued revenues and prepaid expenses	10	Asset				
+F1800310	Foreign exchange position for transfer	10	Asset				
+F1800320	RWF exchange value position of transfer	10	Asset				
+F1800330	Foreign exchange position of bank notes	10	Asset				
+F1800340	RWF exchange position of bank notes	10	Asset				
+F1800350	Structural foreign exchange position	10	Asset				
+F1800360	RWF exchange value of structural FX position	10	Asset				
+	Foreign exchange position account	10	Asset				
+F1800410	Foreign currency conversion gap with exchange guarantee	10	Asset				
+F1800415	Intergroup operations with parents, subsidiaries and branches	10	Asset				
+F1800420	Debtors accounts in transit	10	Asset				
+F1800425	Creditors accounts in transit	10	Asset				
+F1800430	Linked inter service accounts	10	Asset				
+F1800435	Clearing house	10	Asset				
+F1800440	Prepaid Tax	10	Asset				
+F1800445	Inventory	10	Asset				
+F1800450	Stocks	10	Asset	461	Stock/office Supplies                                                    	AC	
+F1800450	Stocks	10	Asset	462	Stock held for sales                                                    	AC	
+F1800455	Related Party Balance	10	Asset				
+F1800460	Deffered Cost	10	Asset				
+F1800465	Coins Minting Costs	10	Asset				
+F1800470	Banknotes Priting Costs	10	Asset				
+F1800475	Order In Progress- Coins Minting	10	Asset				
+F1800480	Order In Progress- Banknotes Printing	10	Asset				
+F1800485	CIP Deffered Cost	10	Asset				
+F1800490	Clearing - Deffered Cost	10	Asset				
+F1800495	Clearing Cip Deffered Cost	10	Asset				
+F1800500	Total Stock Of Consumables	10	Asset				
+F1800505	Stock Of Consumables	10	Asset				
+F1800510	Office Stasioneries	10	Asset				
+F1800515	Repair And Maintenance Material	10	Asset				
+F1800520	IT Consummables Stock	10	Asset				
+F1800525	Fuel Consummables	10	Asset				
+F1800530	Medical Consumables	10	Asset				
+F1800535	Preprinted Values Documents	10	Asset				
+F1800540	Outside Processing	10	Asset				
+F1800545	Material Overhead	10	Asset				
+F1800550	Overhead	10	Asset				
+F1800555	Resource	10	Asset				
+F1800560	Transfer Credit	10	Asset				
+F1800565	Purchase Price Variance	10	Asset				
+F1800570	Intransit Inventory	10	Asset				
+F1800575	Invoice Price Variance	10	Asset				
+F1800580	Receiving Inventory Clearing Account	10	Asset				
+F1800585	Current Asseets	10	Asset	431	Current Assets                                                           	AC	
+F1800585	Current Asseets	10	Asset	463	Other current assets                                                     	AC	
+F1800590	Receivables	10	Asset				
+F1800595	Accounts Receivables	10	Asset				
+F1800600	Receipt Confirmation	10	Asset				
+F1800605	Remittance Account	10	Asset				
+F1800610	Unapplied Receipt	10	Asset				
+F1800615	Unidentified Receipt	10	Asset				
+F1800620	On Account Receipt	10	Asset				
+F1800625	Proceed Of Sale Clearing	10	Asset				
+F1800630	Receivables From T24 Accounts	10	Asset				
+F1800635	Receivables  From  BNR Partnership With Others Institutions	10	Asset				
+F1800640	Prefinanced Letter Of Credit In Rwf	10	Asset				
+F1800645	Prefinanced Letter Of Credit  In Usd	10	Asset				
+F1800650	Prefinanced Letter Of Credit  In Eur	10	Asset				
+F1800655	Grand Total Miscellaneous Assets	10	Asset				
+F1800660	Total Miscellaneous Assets	10	Asset				
+F1800665	Miscellaneous Assets	10	Asset				
+F1800667	Suspense Accounts Assets	10	Asset				
+F1800670	20% Advance On Contracts	10	Asset				
+F1800675	Other Guarantees Deposits	10	Asset				
+F1800680	Guarantees Deposits	10	Asset				
+F1800685	Cash Budget Operation	10	Asset				
+F1800690	Staff Loan Cash Budget	10	Asset				
+F1800695	AP & AR Cash Budegt  Account	10	Asset				
+F1800700	Imbalance Of Incremental Tb	10	Asset				
+F1800705	Balance Sheet And Off Balance Sheet Difference	10	Asset				
+F1800710	Deffered Charges(Prepaid Exps)	10	Asset				
+F1800715	Cash Budget Clearing	10	Asset				
+F1800720	Staff Loans Budget Clearing Account	10	Asset				
+F1800725	Revenue To Be Received	10	Asset				
+F1800730	T24 Accrual Revenues	10	Asset				
+F1800735	BNR Settlement Account	10	Asset				
+F1800740	Accumulated Recovery On Grants/Subsidies Depreciation	10	Asset				
+F1800745	On Line Account Closure (Eur, Gbp)	10	Asset				
+F1800750	National Bank Of Rwanda (Nostro) Eur	10	Asset				
+F1800755	Ach Transitory Account ( All Currncies)	10	Asset				
+F1800760	BNR Currency Balancing Account	10	Asset				
+F1800765	Suspense Accounts	10	Asset	482	Suspense accounts (asset)/Inventory difference                                               	AC	
+F1800770	Provision for receivables	10	Asset	491	Provision for receivables                                                	AC	
+F1800775	Provision for Suspense accounts	10	Asset	492	Provision for suspense accounts                                          	AC	
+F1800780	Provision for embezzled funds	10	Asset	493	Provision for embezzled funds                                            	AC	
+F1800895	Other Assets	10	Asset	3021	Other non current assets                                                 	AC	
+	Other adjusted accounts	10	Asset				
+	Total Other Receivables & Assets	10	Asset				
+	Total Assets	10	Asset				
+F2100010	Currency in Circulation	20	Liability				
+F2100015	Bank Notes in Criculation	20	Liability				
+F2100020	Bank Notes Issued	20	Liability				
+F2100025	Coins in Circulation	20	Liability				
+F2100030	Coins Issued	20	Liability				
+F2100035	Commorative Coins Gold	20	Liability				
+F2100040	Commorative Coins Silver	20	Liability				
+F2100045	RTGS	20	Liability				
+F2100050	Currency in Circulation Suspance Account	20	Liability				
+F2100055	Currency in Circulation Clearing Account	20	Liability				
+F2100060	Bank Note Movement Suspance	20	Liability				
+F2100065	Coins Movement Suspance	20	Liability				
+F2100070	Gold	20	Liability				
+F2100075	Silver	20	Liability				
+	Bank Notes, Coins and Transit Accounts	20	Liability				
+F2100100	Government Deposits	20	Liability				
+F2100105	Government Treasury Account	20	Liability				
+F2100110	Current Account GTR	20	Liability	20111	 Active Current Accounts                                     	PA	
+F2100115	Foreign Currency Accounts	20	Liability				
+F2100120	Commitment to Government FCY	20	Liability				
+F2100125	Other Commitments to BNR Customers	20	Liability				
+F2100130	Certified Cheques in FCY	20	Liability				
+F2100135	Special Funds In LCY	20	Liability				
+F2100140	Special Funds In FCY	20	Liability				
+F2100145	Deposits In FCY Retained On Government Institutions Request	20	Liability				
+F2100150	Commitments To The Gvt LCY	20	Liability				
+F2100155	Commitments To The Gvt FCY	20	Liability				
+F2100160	Deposits In (FCY) Retained On Government Institutions Request	20	Liability				
+F2100165	Certified Cheques Accounts	20	Liability				
+F2100170	Savings Funds Account On RRA Request In LCY	20	Liability				
+F2100175	Savings Funds Account On RRA Request In FCY	20	Liability				
+F2100180	Public Institutions In LCY	20	Liability				
+F2100185	Public Institutions In FCY	20	Liability				
+F2100190	Government Project and Ministries Accounts LCY	20	Liability				
+F2100195	Government Project and Ministries Accounts FCY	20	Liability				
+F2100200	Joint Accounts	20	Liability				
+F2100205	Counter Part Accounts	20	Liability				
+F2100210	Reconversion Line	20	Liability				
+F2100215	IDA Loans Accounts	20	Liability				
+F2100220	IDA Loan 2541 Rw, Montant A Rembourser A LEtat Rwandais	20	Liability				
+F2100225	IDA Loan 3270-Rw	20	Liability				
+F2100230	Local Colectivity	20	Liability				
+F2100235	Public Services Enterprises	20	Liability				
+	Commitments to Government and Public Sector enterprises	20	Liability				
+F2110010	Credit accounts of customers (LCY)	20	Liability				
+F2110015	Credit accounts of customers (FCY)	20	Liability				
+F2110020	Demand deposits (LCY)	20	Liability				
+F2110025	Demand deposits (FCY)	20	Liability				
+	Accrual Payable Interests on Demand Deposits						
+F2110030	Factoring accounts (LCY)	20	Liability				
+F2110035	Factoring accounts (FCY)	20	Liability				
+F2110040	Other demand deposits (LCY)	20	Liability				
+F2110045	Other demand deposits (FCY)	20	Liability				
+F2110050	Saving accounts (LCY)	20	Liability				
+	Accrual Payable Interests on Saving accounts	20	Liability				
+F2110060	Term deposits (LCY)	20	Liability	2091	Accrual payable on savings and deposits                              	PA	
+F2110065	Term deposits (FCY)	20	Liability	1212219	Accrual payable interests on saving accounts in USD                        	AC	
+F2110065	Term deposits (FCY)	20	Liability	1212219	Accrual payable interests on saving accounts in EURO                    	AC	
+F2110065	Term deposits (FCY)	20	Liability	1212219	Accrual payable interests on saving accounts in GBP                   	AC	
+	Accrual Payable Interests on Medium Term deposits	20	Liability				
+F2110070	Short Term deposits (LCY)	20	Liability				
+F2110075	Short Term deposits (FCY)	20	Liability				
+	Accrual Payable Interests on Short Term deposits	20	Liability				
+F2110080	Long Term deposits (LCY)	20	Liability				
+F2110085	Long Term deposits (FCY)	20	Liability				
+	Accrual Payable Interests on Long Term deposits	20	Liability				
+F2110090	Regulated deposits (LCY)	20	Liability				
+F2110095	Regulated deposits (FCY)	20	Liability				
+F2110100	Staff Current Deposits Account	20	Liability				
+F2110105	Staff T-Bill Account	20	Liability				
+F2110110	Commitment To The Residents	20	Liability				
+F2110115	Non Statutory Account LCY	20	Liability				
+F2110120	Non Statutory Account FCY	20	Liability				
+F2110125	Guarantee on securities (LCY)	20	Liability				
+F2110130	Guarantee on securities (FCY)	20	Liability				
+F2110135	Technical reserves from insurance companies	20	Liability				
+F2110140	Non Residents Deposits In Convertible Franc.	20	Liability				
+F2110145	Foreign Deposits	20	Liability				
+F2110150	IFC Loan  Payable Account	20	Liability				
+F2110155	Payables -Trading Securities	20	Liability				
+F2110160	Other regulatory deposits	20	Liability				
+F2110165	Collateral Deposits	20	Liability				
+F2110170	Security Deposits	20	Liability				
+	Accrual Payable Interests on Security Deposits	20	Liability				
+F2110175	Accrual payable interests on credit accounts of customers (LCY)	20	Liability				
+F2110180	Accrual payable interests on credit accounts of customers (FCY)	20	Liability				
+	Total Credit Accounts - Customers and Institutions	20	Liability				
+F2110210	Other operations with customers (LCY)	20	Liability				
+F2110215	Other operations with customers (FCY)	20	Liability				
+F2110220	Clients repurchase agreement (LCY)	20	Liability				
+F2110225	Clients repurchase agreement (FCY)	20	Liability				
+F2110230	Accrual payable interests on other operations of customers (LCY)	20	Liability				
+F2110235	Accrual payable interests on other  operations of customers (FCY)	20	Liability				
+F2110240	Payables in transit on payment facilities	20	Liability				
+F2110245	Other payables in transit	20	Liability				
+F2110250	Accrual payable interests (LCY)	20	Liability				
+F2110255	Accrual payable interests (FCY)	20	Liability	1232191	Accrual payable interests on Borrowings account/USD                            	PA	
+F2110255	Accrual payable interests (FCY)	20	Liability	1232192	Accrual payable interests on Borrowings account/EURO                      	PA	
+F2110255	Accrual payable interests (FCY)	20	Liability	1232193	Accrual payable interests on Borrowings account/GBP                       	PA	
+F2110260	Subordinated borrowings (LCY)	20	Liability				
+F2110265	Subordinated borrowings (FCY)	20	Liability				
+F2110270	Borrowings VUP Financial Services	20	Liability				
+F2110275	Accrual Payable Interests on Borrowings	20	Liability	12315	Accrual payable interests on Borrowings account                              	PA	
+F2110280	Accrual Payable Interests on Savings and Deposits	20	Liability				
+F2110285	Funds not yet allocated to deposits	20	Liability				
+	Total Other Operations - Customers	20	Liability				
+	Total Deposits Accounts - Customers	20	Liability				
+F2120010	Central Bank	20	Liability				
+F2120015	Sovereigns And Central Banks	20	Liability				
+F2120020	Non Central Government Public Sector Entities (Pses)	20	Liability				
+F2120025	Multilateral Development Banks Sector (MDBSs)	20	Liability				
+F2120030	Group Bank- Parent, Branch, Subsidiary Or Affiliate	20	Liability				
+F2120035	Group Non-Bank Entities	20	Liability				
+F2120040	Other Banks	20	Liability				
+F2120045	Non-Financial Corporations-Industrial & Commercial Private Sector	20	Liability				
+F2120050	Other Financial Corporation-Financial Intermediaries & auxiliaries	20	Liability				
+F2120055	Individuals-Households	20	Liability				
+F2120060	Other deposits	20	Liability	121211	Saving account_Bank of Kigali                                                       	AC	
+F2120060	Other deposits	20	Liability	121212	Saving account_I&M Bank Rwanda Ltd	AC	
+F2120060	Other deposits	20	Liability	121213	Saving account_BPR                                                       	AC	
+F2120060	Other deposits	20	Liability	121214	Saving account_Equity Bank Rda Ltd                                                	AC	
+F2120060	Other deposits	20	Liability	20121	Current accounts-Saving 2	PA	
+F2120060	Other deposits	20	Liability	20122	Current accounts-Saving 3	PA	
+F2120060	Other deposits	20	Liability	20411	House saving (Tunga Iwawe)	PA	
+F2120060	Other deposits	20	Liability	20412	Special saving (Intera)	PA	
+F2120060	Other deposits	20	Liability	121221	Saving account_I&M Bank Rwanda Ltd/USD                                    	AC	
+F2120060	Other deposits	20	Liability	121222	Saving account_Bank of Kigali Ltd/USD                                      	AC	
+F2120060	Other deposits	20	Liability	121223	Saving account_BPR/USD                                                   	AC	
+F2120060	Other deposits	20	Liability	121224	Saving account_Equity Bank Rwanda Ltd/USD                                	AC	
+F2120060	Other deposits	20	Liability	121225	Saving account_I&M Bank Rwanda Ltd/EURO                                   	AC	
+F2120060	Other deposits	20	Liability	121226	Saving account_Bank of Kigali Ltd/EURO                                    	AC	
+F2120060	Other deposits	20	Liability	121227	Saving account_BPR/EURO                                                   	AC	
+F2120060	Other deposits	20	Liability	121228	Saving account_Equity Bank Rwanda Ltd/EURO                                	AC	
+F2120060	Other deposits	20	Liability	121229	Saving account_I&M Bank Rwanda Ltd/GBP                            	AC	
+F2120060	Other deposits	20	Liability	1212210	Saving account_Bank of Kigali Ltd/GBP                                  	AC	
+F2120060	Other deposits	20	Liability	1212211	Saving account_BPR/GBP                                                  	AC	
+F2120060	Other deposits	20	Liability	1212212	Saving account_Equity Bank Rwanda Ltd/GBP                              	AC	
+F2120060	Other deposits	20	Liability	20131	Current account in USD	PA	
+F2120060	Other deposits	20	Liability	20132	Current account in EURO	PA	
+F2120060	Other deposits	20	Liability	20133	Current account in GBP	PA	
+F2120060	Other deposits	20	Liability	20421	Saving accounts in USD	PA	
+F2120060	Other deposits	20	Liability	20422	Saving accounts in EUR	PA	
+F2120060	Other deposits	20	Liability	20423	Saving accounts in GBP	PA	
+F2120060	Other deposits	20	Liability	2051	Deposits_Short term deposits                                             	PA	
+F2120060	Other deposits	20	Liability	2052	Deposits_Medium term deposits                                             	PA	
+F2120060	Other deposits	20	Liability	2053	Deposits_Long term deposits                                              	PA	
+F2120060	Other deposits	20	Liability	2054	Deposits_Compulsory saving                                               	PA	
+F2120060	Other deposits	20	Liability	2061	Security deposits                                               	PA	
+F2120065	Due To Banks And Other Financial Institutions	20	Liability				
+F2120070	Due to banks In Rwanda	20	Liability				
+F2120075	Due to other financial institutions	20	Liability				
+F2120080	Due to other institutions classified as banks and other FI	20	Liability				
+F2120082	Overnight placements	20	Liability				
+F2120084	Term placements	20	Liability				
+F2120085	Postal account	20	Liability				
+F2120090	Due to Central Banks, Banks and other FI abroad	20	Liability				
+F2120092	Deposits redeemable at notice 	20	Liability				
+F2120095	Local Commercial Bank Deposits LCY	20	Liability				
+F2120100	Local Commercial Bank Deposits FCY	20	Liability				
+F2120105	Financial Institutions Deposits LCY	20	Liability				
+F2120110	Financial Institutions Deposits FCY	20	Liability				
+F2120115	Standing Deposit Facility To Commercial Banks	20	Liability				
+F2120120	Financial Inst.Obligatory Deposits	20	Liability				
+F2120125	Capital For Approval The Microfinance Insitution	20	Liability				
+F2120130	Capital For Approval The Commercial Banks	20	Liability				
+F2120135	Amount To Be Paid For Transfer Of Currency	20	Liability				
+F2120140	Credits And Saving Scheme	20	Liability				
+F2120145	Standing Deposit Facility	20	Liability				
+F2120150	Commercial Banks Standing Deposit Facility	20	Liability				
+F2120155	Term treasury borrowings (LCY)	20	Liability				
+F2120160	Term treasury borrowings (FCY)	20	Liability				
+F2120165	Treasury borrowings  Subsidiaries (LCY)	20	Liability				
+F2120170	Treasury borrowings Subsidiaries (FCY)	20	Liability				
+F2120175	Overnight treasury borrowings (LCY)	20	Liability				
+F2120180	Overnight treasury borrowings (FCY)	20	Liability				
+F2120185	Daily Loan For Treasury	20	Liability				
+F2120190	Local Financial Institution,Daily Tresory Loan	20	Liability				
+F2120195	B/T Emis Pour Besoins Pol.Monetaire Rura	20	Liability				
+F2120295	Other Loans to Treasury /institutions	20	Liability				
+	Treasury and Operations With Banks and Other Financial Institutions (Fi)	20	Liability				
+F2120310	Overnight repurchase agreement (LCY)	20	Liability				
+F2120315	Overnight repurchase agreement  (FCY)	20	Liability				
+F2120320	Term repurchase agreement (LCY)	20	Liability				
+F2120325	Term repurchase agreement (FCY)	20	Liability				
+F2120326	Direct Repurchase agreements	20	Liability				
+F2120327	Accr recei intst on REPO & borrowed sec (LCY)	20	Liability				
+F2120328	Accr rec intrst on REPO and borrwed sec (FCY)	20	Liability				
+F2120329	Cash collateral - sec lent & repurchase agrmt	20	Liability				
+F2120330	Group Bank- Parent, Branch, Subsidiary or Affiliate	20	Liability				
+F2120335	Other Banks	20	Liability				
+F2120340	Group non-bank entities	20	Liability				
+F2120345	Other	20	Liability				
+F2120350	Finance borrowings to banks and other FI (LCY)	20	Liability	12311	Borrowing account from_Bank of Kigali Ltd                                        	PA	
+F2120350	Finance borrowings to banks and other FI (LCY)	20	Liability	12312	Borrowing account from_I&M Bank Rwanda Ltd                                   	PA	
+F2120350	Finance borrowings to banks and other FI (LCY)	20	Liability	12313	Borrowing account from_BPR                                                   	PA	
+F2120350	Finance borrowings to banks and other FI (LCY)	20	Liability	12314	Borrowing account from_Equity Bank Rda Ltd                                   	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12321	Borrowing account from_I&M Bank Rwanda Ltd/USD                                    	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12322	Borrowing account from_Bank of Kigali Ltd/USD                                      	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12323	Borrowing account from_BPR/USD                                                   	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12324	Borrowing account from_Equity Bank Rwanda Ltd/USD                                	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12325	Borrowing account from_I&M Bank Rwanda Ltd/EURO                                   	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12326	Borrowing account from_Bank of Kigali Ltd/EURO                                    	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12327	Borrowing account from_BPR/EURO                                                   	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12328	Borrowing account from_Equity Bank Rwanda Ltd/EURO                                	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	12329	Borrowing account from_I&M Bank Rwanda Ltd/GBP                             	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	123210	Borrowing account from_Bank of Kigali Ltd/GBP                                   	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	123211	Borrowing account from_BPR/GBP                                                  	PA	
+F2120355	Finance borrowings to banks and other FI (FCY)	20	Liability	123212	Borrowing account from_Equity Bank Rwanda Ltd/GBP                                 	PA	
+F2120360	Network Resources (LCY)	20	Liability				
+F2120365	Network Resources (FCY)	20	Liability				
+F2120370	Other credit accounts (LCY)	20	Liability				
+F2120375	Other credit accounts (FCY)	20	Liability				
+F2120380	Amounts from Union Credit Group (LCY)	20	Liability				
+F2120385	Amounts from Union Credit Group (FCY)	20	Liability				
+	Repurchase Agreement, Borrowings and Other Credit Accounts	20	Liability				
+F2120410	Due to inter-group (LCY)	20	Liability				
+F2120415	Due to inter-group (FCY)	20	Liability				
+F2120420	Finance borrowings Subsidiaries (LCY)	20	Liability				
+F2120425	Finance borrowings Subsidiaries (FCY)	20	Liability				
+F2120430	Network Resources Subsidiaries (LCY)	20	Liability				
+F2120435	Network Resources Subsidiaries (FCY)	20	Liability				
+F2120440	Unsecured subordinated debt(over 5 years original term maturity)	20	Liability				
+F2120445	Hybrid debt/equity instruments(over 5 years original term to maturity	20	Liability				
+F2120450	Group Bank-Parent, Branch, Subsidiary or Affliate	20	Liability				
+F2120455	Group Bank non-bank entities	20	Liability				
+F2120460	Other banks	20	Liability				
+F2120465	Group Bank-Parent, Branch, Subsidiary or Affliate	20	Liability				
+F2120470	Group Bank non-bank entities	20	Liability				
+F2120475	Payables In Transit (LCY)	20	Liability				
+F2120480	Payables In Transit (FCY)	20	Liability				
+F2120485	Payables in transit on payment facilities (LCY)	20	Liability				
+F2120490	Payables in transit on payment facilities (FCY)	20	Liability				
+F2120495	Other payables in transit (LCY)	20	Liability				
+F2120500	Other payables in transit (FCY)	20	Liability				
+F2120505	Accrual Payables Interests (LCY)	20	Liability				
+F2120510	Accrual Payables Interests (FCY)	20	Liability				
+	Inter-Group Operations  with Parent, Subsidiaries and Branches Abroad	20	Liability				
+F2120610	International Monetary Fund Deposits	20	Liability				
+F2120615	IMF Deposits Accounts	20	Liability				
+F2120620	IMF Accounts No. 1	20	Liability				
+F2120625	IMF Accounts No. 2	20	Liability				
+F2120630	IMF Poverty Reduction And Growth Facility Loan	20	Liability				
+F2120635	IMF Loan	20	Liability				
+F2120640	IMF Loan- FAS	20	Liability				
+F2120645	IMF Loan- FASR	20	Liability				
+F2120650	IMF Loan- PRGF	20	Liability				
+F2120655	Unpaid In DTS	20	Liability				
+F2120660	Special Drawing Rights Allocation	20	Liability				
+F2120665	Dts Allocation	20	Liability				
+F2120670	Interest Payable	20	Liability				
+F2120675	Interest On Deposits And IMF Loans	20	Liability				
+F2120680	Accrued Interest S On Deposits And Loans In DTS	20	Liability				
+	DUE TO INTERNATIONAL MONETARY FUND	20	Liability				
+F2130010	Treasury Bills HFT (LCY)	20	Liability				
+F2130020	Treasury Bills HFT (FCY)	20	Liability				
+F2130030	Other debt securities HFT (LCY	20	Liability				
+F2130040	Other debt securities HFT (FCY	20	Liability				
+F2130050	Registered securities HFT (LCY)	20	Liability				
+F2130060	Registered securities HFT (FCY)	20	Liability				
+F2130070	Borrowed securities HFT (LCY)	20	Liability				
+F2130080	Borrowed securities HFT (FCY)	20	Liability				
+	Financial Instruments Held For Trading	20	Liability				
+F2130110	Treasury Bills AFS (LCY)	20	Liability				
+F2130120	Treasury Bills AFS (FCY)	20	Liability				
+F2130130	Other debt securities AFS (LCY)	20	Liability				
+F2130140	Other debt securities AFS (FCY)	20	Liability				
+F2130150	Securities of portfolio activity AFS (LCY)	20	Liability				
+F2130160	Securities of portfolio activity AFS (FCY)	20	Liability				
+F2130170	Other registered securities AFS (LCY)	20	Liability				
+F2130180	Other registered securities AFS (FCY)	20	Liability				
+F2130190	Accrual receivable interests on financial instruments AFS (LCY)	20	Liability				
+F2130200	Accrual receivable interests on financial instruments AFS (FCY)	20	Liability				
+	Financial Instruments Available For Sale	20	Liability				
+F2130310	Treasury Bills  HTM (LCY)	20	Liability				
+F2130320	Treasury Bills HTM (FCY)	20	Liability				
+F2130330	Other debt securities HTM (LCY)	20	Liability				
+F2130340	Other debt securities HTM (FCY)	20	Liability				
+F2130350	Accrual receivable interests on financial instruments HTM (LCY)	20	Liability				
+F2130360	Accrual receivable interests on financial instruments HTM (FCY)	20	Liability				
+	Financial Instruments Held To Maturity	20	Liability				
+F2130410	Equity investment (LCY)	20	Liability				
+F2130420	Equity investment (FCY)	20	Liability				
+F2130430	Investment in subsidiaries (LCY)	20	Liability				
+F2130440	Investment in subsidiaries (FCY)	20	Liability				
+F2130450	Allowance to abroad branches (LCY)	20	Liability				
+F2130460	Allowance to abroad branches (FCY)	20	Liability				
+F2130470	Other allowances for depreciation (LCY)	20	Liability				
+F2130480	Other allowances for depreciation (FCY)	20	Liability				
+	Equity investment and investment in subsidiaries	20	Liability				
+F2130510	Derivatives (LCY)	20	Liability				
+F2130520	Derivatives (FCY)	20	Liability				
+F2130525	Derivative instruments HFT (LCY)	20	Liability				
+F2130530	Derivative instruments HFT (FCY)	20	Liability				
+F2130535	Interest rate Hedge @FV	20	Liability				
+F2130540	Equity Hedge @ FV	20	Liability				
+F2130545	Foreign exchange and gold  hedge @ FV	20	Liability				
+F2130550	Commodity Hedge @ FV	20	Liability				
+F2130555	Credit Hedge @ FV	20	Liability				
+F2130560	Other Hedges @ FV+B562	20	Liability				
+	Total Derivatives	20	Liability				
+F2130610	Deposit receipts (LCY)	20	Liability				
+F2130615	Deposit receipts (FCY)	20	Liability				
+F2130620	Issued deposit certificates (LCY)	20	Liability				
+F2130625	Issued deposit certificates (FCY)	20	Liability				
+F2130630	Issued Bonds (LCY)	20	Liability				
+F2130635	Issued Bonds (FCY)	20	Liability				
+F2130640	Other issued debt securities (LCY)	20	Liability				
+F2130645	Other issued debt securities (FCY)	20	Liability				
+F2130650	Accrual Payable Interests (LCY)	20	Liability				
+F2130655	Accrual Payable Interests (FCY)	20	Liability				
+	Issued Debt Securities	20	Liability				
+F2130710	Interest rate @ CFH	20	Liability				
+F2130715	Equity @ CFH	20	Liability				
+F2130720	Foreign exchange and gold @ CFH	20	Liability				
+F2130725	Credit @ CFH	20	Liability				
+F2130730	Other CFH	20	Liability				
+	Fin Liabilities-CF for Hedging Instruments	20	Liability				
+	Total Financial Instruments	20	Liability				
+F2140010	Amount due to the Government	20	Liability				
+F2140015	Deferred tax liabilities	20	Liability				
+F2140020	Amounts due to pension funds	20	Liability	4513	RSSB contributions due (Pension, Maternity, CBHI)                                                	PA	
+F2140025	Amounts due to employees	20	Liability	4522	Staff costs due                                                          	PA	
+F2140030	Amounts due to shareholders	20	Liability				
+F2140035	Payable dividends	20	Liability				
+F2140040	Payable Accounts and other short term liabilities	20	Liability	4521	Funds not yet allocated to deposits                                      	PA	
+F2140040	Payable Accounts and other short term liabilities	20	Liability	4523	Cash surplus                                                      	PA	
+F2140040	Payable Accounts and other short term liabilities	20	Liability	4525	Other short term payables                                                	PA	
+F2140045	Other Long Term Liabilities	20	Liability	454	Other long term Liabilities                                              	PA	
+F2140045	Other Long Term Liabilities	20	Liability	453	Provision for liabilities	PA	
+F2140050	Other amount due to shareholders	20	Liability				
+F2140055	Customer Accounts for Non Banking Services	20	Liability				
+F2140060	Supplier Accounts	20	Liability	4524	Payables to suppliers                                                    	PA	
+F2140065	Airwall Payable Bills	20	Liability				
+F2140070	Delivery Not Yet Billed	20	Liability				
+F2140075	Travel Bills Not Yet Billed	20	Liability				
+F2140080	5% Deducted On Supplier Bill	20	Liability				
+F2140085	Suppliuer Credit Note Tobe Recovery	20	Liability				
+F2140090	3% Deducted On Supplier Bill	20	Liability				
+F2140095	15% Deducted On Supplier Bill	20	Liability				
+F2140100	18% Deducted On Supplier Bill/ Receivables Invoices	20	Liability				
+F2140105	Inventory Ap Accrual	20	Liability				
+F2140110	Expense Ap Accural Account	20	Liability				
+F2140115	Staff Treasury Bonds	20	Liability				
+F2140120	Supplier Account In Usd	20	Liability				
+F2140125	Staff Bnr Global Account , Fuel Purchase	20	Liability				
+F2140130	Bnr Employee, Global Account English Corporation	20	Liability				
+F2140135	Allowances For Death	20	Liability				
+F2140140	Final Settlemnt For Former Staff	20	Liability				
+F2140145	Sonarwa Funeral Expenses To Be Paid	20	Liability				
+F2140150	Sonarwa Retirement Saving To Be Paid	20	Liability				
+F2140155	Life Insurance To Be Paid	20	Liability				
+F2140160	Other Commitment To The Former Staff	20	Liability				
+F2140165	Customers Dormant Accounts	20	Liability	20112	 Inactive Current Accounts                              	PA	
+F2140165	Customers Dormant Accounts	20	Liability	20113	Dormant Current Accounts                                           	PA	
+F2140165	Customers Dormant Accounts	20	Liability	20123	Inactive Accounts -saving 2 and saving 3                            	PA	
+F2140165	Customers Dormant Accounts	20	Liability	20124	Dormant Current-saving 2 and saving 3                                            	PA	
+F2140170	Commercial Customers Dormant Accounts	20	Liability				
+F2140175	Bnr Internal Dormant Accounts	20	Liability				
+F2140180	Staff Savings Grobal Accounts	20	Liability				
+F2140185	Interets On Investment In Complementary Saving Fund	20	Liability				
+F2140190	Interet On Investment In Housing Fund	20	Liability				
+F2140195	Pension Funds Complementary Global Account	20	Liability				
+F2140200	Bnr Staffs Saving Account	20	Liability				
+F2140205	Cash Allowances Savings	20	Liability				
+F2140210	Cash Allowances For Former Staff	20	Liability				
+F2140215	Pension Funds Savings-Finance	20	Liability				
+F2140220	Savings Scheme-Finance	20	Liability				
+F2140225	Cash Allowances Not Taxed And Blocked-Finance	20	Liability				
+F2140230	Staff Current Associations Account	20	Liability				
+F2140235	Staff Association Current Account	20	Liability				
+F2140240	Staff Clubs Current Account	20	Liability				
+F2140245	Association And Clubs Subvention	20	Liability				
+F2140250	Business Solidarity Cooperative/Bsco	20	Liability				
+F2140255	Cafeteria B.N.R.	20	Liability				
+F2140260	Other Commitment To The Staff	20	Liability				
+F2140265	Bnr - Office Of Cabinet Guests Entertainment	20	Liability				
+F2140270	Payroll Staff Association And Clubs Deduction	20	Liability				
+F2140275	Staff Housing Loan Commitment	20	Liability				
+F2140280	Staff Car Loan Commitment	20	Liability				
+F2140285	Staff Salary Advance Commitment	20	Liability				
+F2140290	Staff Other Commitment	20	Liability				
+F2140295	Bnr  Staff Contribution  To  Social Service	20	Liability				
+F2140300	Guarantees Accounts	20	Liability				
+F2140305	Guarantee House , Bnr Current Staff	20	Liability				
+F2140310	Guarantee House , Bnr Former Staff	20	Liability				
+F2140315	Other Staff Accounts	20	Liability				
+F2140320	Other Creditor-Staff In Place	20	Liability				
+F2140325	Amount Available In Local Currency	20	Liability				
+F2140330	Amount Available In Foreign Currency	20	Liability				
+F2140395	Other payable accounts	20	Liability				
+	PAYABLE ACOUNTS	20	Liability				
+F2140405	Pensions & other post emplmnt def benef obl	20	Liability				
+F2140410	Other long term employee benefits	20	Liability				
+F2140415	Restructuring	20	Liability	455	Loan increase due to the reschedule                             	PA	
+F2140420	Pending legal issues and tax litigation	20	Liability				
+F2140425	Commitments and guarantees given	20	Liability				
+F2140430	Other provisions	20	Liability				
+	Total: Provisions for contigent liabilities	20	Liability				
+F2140510	Current tax liabilities	20	Liability	4512	Local government taxes due                                               	PA	
+F2140510	Current tax liabilities	20	Liability	4515	Person property taxe                                                     	PA	
+F2140510	Current tax liabilities	20	Liability	4511	RRA tax due (PAYE & WHT)                                                            	PA	
+F2140510	Current tax liabilities	20	Liability	4514	Differed tax liability                                                   	PA	
+F2140510	Current tax liabilities	20	Liability	4516	VAT collected (Output VAT)                                                             	PA	
+F2140510	Current tax liabilities	20	Liability	4517	VAT Payable                                                            	PA	
+	Total: Tax liabilities	20	Liability				
+F2140610	Share capital repayable on demand	20	Liability				
+F2140615	Financial liabilities	20	Liability				
+F2140620	Other liabilities	20	Liability				
+	Tot: Liab included in disposal groups-HFS	20	Liability				
+F2150010	Accrued Expenses	20	Liability				
+F2150020	Deferred Revenues	20	Liability				
+	Accrued Expenses And Deferred Revenues	20	Liability				
+F2150110	Accrued Revenues	20	Liability				
+F2150120	Prepaid Expenses (Incomes)	20	Liability				
+	Accrued Revenues And Prepaid Expenses	20	Liability				
+F2150210	Foreign Exchange Position For Transfer	20	Liability				
+F2150220	RWF Exchange Value Position Of Transfer	20	Liability				
+F2150230	Foreign Exchange Position Of Bank Notes	20	Liability				
+F2150240	RWF Exchange Position Of Bank Notes	20	Liability				
+F2150250	Structural Foreign Exchange Position	20	Liability				
+F2150260	RWF Exchange Value Of Structural Fx Position	20	Liability				
+	Foreign Exchange Position Account	20	Liability				
+F2150310	Foreign Currency Conversion Gap With Exchange Guarantee	20	Liability				
+F2150315	Intergroup Operations With Parents, Subsidiaries And Branches	20	Liability				
+F2150320	Debtors Accounts In Transit	20	Liability				
+F2150325	Creditors Accounts In Transit	20	Liability				
+F2150330	Linked Inter Service Accounts	20	Liability				
+F2150335	Clearing House	20	Liability				
+F2150340	Tax payable	20	Liability				
+F2150345	Reinsurance liabilities	20	Liability				
+F2150350	Trade and Other payables	20	Liability				
+F2150355	Interests  payable	20	Liability				
+F2150360	Dividends payable	20	Liability				
+F2150365	Suspense Accounts	20	Liability	4715	Suspense accounts (Liability)/Inventory difference                                         	PA	
+F2150370	Suspens Payables Accounts	20	Liability				
+F2150375	Gross Salary To Be Paid-Main Payroll	20	Liability				
+F2150380	Net Salaries Due Contractual Staff	20	Liability				
+F2150385	Emolument For Admnistartion Counsil	20	Liability				
+F2150390	Tpr To Be Paid	20	Liability				
+F2150395	Ssfr Contribution To Be Paid	20	Liability				
+F2150400	Health Insurance To Be Paid	20	Liability				
+F2150405	Staff Salaries To Be Paid	20	Liability				
+F2150410	Leave Allowances To Be Paid	20	Liability				
+F2150415	Annual Bonus To Be Paid	20	Liability				
+F2150420	Other Administrative To Be Paid	20	Liability				
+F2150425	Other Expenses To Be Paid	20	Liability				
+F2150430	Farg- Bnr Staff Contribution	20	Liability				
+F2150435	Other Correspondent Fees  To Be Paid	20	Liability				
+F2150440	Interest-Commission -Fees To The Correspondent To Be Paid	20	Liability				
+F2150445	Other Amount Due	20	Liability				
+F2150450	Goods And Values Given To Bank	20	Liability				
+F2150455	Guarantee Made On Rra Request	20	Liability				
+F2150460	Difference On Exhange Rate	20	Liability				
+F2150465	Cost Of Removal Clearing	20	Liability				
+F2150470	Internees Transport Fees To Be Paid	20	Liability				
+F2150475	Other Expenses To Be Paid	20	Liability				
+F2150480	T24 Balance Sheet Suspense	20	Liability				
+F2150485	Imbalances Of Incremental Liability	20	Liability				
+F2150490	Banking Offices Suspenses	20	Liability				
+F2150495	Bnr Customers Suspenses	20	Liability				
+F2150500	Internal Suspense Account	20	Liability				
+F2150505	Bnr Ripps Clearing Accounts In Rwf	20	Liability				
+F2150510	Intracompany Transfer Account	20	Liability				
+F2150515	Bnr Mirror Account In Usd	20	Liability				
+F2150520	Cheques To Be Presented In Usd	20	Liability				
+F2150525	Cheques To Be Presented In Eur	20	Liability				
+F2150530	Depreciation Fund Given To Special Institution	20	Liability				
+F2150535	Microfinance Liquidation Product	20	Liability				
+F2150540	Ida Credit To Be Paid To Governm Account	20	Liability				
+F2150545	Amount Available In Rwf	20	Liability				
+F2150550	Other Capital Agreemment	20	Liability				
+F2150555	Caution Of Import For Foreign Residents	20	Liability				
+F2150560	Deposit For License Money Remittance Ser	20	Liability				
+F2150565	Guarantees	20	Liability				
+F2150570	Foreign Private Capital- Fpc	20	Liability				
+F2150575	Ripss  Mirror Account In Eur	20	Liability				
+F2150580	Ripss  Mirror Account In Gbp	20	Liability				
+F2150585	Bnr Mirror -Global  In Other Ccy	20	Liability				
+F2150590	Bnr Mirror -Contra Ac  In Rwf	20	Liability				
+F2150595	Mirror Ac. From Ibis In Rwf	20	Liability				
+F2150600	Mirror Ac. From Ibis In Usd	20	Liability				
+F2150605	Interdepartmental Accounts	20	Liability				
+F2150610	Suspens To Be Cleaned By Finance	20	Liability				
+F2150615	IS  Corporate- Head Teller	20	Liability				
+F2150620	Capital Agrement  Of Forex Bureau	20	Liability				
+F2150625	Office Of Vice GovernorS Guests Entertainment	20	Liability				
+F2150630	Office Of GovernorS Guests Entertainment	20	Liability				
+F2150635	Bnr Ripps Clearing Ac. In Usd	20	Liability				
+F2150640	Bnr Settlement -Contra In Eur	20	Liability				
+F2150645	Other Liability Suspens  In Rwf	20	Liability				
+F2150650	Other Liability Erp Take On In Usd	20	Liability				
+F2150655	Internal Suspens  In Usd	20	Liability				
+F2150660	Internal Suspens  In Eur	20	Liability				
+F2150665	Internal Suspens  In Gbp	20	Liability				
+F2150670	Internal Suspens  In Other Ccy	20	Liability				
+F2150675	Internal Suspens In Rwf	20	Liability				
+F2150680	Staff Loans Liability Suspense Account	20	Liability				
+F2150685	Staff Leave Payables	20	Liability				
+F2150690	Current Staff Leave Payables	20	Liability				
+F2150695	Provision For Staff Leave Allowances	20	Liability				
+F2150700	Deferred Income	20	Liability				
+F2150705	Total Grant For Equipment	20	Liability				
+F2150710	Grant For Equipment	20	Liability				
+F2150715	Grant For It Modernisation	20	Liability				
+F2150720	Ripps Grant/Subsidy From The World Bank	20	Liability				
+F2150725	Liquidity Grant Received To Appropriate	20	Liability				
+F2150730	Vat Expense-Clearing Account	20	Liability				
+F2150735	Wht Expense-Clearing Account	20	Liability				
+F2150740	Investment Contract Liabilities-Premium Incom	20	Liability				
+F2150745	Investment Contract Liabilities-Maturity	20	Liability				
+F2150750	Investment Contract Liabilities-Claims	20	Liability				
+F2150755	Investment Contract Liabilities-Investment Co	20	Liability				
+F2150760	Investment Contract Liabilities-Change in inv	20	Liability				
+F2150765	Investent Cont Liabilities-Guaranteed interet	20	Liability				
+F2150770	Lease Liability	20	Liability				
+F2150795	Other Liabilities	20	Liability				
+	Total Other Liabilities and Suspense Accounts	20	Liability				
+F2150810	Acc. Depreciation On Fixed Asset	20	Liability				
+F2150815	Acc. Depreciation On Land	20	Liability				
+F2150820	Acc. Depreciation On Buildings	20	Liability				
+F2150825	Acc. Depreciation On Vehicles	20	Liability				
+F2150830	Acc. Depreciation On Computer Equipment	20	Liability				
+F2150835	Acc. Depreciation On Security Equipment	20	Liability				
+F2150840	Acc. Depreciation On Machines	20	Liability				
+F2150845	Acc. Depreciation On Furniture And Fittings	20	Liability				
+F2150850	Acc. Depreciation On Lift Equipment	20	Liability				
+F2150855	Acc. Depreciation On Software	20	Liability				
+F2150860	Acc. Depreciation On Ripps Software	20	Liability				
+F2150865	Acc. Depreciation On Deffered Cost/ Print Notes	20	Liability				
+F2150870	Acc. Depreciation On Deffered Cost/ Coins	20	Liability				
+F2150875	Accudep - Investment Property	20	Liability				
+F2150880	Acc.Depr-Nop Furm.& Fittings	20	Liability				
+F2150885	Acc.Depr-Medical Equipment	20	Liability				
+F2150890	Accudep - Multimedia	20	Liability				
+F2150895	Acc.Depr-Investment Property	20	Liability				
+F2150900	Acc. Depreciation On Work In Progress	20	Liability				
+F2150905	Acc. Depreciation On Wip Buildings	20	Liability				
+F2150910	Acc. Depreciation On Wip Motorvehicle	20	Liability				
+F2150915	Acc. Depreciation On Wip Freehold Land	20	Liability				
+F2150920	Acc. Depreciation On  Bank Notes And Currency	20	Liability				
+F2150925	Acc. Depreciation On Deffered Cost	20	Liability				
+F2150930	Acc. Depreciation On Banknotes	20	Liability				
+F2150935	Acc. Depreciation On Coins	20	Liability				
+	Total Accumulates Depreciation	20	Liability				
+	Total Other Liabilities	20	Liability				
+F2160010	Provision For Letter Of Credit In Usd	20	Liability				
+F2160015	Provision For Banques Guarantee In Usd	20	Liability				
+F2160020	Provision For Letter Of Credit In Gbp	20	Liability				
+F2160025	Provision Received For Letter Of Credit In Gbp	20	Liability				
+F2160030	Provision For Letter Of Credit In Eur	20	Liability				
+F2160035	Provision Received On Letter Of Credits	20	Liability				
+F2160040	Provisions for off-balance sheet commitments	20	Liability				
+F2160045	Provisions for country-risk	20	Liability				
+F2160050	Provisions for other credit risks	20	Liability				
+F2160055	Provison In Foreign Currency	20	Liability				
+F2160060	Provision For Unpaid  In Dts	20	Liability				
+F2160065	Provision In Local Currency	20	Liability				
+F2160070	Provision For Contingencies	20	Liability				
+F2160075	Provision For Letter Of Credit In Cad	20	Liability				
+F2160080	Provision Depreciation On Other Investments	20	Liability				
+F2160085	Staff  Housing Loans - Provision	20	Liability				
+F2160090	Provisions On Former Staff Housing Loans	20	Liability				
+F2160095	Staff Vehicles Loans - Provision	20	Liability				
+F2160100	Staff Others Loans - Provision	20	Liability				
+F2160105	Liabilities - Provisions Onembezzlement And Theft	20	Liability				
+F2160110	Liabilities - Provisions On Others Unpaid Bills	20	Liability				
+F2160115	Liabilities - Provisions On Un Paid Ewsa Bills	20	Liability				
+F2160120	Liabilities - Provisions On Un Paid Rwandatel Bills	20	Liability				
+F2160125	Provisions On Former Staff Salary Advance	20	Liability				
+F2160130	AGIO Impairment Interests Former Staff Housing Loans	20	Liability				
+F2160135	AGIO Impairment Interests Former Staff Car Loans	20	Liability				
+	Provisions for Credit Registered As Liability	20	Liability				
+F2160210	Provisions for contingent liabilities	20	Liability				
+F2160215	Received investment grants	20	Liability				
+F2160220	Allocated public funds	20	Liability				
+F2160225	Mutual guarantee  funds	20	Liability				
+F2160230	Other special funds of guarantee	20	Liability				
+F2160235	Unearned premiums	20	Liability				
+F2160240	Unexpired Risks	20	Liability				
+F2160245	Reported Claims	20	Liability				
+F2160250	Claims incurred but not reported	20	Liability				
+F2160255	Actuarial/Mathematical	20	Liability				
+F2160260	Other provisions	20	Liability				
+F2160265	Subordinated debts	20	Liability				
+F2160270	General loan loss reserves	20	Liability				
+F2160275	other loss reserves	20	Liability				
+	Government Grants, Allocated Public Funds And Special Funds Of Guarantee	20	Liability				
+	Provisions For Contingent Liabilities And Equity	20	Liability				
+F2170010	Payables under dep adm (savings) plans 	20	Liability				
+F2170015	Payables under unit-linked bus 	20	Liability				
+F2170020	Payables under other savings Products 	20	Liability				
+F2170365	Prov for bad debts-Receivables from reins	20	Liability				
+F2170370	Due to Insurance Brokers	20	Liability				
+F2170375	Due to insurance loss adjuster	20	Liability				
+F2170380	Due to insurance service providers	20	Liability				
+F2170385	Claims payables to policyholders	20	Liability				
+F2170390	Due to insurance agents	20	Liability				
+F2170395	Due to insurance companies	20	Liability				
+F2170400	Premiums payable to reinsurance companies	20	Liability				
+F2170405	Actuarial/Mathematical 	20	Liability				
+	Total Liabilities	20	Liability				
+F3110010	Revaluation of fixed assets	30	Equity				
+F3110020	Change of fair value of financial assets available for sale	30	Equity				
+F3110030	Change of fair value of other financial instruments	30	Equity				
+F3110040	Profit/Loss related to change in accounting policy	30	Equity				
+F3110050	Profit/Loss related to retreatment of previous periods,	30	Equity				
+F3110060	Other Profit/Loss  allocated to equity	30	Equity				
+	PROFIT/LOSS ALLOCATED TO EQUITY	30	Equity				
+F3110110	Share premium	30	Equity				
+F3110115	Legal reserves	30	Equity	521	Legal reserves                                                           	PA	
+F3110120	Technical Reserves	30	Equity				
+F3110125	Other Reserves	30	Equity	522	Other reserves                                                           	PA	
+F3110130	Contractual and statutory reserves	30	Equity				
+F3110135	Optional reserves	30	Equity				
+F3110137	Subsidies Capital Grants	30	Equity				
+F3110140	Retained earnings Prior Years	30	Equity	524	Retained earnings/accumulated losses                                     	PA	
+F3110145	Retained earnings Current Year	30	Equity	541	Income for the fiscal Year                                               	PA	
+F3110150	Miscellaneous other reserves	30	Equity				
+F3110155	Foreign currency translation adjustment	30	Equity				
+F3110160	Unrealised net gains/(losses) on assets available for sale	30	Equity				
+F3110165	Unrealised net gains/(losses) on cash flow hedges	30	Equity				
+F3110170	Issued and  fully paid  up common stock (at par or nominal value)	30	Equity				
+F3110175	Perpertual non-cumulative issued and fully paid up preferences shares	30	Equity				
+F3110180	Additional paid-up capital in excess of par or nominal  value	30	Equity				
+F3110185	Unpaid capital which has been called up	30	Equity				
+F3110190	Equity component of financial instruments	30	Equity				
+F3110195	Other equity  instruments	30	Equity				
+F3110200	Owner occupied property	30	Equity				
+F3110205	Property, Plant and Equipment	30	Equity				
+F3110210	Intangibles revaluation surplus	30	Equity				
+F3110215	Investments in subsidiaries	30	Equity				
+F3110220	Investments in associates/shares of associates	30	Equity				
+F3110225	Relating to non-current assets or disposal groups  held for sale	30	Equity				
+F3110230	Less: treasury  shares	30	Equity				
+F3110235	Non Controlling Interest	30	Equity				
+F3110240	Reserve - Government Support For It Modernization	30	Equity				
+F3110245	Reserve - Land Revaluation	30	Equity	523	Revaluation reserves                                                     	PA	
+F3110250	Reserve - Building Revaluation	30	Equity				
+F3110255	Reserver For Encumbrances Account	30	Equity				
+F3110260	Reserve From Next Years Budget	30	Equity				
+	RESERVES AND SHARE PREMIUM	30	Equity				
+F3110305	Share Capital	30	Equity	531	Shares capital                                                           	PA	
+F3110310	Subscribed Capital	30	Equity				
+F3110315	Uncalled capital	30	Equity				
+F3110320	Government of Rwanda	30	Equity				
+F3110325	Investment certificates	30	Equity	511	Investement grant                                         	PA	
+F3110330	Allowance fund	30	Equity				
+F3110335	Hybrid capital	30	Equity				
+F3110340	Shareholders unpaid capital	30	Equity				
+F3110345	Own shares held (-)	30	Equity				
+F3110350	Government grant	30	Equity	512	Government grant                                               	PA	
+F3110355	Members/shareholders grants 	30	Equity	513	Members/shareholders grant                                             	PA	
+F3110360	Clients grants	30	Equity	514	Clients grant                                                           	PA	
+F3110365	Grants from other stakeholders	30	Equity	515	Grant from other stakeholders                                           	PA	
+	SHARE CAPITAL	30	Equity				
+	Total Capital and Reserves	30	Equity				
+	Total Liabilities & Shareholders Equity	30	Equity				
+F5110010	Interest from BNR	50	Income	7011	Interest on account of the Central Bank                                  	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7012	Interest on account of other banks                                       	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7013	Interest on account of other finance institutions                        	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7014	Other financial income                                                   	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7021	Interest on account of the Central Bank/USD                                 	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7022	Interest on account of other banks/USD                                       	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7023	Interest on account of other finance institutions/USD                       	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7024	Other financial income/USD                                              	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7025	Interest on account of the Central Bank/EURO                                  	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7026	Interest on account of other banks/EURO                                       	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7027	Interest on account of other finance institutions/EURO                        	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7028	Other financial income/EURO                                                  	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	7029	Interest on account of the Central Bank/GBP                                	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	70210	Interest on account of other banks/GBP                                     	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	70211	Interest on account of other finance institutions/GBP                        	PR	
+F5110015	Interest received from banks and other financial institutions	50	Income	70212	Other financial income/GBP                                               	PR	
+F5110020	Interest received on reverse repo, loans and other overdrawn accounts	50	Income				
+F5110025	Interest received from internal operations within an union credit group	50	Income				
+F5110030	Int received - intergroup operations with parent, subsidiaries & branches abroad	50	Income				
+F5110035	Interest  on Overdrawn accounts	50	Income	7111	Interest on current accounts                                             	PR	
+F5110040	Interest on Treasury Loans	50	Income	7121	Interest Income on Overdraft&Treasury Loans                                 	PR	
+F5110045	Interest on Equipment Loans	50	Income	7122	Interest Income on Equipment  Loans                                      	PR	
+F5110050	Interest on Consumer Loans	50	Income	7223	Interest Income on Consumer Loans                                        	PR	
+F5110055	Interest on Mortgage Loans	50	Income	7124	Interest Income on Mortgage Loans                                        	PR	
+F5110057	Interest on Other assets	50	Income				
+F5110058	Interests for Late payment-Loan Penalties	50	Income	7126	Interests for Late payment-Loan Penalties                                	PR	
+F5110060	Interest on Finance Lease	50	Income	753	Lease income                                                             	PR	
+F5110065	Other interest on Loans to Clients	50	Income	7125	Interest Income on Others Loans                                          	PR	
+F5110066	Income on T-Bills issued securities	50	Income				
+F5110067	Income on Bond issued securities	50	Income				
+F5110068	Interest on financial assets @ FV through P&L	50	Income				
+F5110069	Interest on Derivatives - Hedge accounting	50	Income				
+F5110070	Gross Premium Motor insurance	50	Income				
+F5110071	Gross Premium Written	50	Income				
+F5110075	Gross Premium Property insurance	50	Income				
+F5110080	Gross Premium Transportation insurance	50	Income				
+F5110085	Gross Premium Accident and Health	50	Income				
+F5110087	Gross Premium Medical	50	Income				
+F5110090	Gross Premium Liability	50	Income				
+F5110095	Gross Premium Engineering insurance	50	Income				
+F5110100	Gross Premium Guarantee	50	Income				
+F5110102	Gross Premium Miscellaneous	50	Income				
+F5110105	Other Income on operations with clients	50	Income	7218	Other operating income                                                   	PR	
+F5110105	Other Income on operations with clients	50	Income	755	Other Operating Income                                                   	PR	
+F5110105	Other Income on operations with clients	50	Income	76	Donations (financing operating expenses)                                 	PR	
+F5110110	Interest Income On Rwf Operations	50	Income				
+F5110115	Interests On Loans To Government	50	Income				
+F5110120	Interest Received On Swap Operation Ifc	50	Income				
+F5110125	Refinancing Facility Loans To Agri-Agro Business Activities	50	Income				
+F5110130	Interests On Loans To Staff	50	Income				
+F5110135	Interests On Home Basket Sacco  Loan	50	Income				
+F5110140	Interest On  Swaps	50	Income				
+F5110145	Interest Received On Brd Swap	50	Income				
+F5110150	Interest Received On  Access Bank Swaps	50	Income				
+F5110155	Interest On Holdings In Sdr	50	Income				
+F5110160	Interest On Call Money In Foreign Currency	50	Income				
+F5110165	Interests On Fixed Term Deposits In Foreign Currency	50	Income				
+F5110170	Caaml, Investment Income	50	Income				
+F5110175	Ramp, Investment Income	50	Income				
+F5110180	Interest On Usd T-Bond	50	Income				
+F5110185	Interest & Commiss. Related To Prior Year	50	Income				
+F5110190	Interest On Bis Mti	50	Income				
+F5110195	Investment Income From Rwanda Eurobond	50	Income				
+F5110200	Bis Dual Ccy Deposit Income	50	Income				
+F5110205	Renmibi Investment Income	50	Income				
+F5110210	Interests Received On Standing Deposit Facility	50	Income				
+	Interest Income / Premium on Operations	50	Income				
+F5110310	Gain on financial instruments held for trading	50	Income				
+F5110315	Interest on financial instruments available for sale	50	Income				
+F5110320	Dividend on financial instruments available for sale	50	Income				
+F5110325	Interest on financial instruments held to maturity	50	Income				
+F5110330	Income on issued securities	50	Income	751	Income on Government securities                                          	PR	
+F5110335	Investment Income	50	Income	752	Income on other Financial investments                                    	PR	
+F5110340	Income on equity investment and subsidiaries investment	50	Income				
+F5110345	Gain on disposal value of financial instrument	50	Income	754	Gain on disposal                                                         	PR	
+F5110350	Other income on financial instrument operations	50	Income				
+F5110355	Net Gain On Foreign Currency Market Intervention	50	Income				
+F5110360	Arbitration Gains In Foreign Currency	50	Income				
+F5110365	Commission On External Disbursement And Current Operations	50	Income				
+F5110370	Commission On Sales Of Foreign Currency To Banks	50	Income				
+F5110375	Gain On Exchange Operation	50	Income				
+F5110380	Foreign Asset Revaluation Gain	50	Income				
+F5110385	Erp Reevaluation In Fcy	50	Income				
+F5110390	Caaml, Realized Gains	50	Income				
+F5110395	Ramp, Realized Gains	50	Income				
+F5110400	Realized Gains On Us Treasury Bond	50	Income				
+F5110405	Bis Realized Gains	50	Income				
+F5110410	Unrealised Gain/Loss-Trading Securities	50	Income				
+F5110415	Unrealized Gain/Loss On Usd T-Bond	50	Income				
+	INCOME ON FINANCIAL INSTRUMENTS OPERATIONS	50	Income				
+F5110510	Commissions on account keeping	50	Income				
+F5110515	Commissions on payment facilities	50	Income				
+F5110520	Commissions on securities and other financial instruments operations	50	Income				
+F5110525	Commissions on loans service	50	Income	7232	Commissions on loans                                                    	PR	
+F5110525	Commissions on loans service	50	Income	743	Other commission                                                         	PR	
+F5110530	Commissions  received from financing commitments to banks and other FI	50	Income				
+F5110535	Commissions received from Guarantees commitments to banks and other FI	50	Income				
+F5110540	Other Income on operations with banks and other FI	50	Income				
+F5110545	Commissions on financing commitments to customers	50	Income				
+F5110550	Commissions on guarantees commitments to customers	50	Income				
+F5110555	Others underwriting expenses	50	Income				
+F5110560	Other income on rendered services	50	Income				
+F5110565	Commissions On Credit Management, Ida 3483	50	Income				
+F5110570	T24-Commission On Foreign Banknotes Exports	50	Income				
+F5110575	Commission On Sales Of Tc-Amex	50	Income				
+F5110580	Commission On Letter Of Credit	50	Income				
+F5110585	T24-Sundry Commissions	50	Income				
+F5110590	Commission On Cashing	50	Income				
+F5110595	Commission On Foreign Currency Withdrawal	50	Income				
+F5110600	Commis. Received On Guarantees	50	Income				
+F5110605	Interest On Bis Dual Currency Deposit	50	Income				
+F5110610	Fees On Counting And Sorting	50	Income				
+F5110615	Commission Received On Confirmation Of Bank Guarantee	50	Income				
+F5110620	ERP-Commission On Foreign Banknotes Exports	50	Income				
+F5110625	ERP-Sundry Commissions	50	Income				
+F5110630	Securities issued	50	Income				
+F5110635	Security Transfer orders	50	Income				
+F5110640	Clearing and settlement	50	Income				
+F5110645	Trust and fiduciary activities	50	Income				
+F5110650	Asset management	50	Income				
+F5110655	Custody	50	Income				
+F5110660	Other fiduciary transactions	50	Income				
+F5110665	Loan commitments	50	Income	7231	Application fees on loans                                               	PR	
+F5110665	Loan commitments	50	Income	7233	Visit fees of loans for fields                                           	PR	
+F5110670	Payment services	50	Income				
+F5110675	Structured Finance	50	Income				
+F5110680	Servicing fees from securitization activities	50	Income				
+F5110685	Other service generating fees and commissions	50	Income	7221	Commissions on salary transfers and others                               	PR	
+F5110685	Other service generating fees and commissions	50	Income	7235	Others service commissions on loans                                      	PR	
+	COMMISSIONS AND FEE ON RENDERED SERVICES	50	Income				
+F5110710	Income on foreign exchange operations	50	Income				
+F5110715	Income on securities commitment	50	Income				
+F5110720	Gain on derivatives	50	Income				
+F5110725	Dividends from affiliates	50	Income				
+F5110726	Dividend on financial instruments AFS	50	Income				
+F5110727	Dividend on Financial assets @ FV through P&L	50	Income				
+F5110728	Dividends from affiliates	50	Income				
+F5110729	Inc on equity and subsidiaries investment	50	Income				
+F5110730	Dividends income	50	Income				
+F5110735	Income on sundries assets	50	Income				
+F5110740	Income on counseling and assistance	50	Income				
+F5110745	Write back of provisions on contingent liabilities	50	Income				
+F5110750	Income On File Processing Fees	50	Income				
+F5110755	Income On Letter Transportation	50	Income				
+F5110760	Income On Arrival Notice Visa Fees	50	Income				
+F5110765	Income On Telephone And Telegraph Communications	50	Income				
+F5110770	T24-License Fees Received  Banks	50	Income				
+F5110775	Fines On Insufficient Statutory Reserves And Irregular Document Transmission	50	Income				
+F5110780	Fines On Failure To Observe The Compensation Regulations	50	Income				
+F5110785	Fines On Debit Balances In Customers Account	50	Income				
+F5110790	Fines On Exchange Control	50	Income				
+F5110795	Fines On Credit Control	50	Income				
+F5110800	Fines On The Delay, Accounting Status	50	Income				
+F5110805	Penalties On Intervention On Money Market	50	Income				
+F5110810	Fines On Exchange Net Position	50	Income				
+F5110815	Fines On Bank Control For Credit, Unpaid Notes And Bad Cheques	50	Income				
+F5110820	Fines On Irregularities, Documents Transmission	50	Income	7215	Fines paid to customes                                                   	PR	
+F5110825	Commission Of 4  Percentage On Exchange Transactions	50	Income				
+F5110830	Licensing Fees, Foreign Exchange Bureau	50	Income				
+F5110835	Licensing Fees, Insurance Intermediaries	50	Income				
+F5110840	Applic. Fee For Insur.Intermediaries	50	Income				
+F5110845	Fines And Penalties-Insurer Or Insurance Intermediaries	50	Income				
+F5110850	Application Fees For Insurers	50	Income				
+F5110855	Licensing Fees, Insurers	50	Income				
+F5110860	Renewal Fees For Insurance Intermediaries	50	Income				
+F5110865	Supervision Fees For Insurers	50	Income				
+F5110870	Transport Fees From Branches To Head Quarter	50	Income				
+F5110875	Licensing Fees For Payment Services Provider	50	Income				
+F5110880	Supervision Fees For Payment Services Providers	50	Income				
+F5110885	Ripps Services Fees	50	Income				
+F5110890	License Fees Received From Microfinance Institutions	50	Income				
+F5110895	Appilcation Fees From Microfinance Institutions	50	Income				
+F5110900	Appilcation Fees From Forex Bureaus	50	Income				
+F5110905	Appilcation Fees From Payment Services Providers	50	Income				
+F5110910	Appilcation Fees From Agent Banking Network And Specific Agent	50	Income				
+F5110915	Supervision Fees From Forex Bureaus	50	Income				
+F5110920	Supervision Fees From Pension Fund(Rssb)	50	Income				
+F5110925	Supervision Fees From Commercial Banks	50	Income				
+F5110930	Supervision Fees From Microfinance Institutions	50	Income				
+F5110935	License Fees Received From Agent Banking Network And Specific Agent	50	Income				
+F5110940	Fine And Penality From Microfinances	50	Income				
+F5110945	Swift Messages Fees Received	50	Income				
+F5110950	Fine And Penalty From Forex Bureaus	50	Income				
+F5110955	Fine And Penalty From Banks	50	Income				
+F5110960	Erp-License Fees Received  Banks	50	Income				
+F5110965	Gain On Sales Of Properties And Equipment	50	Income				
+F5110970	Grant From The Government Of Rwanda	50	Income				
+F5110975	Other Grants And Subsidies	50	Income				
+F5110980	Money Market Intervention Costs By The Government	50	Income				
+F5110985	Icb Trade External Contributions	50	Income				
+F5110990	Fpc External Contribution	50	Income				
+F5110995	Government Refund On Money Market Intervention	50	Income				
+F5111000	Miscellaneous Income	50	Income				
+F5111990	Other Income	50	Income	784	Other income                                                             	PR	
+	OTHER BANKING INCOME	50	Income				
+F5112010	Incidental Income	50	Income				
+F5112015	Internal produced fixed assets	50	Income				
+F5112020	Grants received	50	Income				
+F5112025	Rental Income	50	Income	781	Rental income                                                            	PR	
+F5112030	Contribution fr Insurance Cos. & RDB	50	Income				
+F5112035	Employer contributions	50	Income				
+F5112040	Employee contributions	50	Income				
+F5112045	Additional voluntary contributions	50	Income				
+F5112047	Personal contributions	50	Income				
+F5112050	Insurance proceeds (Death, Disability, other)	50	Income				
+F5112055	Other non banking income	50	Income				
+F5112060	Any Other Income	50	Income				
+F5112065	Proceed Of Sale Gain	50	Income				
+F5112070	Receipts From Printing Cheques Books,Payment Order Books.	50	Income				
+F5112075	Realized Gain On Receivables/Payables	50	Income	7112	Interest on others accounts receivable from customers                    	PR	
+F5112080	Unearned Discount	50	Income				
+F5112085	Confirmation Balance Request Fees	50	Income				
+F5112090	Po Rate Variance Gain	50	Income				
+F5112095	Cost Of Removal Gain	50	Income				
+F5112100	Revaluation Reserve Retired Gain	50	Income				
+F5112105	Net Book Value Retired Gain	50	Income				
+F5112110	Rounding Difference	50	Income				
+F5112115	Sales	50	Income	7222	Sales on cheque books and booklets                                       	PR	
+F5112120	Income On Rentals Of Strong Rooms	50	Income				
+F5112125	Income On Cheque Opposition	50	Income				
+F5112130	Income On Account Management Fees	50	Income	7212	Account management fees                                                  	PR	
+F5112130	Income On Account Management Fees	50	Income	7211	Account opening fees                                                     	PR	
+F5112130	Income On Account Management Fees	50	Income	7214	Bank statement fees                                                             	PR	
+F5112130	Income On Account Management Fees	50	Income	7216	Withdrawal and transfer fees	PR	
+F5112130	Income On Account Management Fees	50	Income	7217	Commission on Mobile Banking (Sms Banking, Mobile Money, etc)	PR	
+F5112135	Income On The Photocopying Of The Valuable Documents	50	Income				
+F5112140	Income On Cheque Certification	50	Income				
+F5112145	Income On The Account Closing Fees	50	Income	7213	Account closing fees                                                     	PR	
+F5112150	Sundry Income	50	Income				
+F5112155	Cash Surplus	50	Income				
+F5112160	Income On House Rental	50	Income				
+F5112165	Sale Of Demonetized Coins	50	Income				
+F5112170	Sale Of Demonetized Notes	50	Income				
+F5112175	Royalties Received On Foreign Commemorative Coins	50	Income				
+F5112180	General Revenues From Commercial Banks	50	Income				
+F5112185	Refund By  Rssb -Medical Care	50	Income				
+F5112190	Extraordinary Income	50	Income	782	Exceptional income                                                       	PR	
+F5112195	N-Banking Fees  For Prior Period	50	Income				
+F5112200	Receipts On Dishonoured Cheques	50	Income				
+F5112205	Realized Gain On Receivables	50	Income				
+F5112210	Prior Year Related Income	50	Income				
+F5112215	Court Cases Decisions Income"	50	Income				
+F5112220	T24 Profit And Loss Suspense Account	50	Income				
+F5112225	Other Recoveries	50	Income	7234	Fees on loans recovery                                                   	PR	
+F5112225	Other Recoveries	50	Income	783	Recovery incurred cost                                                   	PR	
+F5112230	Premiums ceded - Premium ceded to reinsurers	50	Income				
+F5112231	Premiums ceded - Premium ceded to coinsurers	50	Income				
+F5112235	Premiums ceded - Changes in prepaid reinsuran	50	Income				
+F5112236	Premiums ceded - Changes in prepaid coinsurance	50	Income				
+F5112240	Reinsurance Recoveries - Claims paid - Reinsurance recoveries	50	Income				
+F5112245	Change in O/S claims - Claims outstanding - Insurance	50	Income				
+F5112250	Change in O/S claims - Claims outstanding -Coinsurance	50	Income				
+F5112255	Change in O/S claims - Claims outstanding -Facultative inward	50	Income				
+F5112260	Claims outstanding - Reinsurance recoveries	50	Income				
+F5112265	Change - RI Share of Insurance Fund	50	Income				
+F5112270	Change in IBNR - IBNR - Insurance	50	Income				
+F5112275	Change in IBNR - IBNR - Coinsurance	50	Income				
+F5112280	Change in IBNR - IBNR - Facultative inward	50	Income				
+F5112285	Reinsurance Recoveries - IBNR - IBNR - Reinsurance recoveries	50	Income				
+F5112290	Change in Insurance Fund - Insurance Fund	50	Income				
+F5112291	Subrogations	50	Income				
+F5112295	Realized Revenue On Revaluation Reserve	50	Income				
+F5112296	Comms from insurance companies	50	Income	741	Commision on insurance                                                   	PR	
+F5112297	Comms from market faciliation activities	50	Income				
+F5112298	Unrealized capital gains or loss on assets	50	Income				
+	NON BANKING INCOME	50	Income				
+F5113010	Write back of depreciation on non performing loans	50	Income				
+F5113015	Write back of written off loans	50	Income	7721	Recoveries from loans written-off                                        	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7711	Provisions on loans written back for Normal loans                	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7712	Provisions on loans written back Watch loans                          	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7713	Provisions on loans written back for Substandard loans                          	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7714	Provisions on loans written back for Doubtful loans                   	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7715	Provisions on loans written back for  Loss loans                         	PR	
+F5113020	Write back of  provision related to loans recorded as liabilities	50	Income	7716	Provisions adjustement for IFRS9                                  	PR	
+F5113025	Written Back Accruals And Provisions	50	Income				
+F5113030	Write Back Of Provisions On Salary Advance	50	Income				
+F5113035	Write Back Of Provisions On Car Loans	50	Income				
+F5113040	Write Back Of Provisions On House Loans	50	Income				
+F5113045	Depreciation Recovery On Grants/ Subsidies	50	Income				
+F5113050	Write Back Of Provisions On Bad Debts	50	Income				
+F5113055	Write Back  Provisions On Staff Performance Bonus	50	Income				
+F5113060	Write Back Of Provisions On Payable And Accruals Not Incurred	50	Income				
+F5113065	Write Back Of Provisions On Depreciation Of Repair And Maintenance Tools	50	Income				
+F5113070	Write Back Of Provisions On Untaken Leaves	50	Income				
+F5113095	Other gain on credit risk	50	Income				
+	GAIN ON CREDIT RISK	50	Income				
+F5114010	Gain on disposal of equity investments	50	Income				
+F5114015	Write back of depreciation on equity investment	50	Income				
+F5114020	Gain on disposal of fixed assets	50	Income				
+F5114025	Write back of depreciation on fixed assets	50	Income				
+F5114030	Capital gains on investments sold	50	Income				
+F5114035	Capital gains on investments not sold	50	Income				
+	GAIN ON FIXED ASSETS	50	Income				
+F5115010	Realised gains on AFS financial assets	50	Income				
+F5115015	Realised gains on loans & rec (+ fin leases)	50	Income				
+F5115020	Realised gains on HTM investments	50	Income				
+F5115025	Realised gains on fin liab-at amortised cost	50	Income				
+	Tot realised G/L A & L not measured at FVTPL	50	Income				
+F5116010	Equity instruments and related derivatives	50	Income				
+F5116015	Int rate instruments and related derivatives 	50	Income				
+F5116020	Foreign exchange trading	50	Income				
+F5116025	Commodities and related derivatives	50	Income				
+F5116030	Other (including hybrid derivatives)	50	Income				
+	Total realised G/L Assets and Liabilities HFT	50	Income				
+F5117010	Financial assets @fair value-profit or loss 	50	Income				
+	Total G/L Assets & Liab designated at FVTPL	50	Income				
+F5118010	FV changes of the hedged item - hedged risk	50	Income				
+F5118015	FV changes of hedging derivatives-discontin	50	Income				
+F5118020	CF hedges: FV changes of the hedging dervtv	50	Income				
+F5118025	Interest rate risk hedge: FV changes	50	Income				
+F5118030	Int rate risk hedge: FV changes -derivatives	50	Income				
+F5118035	CF hedge of interest rate risk:FV changes 	50	Income				
+F5118040	Discontinuation of hedge accounting -CF hedge	50	Income				
+F5118045	Gains (losses) on derecognition of PPE	50	Income				
+F5118050	G/L on derecognition of Investment property	50	Income				
+F5118055	Gains (losses) on derecognition of Int assets	50	Income				
+F5118060	 Gains (losses) on - assets other than HFS	50	Income				
+F5118065	Tangible assets-revaluation and FV model	50	Income				
+F5118070	Rental income from investment property	50	Income	742	Income on rental assets                                                  	PR	
+F5118075	Other income related to investment property	50	Income				
+F5118080	Operating leases	50	Income				
+F5118085	Negative goodwill immdtly recognised in P/L	50	Income				
+F5118090	P/L from N/C assets & disposal groups	50	Income				
+F5118095	Other	50	Income				
+	Total: Exchange differences income	50	Income				
+F5121010	Gross Premium trad whole life 	50	Income				
+F5121015	Gross Premium term life 	50	Income				
+F5121020	Gross Premium credit life	50	Income				
+F5121025	Gross Premium endowments	50	Income				
+F5121030	Gross Premium annuities	50	Income				
+F5121035	Gross Premium universal life	50	Income				
+F5121040	Gross Premium other class of life bus	50	Income				
+F5121045	Gross Premium Workmen’s comp	50	Income				
+F5121050	Re share in UPR at end of period	50	Income				
+F5121135	Re share in unexpired risk at end of period	50	Income				
+F5121220	Unearned premium  at Start of period	50	Income				
+F5121305	Unexpired risk in UPR  at Start of period	50	Income				
+F5121390	Treaty Claims Recoveries	50	Income				
+F5121395	Subrogations	50	Income				
+F5121475	Facultative Claims recoveries	50	Income				
+F5121560	Claims O/S at beginning of period	50	Income				
+F5121730	Gross IBNR  beginning of the period	50	Income				
+F5121805	Re share in IBNR at end of period	50	Income				
+F5121890	DAC - Broker- at end of period	50	Income				
+F5121985	DAC - Agent- at end of period	50	Income				
+F5122080	Commissions earned from reinsurers	50	Income				
+	Net Financial Revenue	50	Income				
+F6110010	Interests  paid to BNR	60	Expense	601	Interest on Central Bank                                                 	CH	
+F6110015	Interests paid to banks and other FI	60	Expense	60311	Interest on ordinary accounts of Banks in Rwanda                          	CH	
+F6110020	Interests paid under repurchase agreement, borrowings and other credit accounts	60	Expense				
+F6110025	Interest paid on union credit group operations	60	Expense				
+F6110030	Interest on inter group operations with parent, subsidiaries and branches abroad	60	Expense				
+F6110035	Interests  paid on current accounts	60	Expense	60312	Interest and commissions on ordinary accounts of financial institutions  	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60321	Interest on ordinary accounts of Banks in Rwanda/USD                       	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60322	Interest and commissions on ordinary accounts of financial institutions/USD	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60323	Interest on ordinary accounts of Banks in Rwanda/EURO                         	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60324	Interest and commissions on ordinary accounts of financial institutions/EURO 	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60325	Interest on ordinary accounts of Banks in Rwanda/GBP                          	CH	
+F6110035	Interests  paid on current accounts	60	Expense	60326	Interest and commissions on ordinary accounts of financial institutions/GBP  	CH	
+F6110040	Interests paid on saving accounts	60	Expense	61111	Interest and fee expense on saving accounts                              	CH	
+F6110040	Interests paid on saving accounts	60	Expense	61121	Interest and fee expense on saving accounts/USD                             	CH	
+F6110040	Interests paid on saving accounts	60	Expense	61123	Interest and fee expense on saving accounts/EURO                              	CH	
+F6110040	Interests paid on saving accounts	60	Expense	61125	Interest and fee expense on saving accounts/GBP                          	CH	
+F6110045	Interests paid on term deposits	60	Expense	61211	Interest and fee expense on term deposits within 3 months                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	61212	Interest and fee expense on term deposits within 6 months                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	61213	Interest and fee expense on term deposits within 9 months                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	61214	Interest and fee expense on term deposits within 12 months                  	CH	
+F6110045	Interests paid on term deposits	60	Expense	61215	Interest and fee expense on term deposits within 12 months more            	CH	
+F6110045	Interests paid on term deposits	60	Expense	61216	Interest and fee expense on demand deposits                              	CH	
+F6110045	Interests paid on term deposits	60	Expense	61221	Interest and fee expense on term deposits within 3 months/USD                 	CH	
+F6110045	Interests paid on term deposits	60	Expense	61222	Interest and fee expense on term deposits within 12 months/EURO                  	CH	
+F6110045	Interests paid on term deposits	60	Expense	61223	Interest and fee expense on term deposits within 12 months more/EURO            	CH	
+F6110045	Interests paid on term deposits	60	Expense	61224	Interest and fee expense on demand deposits/EURO                              	CH	
+F6110045	Interests paid on term deposits	60	Expense	61225	Interest and fee expense on term deposits within 3 months/GBP                  	CH	
+F6110045	Interests paid on term deposits	60	Expense	61226	Interest and fee expense on term deposits within 6 months/GBP               	CH	
+F6110045	Interests paid on term deposits	60	Expense	61227	Interest and fee expense on term deposits within 9 months/GBP                	CH	
+F6110045	Interests paid on term deposits	60	Expense	61228	Interest and fee expense on term deposits within 12 months/GBP             	CH	
+F6110045	Interests paid on term deposits	60	Expense	61229	Interest and fee expense on term deposits within 12 months more/GBP            	CH	
+F6110045	Interests paid on term deposits	60	Expense	612210	Interest and fee expense on demand deposits/GBP                           	CH	
+F6110045	Interests paid on term deposits	60	Expense	612211	Interest and fee expense on term deposits within 6 months/USD                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	612212	Interest and fee expense on term deposits within 9 months/USD                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	612213	Interest and fee expense on term deposits within 12 months/USD                 	CH	
+F6110045	Interests paid on term deposits	60	Expense	612214	Interest and fee expense on term deposits within 12 months more/USD           	CH	
+F6110045	Interests paid on term deposits	60	Expense	612215	Interest and fee expense on demand deposits/USD                              	CH	
+F6110045	Interests paid on term deposits	60	Expense	612216	Interest and fee expense on term deposits within 3 months/EURO                   	CH	
+F6110045	Interests paid on term deposits	60	Expense	612217	Interest and fee expense on term deposits within 6 months/EURO                  	CH	
+F6110045	Interests paid on term deposits	60	Expense	612218	Interest and fee expense on term deposits within 9 months/EURO                   	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61311	Interests on borrowings                                                  	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61312	Fee on borrowings                                                        	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61321	Interests on borrowings/USD                                                 	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61322	Fee on borrowings/USD                                                      	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61323	Interests on borrowings/EURO                                                  	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61324	Fee on borrowings/EURO                                                        	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61325	Interests on borrowings/GBP                                        	CH	
+F6110050	Interests paid to other borrowings from customers	60	Expense	61326	Fee on borrowings/GBP                                                       	CH	
+F6110052	Exp on financial liabilities @ FV through P&L	60	Expense				
+F6110054	Expense on other liabilities	60	Expense				
+F6110055	Other interest expenses on banks and other FI operations	60	Expense	61112	Expense on other customer account payable                                	CH	
+F6110055	Other interest expenses on banks and other FI operations	60	Expense	61122	Expense on other customer account payable/USD                               	CH	
+F6110055	Other interest expenses on banks and other FI operations	60	Expense	61124	Expense on other customer account payable/EURO                             	CH	
+F6110055	Other interest expenses on banks and other FI operations	60	Expense	61126	Expense on other customer account payable/GBP                            	CH	
+F6110060	Claims Paid Motor insurance	60	Expense				
+F6110065	Claims Paid Property insurance	60	Expense				
+F6110070	Claims Paid Transportation insurance	60	Expense				
+F6110075	Claims Paid Accident and Health	60	Expense				
+F6110077	Claims Paid Medical	60	Expense				
+F6110080	Claims Paid Liability	60	Expense				
+F6110085	Claims Paid Engineering insurance	60	Expense				
+F6110090	Claims Paid Guarantee	60	Expense				
+F6110092	Claims Paid Miscellaneous	60	Expense				
+F6110095	Interest On Imf Fund	60	Expense				
+F6110100	Commission Paid On Sdr Allocation	60	Expense				
+F6110105	Other Interest And Similar Expenses	60	Expense				
+F6110110	Interests Paid On Standing Deposit Facility	60	Expense				
+F6110115	Interests On Ifc Loan	60	Expense				
+F6110120	T24-Prior Period Related Interest Expenses	60	Expense				
+F6110125	Interest Paid To Our Correspondents	60	Expense				
+F6110130	Interest Paid On Overdraft From Bnb	60	Expense				
+F6110135	T24 Interest Expenses	60	Expense				
+F6110140	Interest Paid  On Tresaury Daily Loand	60	Expense				
+F6110145	Interest Paid On I M Banks	60	Expense				
+F6110150	Interest Paid On Brd Swap	60	Expense				
+F6110155	Erp-Prior Period Related Interest Expenses	60	Expense				
+F6110160	Interest Paid On  Access Bank Swaps	60	Expense				
+F6110165	Interest Paid On Monetary Policy Issues	60	Expense				
+F6110170	Interest Paid On The Intervention On Money Market	60	Expense				
+F6110175	Interest On Treasury Bills	60	Expense				
+	Interest Expenses on Operations	60	Expense				
+F6110210	Expenses on financial instruments held for trading	60	Expense				
+F6110220	Expenses on financial assets available for sale	60	Expense				
+F6110230	Expenses on financial assets held to maturity	60	Expense				
+F6110240	Expenses on issued securities	60	Expense				
+F6110250	Loss on disposal of financial assets	60	Expense				
+F6110290	Other expenses on financial instrument operations	60	Expense				
+	Expenses On Financial Instruments Operations	60	Expense				
+F6110310	Commissions on financing commitments from customers	60	Expense				
+F6110315	Commissions  on guarantees commitments from customers	60	Expense				
+F6110320	Other expenses on operations with clients	60	Expense				
+F6110325	Commissions on financing commitments from banks and other FI	60	Expense				
+F6110330	Commissions on guarantees commitments from banks and other FI	60	Expense				
+F6110335	Commissions On Securities And Other Financial Instruments Operations	60	Expense				
+F6110340	Commissions on credit service	60	Expense				
+F6110345	Commissions paid to brokers	60	Expense				
+F6110350	Commissions paid to agents	60	Expense				
+F6110352	Custody	60	Expense				
+F6110353	Clearing and settlement	60	Expense				
+F6110354	Servicing fees for securitization activities	60	Expense				
+F6110355	Other expenses on rendered services	60	Expense				
+F6110360	Professional fees related to investment	60	Expense				
+F6110365	Fees paid to investment managers	60	Expense				
+F6110370	Fees paid to custodians	60	Expense				
+F6110375	Fees And Commission Paid On Foreign Correspondents Banks	60	Expense				
+F6110380	Fees And Commission To Local Correspondents	60	Expense				
+F6110385	Caaml, Management Fees	60	Expense				
+F6110390	Ramp Management Fees	60	Expense				
+F6110395	Bisip A, Management Fees	60	Expense				
+F6110400	Fees On Importation Of  Bank Notes	60	Expense				
+F6110405	Commission Paid On Foreign Banknotes Export	60	Expense				
+F6110410	Commission Paid To Guarantee Reimbursement Of T/C – Amex	60	Expense				
+F6110415	Fees And Coins Fees For Previous Period	60	Expense				
+F6110420	Reinsurance Recoveries - Claims paid - Reinsu	60	Expense				
+F6110425	Change in O/S claims - Claims outstanding - I	60	Expense				
+F6110430	Change in O/S claims - Claims outstanding -Co	60	Expense				
+F6110435	Change in O/S claims - Facultative inward	60	Expense				
+F6110440	Claims outstanding - Reinsurance recoveries	60	Expense				
+F6110445	Change - RI Share of Insurance Fund	60	Expense				
+F6110450	Change in IBNR - IBNR - Insurance	60	Expense				
+F6110455	Change in IBNR - IBNR - Coinsurance	60	Expense				
+F6110460	Change in IBNR - IBNR - Facultative inward	60	Expense				
+F6110465	Reinsurance Recoveries - IBNR - IBNR - Reinsu	60	Expense				
+F6110470	Change in Insurance Fund - Insurance Fund	60	Expense				
+F6110495	Any other investment related fees or expenses	60	Expense				
+	Commissions And Fee On Rendered Services	60	Expense				
+F6110510	Expenses on foreign exchange operations	60	Expense				
+F6110515	Expenses on securities commitment	60	Expense				
+F6110520	Expenses on payment facilities	60	Expense				
+F6110525	Loss on derivatives	60	Expense				
+F6110530	Expenses on subordinated debts and allocated public funds	60	Expense				
+F6110535	Expenses on sundries assets	60	Expense				
+F6110540	Provisions of contingent liabilities	60	Expense				
+F6110545	Costs incurred by transactions	60	Expense				
+F6110550	Bank charge	60	Expense	622	Bank charges                                                             	CH	
+F6110555	Other banking expenses	60	Expense	621	Financial expenses                                                       	CH	
+F6110555	Other banking expenses	60	Expense	623	Commissions                                                              	CH	
+F6110555	Other banking expenses	60	Expense	624	Interests                                                                	CH	
+F6110555	Other banking expenses	60	Expense	625	Other Financial expenses                                                 	CH	
+F6110560	Realised Loss On Foreign Financial Instruments	60	Expense				
+F6110565	Caaml Realised Loss	60	Expense				
+F6110570	Ramp,  Realized Losses Account	60	Expense				
+F6110575	Realized Loss On Usd T- Bond	60	Expense				
+F6110580	Bis Realized Loss	60	Expense				
+F6110585	Loss On Foreign Currency Trading	60	Expense				
+F6110590	Loss On Foreign Currency Arbitrage	60	Expense				
+F6110595	Cost On Intervention On Exchange Market	60	Expense				
+F6110600	Loss From Ibis Foreign Accounts Translation Differences	60	Expense				
+F6110605	Loss On Reevaluation-T24	60	Expense				
+F6110610	Acquisition Cost Of Bank-Notes In Circulation	60	Expense				
+F6110615	Acquisition Cost Of Coins In Circulation	60	Expense				
+F6110620	Currency Transportation, Loading, Clearing And Forwarding Costs	60	Expense				
+	OTHER BANKING EXPENSES	60	Expense				
+F6110710	Staff costs	60	Expense				
+F6110715	Base Salary, Direction	60	Expense				
+F6110717	Wages and salaries	60	Expense	6311	Net salary                                                               	CH	
+F6110720	Entertainment Allowance, Direction	60	Expense				
+F6110725	Base Salary, Staff	60	Expense				
+F6110730	Cahiers Allowance	60	Expense	63111	Other allowances	CH	
+F6110735	Transport Allowances -Mgt	60	Expense				
+F6110740	Housing Allowances	60	Expense				
+F6110745	Water And  Electricity Allowance	60	Expense				
+F6110750	Overtime Compensation	60	Expense				
+F6110755	Lumpsum: Umurenge Sacco Inspectors	60	Expense				
+F6110756	Social security charges	60	Expense				
+F6110757	Pension and similar expenses	60	Expense	6314	Pension contributions to RSSB/Employees                                 	CH	
+F6110757	Pension and similar expenses	60	Expense	6316	Maternity contributions to RSSB/Employees   	CH	
+F6110758	Temporary staff expenses	60	Expense	63112	Temporary staff salary	CH	
+F6110759	Share based payments	60	Expense				
+F6110760	Other Salary Benefits	60	Expense				
+F6110765	Compensation Of Untaken Leave	60	Expense				
+F6110770	13Th Month Bonus	60	Expense				
+F6110775	Performance Allowance	60	Expense				
+F6110780	Fidelity Bonus	60	Expense				
+F6110785	End-Of-Career Allowances	60	Expense				
+F6110790	Vacation Pay	60	Expense				
+F6110795	Transport Allowances For Staff	60	Expense				
+F6110800	Welfare Allowance	60	Expense	63113	Staffs Lunch	CH	
+F6110805	Travel Expenses For Bnr Cabinet	60	Expense				
+F6110810	Job Suppression Benefits To Staff	60	Expense				
+F6110815	Pensions And Insurance	60	Expense				
+F6110820	Employer Contr.  Rssb-Pension	60	Expense	6313	Pension contributions to RSSB/Employer                                  	CH	
+F6110820	Employer Contr.  Rssb-Pension	60	Expense	6315	Maternity contributions to RSSB/Employer 	CH	
+F6110825	Group Life Insurance	60	Expense				
+F6110830	Contribution To The Complementary Pension Funds	60	Expense				
+F6110835	Medical Expenses	60	Expense	6318	Staffs health insurance	CH	
+F6110840	Clinic – Operating Cost	60	Expense				
+F6110845	Clinic – Operating Cost - Triple Therapy	60	Expense				
+F6110850	Other Medical Expenses	60	Expense				
+F6110855	Clinic –Local Hospitalization Fees	60	Expense				
+F6110860	Clinic – Transfers Abroad	60	Expense				
+F6110865	Contr. Rssb-Medical Care	60	Expense	6317	CBHI contributions to RSSB	CH	
+F6110870	Training And Development	60	Expense	6352	Training cost for staffs                                                 	CH	
+F6110870	Training And Development	60	Expense	6353	Other trainings fees                                                       	CH	
+F6110875	Local Training Workshop Course And Seminar	60	Expense				
+F6110880	Missions Fees - Local	60	Expense	6358	Mission allowances                                                       	CH	
+F6110885	Missions Fees - Abroad	60	Expense				
+F6110890	Entertainment Allowance, Direction In Missions Abroad	60	Expense				
+F6110895	Overseas Training Workshops, Courses And Seminars	60	Expense				
+F6110900	In-House Training Expenses	60	Expense				
+F6110905	Professional Certification Courses And Classic Courses	60	Expense				
+F6110910	Other Funeral Costs	60	Expense	63115	FUNERAL COSTS                                                            	CH	
+F6110915	Acquisition Of Fidelity Medals And Certificates	60	Expense				
+F6110920	Social - Cultural Activities	60	Expense				
+F6110925	Allowance For Tender Committee Members	60	Expense				
+F6110930	Post -Retirement Benefits Schemes	60	Expense				
+F6110935	Consultancy Cost	60	Expense	6351	Recruitment cost                                                         	CH	
+F6110935	Consultancy Cost	60	Expense	6342	Lawyers fees                                                             	CH	
+F6110935	Consultancy Cost	60	Expense	6345	Other external services (Consultancies)                                  	CH	
+F6110940	IT Consultancies	60	Expense				
+F6110945	Operational Consultancy Costs	60	Expense	6343	Fees to bailiff                                                          	CH	
+F6110950	Board Of Directors Emoluments And Operations Costs	60	Expense	6361	Sitting allowances to Board of Directors                            	CH	
+F6110950	Board Of Directors Emoluments And Operations Costs	60	Expense	6362	Sitting allowances to Audit Committee                               	CH	
+F6110950	Board Of Directors Emoluments And Operations Costs	60	Expense	6363	Sitting allowances to Credit Committee                              	CH	
+F6110950	Board Of Directors Emoluments And Operations Costs	60	Expense	6364	Sitting allowances to Other Committees                              	CH	
+F6110950	Board Of Directors Emoluments And Operations Costs	60	Expense	6365	Other Board of Directors expenses                                            	CH	
+F6110955	Software Licenses	60	Expense				
+F6110960	External Casual Services Costs	60	Expense				
+F6110965	Ripps Services Costs	60	Expense				
+F6110970	External Audit Fees	60	Expense				
+F6110975	Total Operating Expenses	60	Expense				
+F6110980	Office Supplies	60	Expense	63512	Office supplies                                                          	CH	
+F6110985	Water And  Electricity	60	Expense	63514	Water and electricity expenses                                                	CH	
+F6110990	Maintenance - Office Furnitures	60	Expense	63515	Maintenance - Office Furnitures                                          	CH	
+F6110990	Maintenance - Office Furnitures	60	Expense	664	Maintenance and repairs on Office premises                               	CH	
+F6110995	Maintenance - Motorvehicle	60	Expense	63516	Maintenance - Motorvehicle                                               	CH	
+F6111000	Fuel - Motorvehicle Consumption	60	Expense	63517	Fuel-Motorvehicle consumption                                          	CH	
+F6111005	Insurance Expenses	60	Expense	6371	Insurance expenses on equipment                                          	CH	
+F6111005	Insurance Expenses	60	Expense	6372	Insurance expenses on premises                                           	CH	
+F6111005	Insurance Expenses	60	Expense	6373	Insurance expenses on Cash in vault                                      	CH	
+F6111005	Insurance Expenses	60	Expense	6374	Insurance expenses on Cash in Transit                                    	CH	
+F6111010	Miscellaneous Taxes	60	Expense	6711	Income Tax (Tax on Profits)                                              	CH	
+F6111015	Reception Expenses	60	Expense	6359	Reception expenses                                                       	CH	
+F6111020	Donations And Financial Aid	60	Expense	6721	Donations and Financial Aid                                              	CH	
+F6111025	Mail Delivery Cost	60	Expense				
+F6111030	Telephone Expenses	60	Expense	63513	Telecommunications fees                                                  	CH	
+F6111035	Transport Of Goods  Expenses	60	Expense				
+F6111040	Staff Transportation Expenses	60	Expense	63511	Transport and travel expenses                                                   	CH	
+F6111045	Advertising & Promotional Costs	60	Expense	63518	Advertising & promotional costs                                          	CH	
+F6111050	Miscellaneous Expenses	60	Expense	63524	Miscellaneous expenses                                                        	CH	
+F6111055	Sundry Contributions	60	Expense				
+F6111060	Printing Cost	60	Expense	63519	Photocopy 	CH	
+F6111065	Library	60	Expense				
+F6111070	Rent	60	Expense	6331	Office rent fees                                                         	CH	
+F6111075	Tv  And Radio Broadcasts	60	Expense				
+F6111080	Auction - Organization Expensesfrais DOrganisation Vente Aux Encheres	60	Expense	6344	Auctions expenses                                                        	CH	
+F6111085	Study Costs	60	Expense	6319	BRD student recovery loan                                             	CH	
+F6111090	Uniform Expenses	60	Expense				
+F6111095	Small Tools	60	Expense				
+F6111100	Bnr Cafetaria	60	Expense				
+F6111105	Small Tools And Small Office Equipments	60	Expense				
+F6111110	External Meetings - Organization Cost	60	Expense				
+F6111115	Software Maintenance Cost	60	Expense				
+F6111120	Building Maintenance	60	Expense				
+F6111125	Lifts & Generators Maintenance	60	Expense				
+F6111130	IT Equipment Maintenance	60	Expense				
+F6111135	Machinary Maintenance Expenses	60	Expense				
+F6111140	Hose Furnishings Maintenance	60	Expense				
+F6111145	Clinic Equipment Maintenance	60	Expense				
+F6111150	Maintenance Of The Headquaters	60	Expense				
+F6111155	Maintenaince Of The Overall Security System	60	Expense				
+F6111160	Maintenance Of The Branches	60	Expense				
+F6111165	Survey On Transborde Informal Sector	60	Expense				
+F6111170	Participation To The Fpc Activities	60	Expense				
+F6111175	IT Consumables Expenses	60	Expense				
+F6111180	Consumables Of The Headquaters	60	Expense				
+F6111185	Fuel Consumption - Generators	60	Expense				
+F6111190	Consumables Of The Branches	60	Expense				
+F6111195	Subscription To Journals And  Magazines	60	Expense				
+F6111200	Subscription To Internet	60	Expense				
+F6111205	Subscription To Swift	60	Expense				
+F6111210	Subscription To Bloomberg	60	Expense				
+F6111215	Subscription To Digital Tv	60	Expense				
+F6111220	Subscription To Reuters	60	Expense				
+F6111225	Subscription To The Inter-Branch Network	60	Expense				
+F6111226	Other Subscription Fee	60	Expense	6354	Subscription fees (CRB, ADFinance, Communication, Internet, etc)                                                 	CH	
+F6111227	Other Membership Fee	60	Expense	6355	Membership fee to AMIR                                                   	CH	
+F6111230	Meal Allowance To Security Staff-Bnr	60	Expense				
+F6111235	Daily Allowance To Mifotra Internees	60	Expense				
+F6111240	Salary Expenses Related To Prior Periods	60	Expense				
+F6111245	Cash Shortages	60	Expense				
+F6111250	Abnormal Expenses Of The Period	60	Expense				
+F6111255	Other Operating Costs Related To Prior Periods	60	Expense				
+F6111260	Realized Loss On Receivables/Payables	60	Expense	63520	Realized loss on receivables/payables                                    	CH	
+F6111265	Discount Taken	60	Expense				
+F6111270	Proceed Of Sale Loss	60	Expense				
+F6111275	Po Rate Variance Loss	60	Expense				
+F6111280	Cost Of Removal Loss	60	Expense				
+F6111285	Revaluation Reserve Retired Loss	60	Expense				
+F6111290	Net Book Value Retired Loss	60	Expense				
+F6111295	Bank Charges	60	Expense				
+F6111300	Cost Variance Account	60	Expense				
+F6111305	Earned Discount	60	Expense				
+F6111310	Cost Of Goods Sold (Cogs)	60	Expense				
+F6111315	Contribution To Kenex	60	Expense				
+F6111320	Travel Fees Abroad For Management	60	Expense				
+F6111325	Transport And Mission Allowances Within The Country	60	Expense				
+F6111330	Security Of Premises	60	Expense				
+F6111335	Premises Cleaning And Beautification	60	Expense	63522	Office cleanings                                                         	CH	
+F6111340	Legal And Professional Charges	60	Expense				
+F6111345	50 Th Bnr Anniversarry	60	Expense				
+F6111350	Deferred Cogs Account	60	Expense				
+F6111355	Water-Coffe-Tea Break Cost For Staff	60	Expense				
+F6111360	Commemoration Of 1994 Genocide  Against Tutsi	60	Expense				
+F6111365	Security Expenses	60	Expense	63521	Security expenses                                                        	CH	
+F6111370	Corporate Social Respons Expenses	60	Expense				
+F6111375	Other Admnistrative Expenses	60	Expense	63523	Registration fees                                                        	CH	
+F6111380	Staff Transfer Allowances	60	Expense				
+F6111385	Tax	60	Expense	6321	Trading license fee                                                      	CH	
+F6111385	Tax	60	Expense	6322	Local taxe                                                               	CH	
+F6111385	Tax	60	Expense	6323	Land taxe	CH	
+F6111385	Tax	60	Expense	6324	Other taxes          	CH	
+F6111385	Tax	60	Expense	6312	Employment income tax/TPR                                               	CH	
+F6111385	Tax	60	Expense	63114	PAY AS YOU EARN                                                          	CH	
+F6111390	Premises expense	60	Expense	6332	Maintenance and repair cost                                              	CH	
+F6111390	Premises expense	60	Expense	6333	Others charges on office premises                                        	CH	
+F6111395	Traveling expenses	60	Expense				
+F6111400	Actuarial expenses	60	Expense				
+F6111405	Legal expenses	60	Expense				
+F6111410	Audit expenses	60	Expense	6341	External Audit fees                                                      	CH	
+F6111415	Compensation and external services fees	60	Expense				
+F6111420	Other external expenses	60	Expense				
+F6111421	Marketing expenses 	60	Expense				
+F6111422	Professional fees	60	Expense				
+F6111423	IT expenses	60	Expense				
+F6111424	Rents	60	Expense				
+F6111425	General expenses	60	Expense				
+F6111430	Extraordinary charges	60	Expense				
+F6111435	Finance Costs	60	Expense				
+F6111440	Bad debts written off	60	Expense	651	Written-Off Loans                                                        	CH	
+F6111445	Depreciation Charges for fixed assets	60	Expense	63811	Tangible assets amortizations expenses                                   	CH	
+F6111450	Death benefits	60	Expense				
+F6111455	Disability benefits	60	Expense				
+F6111460	Retirement benefits	60	Expense				
+F6111465	Lump sums	60	Expense				
+F6111470	Pensions	60	Expense				
+F6111475	Withdrawal benefits	60	Expense				
+F6111480	Governing body remuneration	60	Expense				
+F6111485	Other Governing body expenses	60	Expense				
+F6111490	Insurance premiums	60	Expense				
+F6111494	Deposit Guarantee Fund Premium 	60	Expense	602	Other banking expenses (DGF/BNR)                                          	CH	
+F6111495	Administration fees	60	Expense				
+F6111500	Other Benefits	60	Expense				
+F6111505	General Assembly Meetings Cost	60	Expense	63510	General assembly meetings cost                                           	CH	
+F6111510	Penalties and fines paid for non-compliance	60	Expense	6357	Penalties and fines paid for non-compliance                              	CH	
+	OPERATING EXPENSES	60	Expense				
+F6112110	Depreciation Of Property And Equipment	60	Expense				
+F6112115	Depreciation On Ppe - Land	60	Expense				
+F6112120	Depreciation On Ppe - Buildings	60	Expense	63821	Depreciation on Buildings                                                                	CH	
+F6112125	Depreciation On Ppe - Motorvehicles	60	Expense	63824	Depreciation on Vehicles & Motorcyles                                                              	CH	
+F6112130	Depreciation On Ppe - It Equipments	60	Expense	63823	Depreciation on IT Equipment                                                    	CH	
+F6112130	Depreciation On Ppe - It Equipments	60	Expense	63822	Depreciation on Computer Software                                                   	CH	
+F6112135	Depreciation On Ppe - Security Equipments	60	Expense				
+F6112140	Depreciation On Ppe - Machineries	60	Expense				
+F6112145	Depreciation On Ppe - Furniture And Fittings	60	Expense				
+F6112150	Depreciation On Ppe - Lift Equipment	60	Expense				
+F6112155	Depr. Nop Furnit. & Fittings	60	Expense				
+F6112160	Depr. Medical Equipment	60	Expense				
+F6112165	Depreciation On Multimedia	60	Expense				
+F6112170	Depr. Investment Property	60	Expense				
+F6112175	Depreciation on Property, Plant and Equipment	60	Expense	63825	Depreciation on Other Assets                                               	CH	
+F6112176	Depreciation on Investment Properties	60	Expense				
+F6112177	Depr-Intangible assets (other than goodwill)	60	Expense	63812	Intangible assets amortizations expenses                                 	CH	
+	TOTAL DEPRECIATION OF PROPERTY AND EQUIPMENT	60	Expense				
+F6112210	Amortosation Of Intangible Assets	60	Expense	41223	Accumulated amortizations of-Goodwill                                                                 	AC	
+F6112210	Amortosation Of Intangible Assets	60	Expense	41224	Accumulated amortizations of-Brand                                                                    	AC	
+F6112210	Amortosation Of Intangible Assets	60	Expense	41225	Accumulated amortizations of-Capitalized development costs                                            	AC	
+F6112210	Amortosation Of Intangible Assets	60	Expense	41226	Accumulated amortizations of-Other capitalized costs                                                  	AC	
+F6112215	Depreciation On Intangibles - Software	60	Expense	41221	Accumulated amortizations of-Completed software                                                       	AC	
+F6112220	Depreciation On Intangibles - Ripps Software	60	Expense	41222	Accumulated amortizations of-Software in progress                                                     	AC	
+F6112225	Depreciation On Deffered Cost/ Print Notes	60	Expense				
+F6112230	Depreciation On Deffered Cost/Coins	60	Expense				
+F6112235	Depreciation Adjustment	60	Expense				
+F6112240	Depreciation On Deferred Cost	60	Expense				
+F6112245	Amortization On Banknotes	60	Expense				
+F6112250	Amortization On Coins	60	Expense				
+F6112255	Provision For Litigations And Bad Debt Of Class 3	60	Expense	641	Provisions for Normal loans                                         	CH	
+F6112255	Provision For Litigations And Bad Debt Of Class 3	60	Expense	642	Provisions for Watch loans                                         	CH	
+F6112255	Provision For Litigations And Bad Debt Of Class 3	60	Expense	643	Provisions for Substandard loans                                         	CH	
+F6112255	Provision For Litigations And Bad Debt Of Class 3	60	Expense	644	Provisions for Doubtful Loans                                            	CH	
+F6112255	Provision For Litigations And Bad Debt Of Class 3	60	Expense	645	Provisions for Loss Loans                                                	CH	
+F6112260	Provision For Cash Equivalent To The Untaken Leaves	60	Expense				
+F6112265	Provision For Other Litigations	60	Expense				
+F6112270	Provision For Staff Loans Impaired	60	Expense				
+F6112275	Provision On Loans To Former Staff	60	Expense				
+F6112276	Provision for receivables	60	Expense	661	Provision for receivables                                                	CH	
+F6112277	Provision for Suspense accounts	60	Expense	662	Provision for Suspense accounts                                          	CH	
+F6112278	Provision for embezzled funds	60	Expense	663	Provision for embezzled funds                                            	CH	
+F6112280	Pensions and other employment Def Ben Obl	60	Expense				
+F6112285	Other long term employee benefits	60	Expense				
+F6112290	Restructuring	60	Expense				
+F6112295	Pensions and other post retirement benef obl	60	Expense				
+F6112296	Loan commitments and guarantees	60	Expense				
+F6112297	Onerous contracts	60	Expense				
+F6112298	Other provisions	60	Expense	646	Provisions adjustement for IFRS9	CH	
+	Total Amortosation Of Intangible Assets	60	Expense				
+F6112310	Specific provisions for bad debts	60	Expense				
+F6112315	Loss on bad debts written off	60	Expense				
+F6112320	Provision for loans recorded as liabilities	60	Expense				
+F6112325	Other losses on credit risk	60	Expense	673	Other losses                                                             	CH	
+	LOSS ON CREDIT RISK	60	Expense				
+F6112410	Loss on disposal of equity investment	60	Expense				
+F6112415	Provision for depreciation of equity investment	60	Expense				
+F6112420	Loss on disposal of fixed assets	60	Expense	652	Write off on fixed assets                                                	CH	
+F6112420	Loss on disposal of fixed assets	60	Expense	653	Write off on fixed assets                                                	CH	
+F6112425	Provision for depreciation of fixed assets	60	Expense				
+F6112430	Impairment-fin assets@ cost (unquoted equity)	60	Expense				
+F6112435	Impairment on AFS financial assets 	60	Expense				
+F6112440	Impairment on loans and rec (+fin leases)	60	Expense				
+F6112445	Tot imp on fin assets not measured at FVTPL	60	Expense				
+F6112450	Impairment on property, plant and equipment	60	Expense				
+F6112455	Impairment on investment properties	60	Expense				
+F6112460	Impairment on goodwill	60	Expense				
+F6112465	Imp on invtmnt in associates and joint vent	60	Expense				
+F6112470	Impairment on other assets	60	Expense				
+	LOSS ON FIXED ASSETS	60	Expense				
+	TOTAL EXPENSES	60	Expense				
+F6120010	Premium Ceded to reinsurers - Treaty	60	Expense				
+F6120095	Premium Ceded to reinsurers - Facultative	60	Expense				
+F6120180	Premium ceded to coinsurers	60	Expense				
+F6120265	Unearned premium at end of the period	60	Expense				
+F6120350	Unexpired risk in UPR at end of the period	60	Expense				
+F6120435	Re share in UPR at beginning of period	60	Expense				
+F6120520	Re share in Unexpired risk at start of period	60	Expense				
+F6120605	Claims paid	60	Expense				
+F6120645	Benefits paid	60	Expense				
+F6120690	CLAIMS O/S at end of period	60	Expense				
+F6120860	Gross IBNR at end of period	60	Expense				
+F6120945	Re share in IBNR at beginning of period	60	Expense				
+F6121220	DAC - Broker- at begining of period	60	Expense				
+F6121315	DAC - Agent- at begining of period	60	Expense				
+F6121410	Bonus paid to policyholders	60	Expense				
+F6121411	Bonus paid to policyholders - Residents	60	Expense				
+F6121412	Bonus paid to policyholders - Non Residents	60	Expense				
+F6121415	License/Supervision fees	60	Expense	6356	Supervision fee paid to Central Bank                                     	CH	
+F6121420	Non operating expenses	60	Expense	6722	Expenses On Non-Paid Interests on Loans                                  	CH	
+F8100010	Commitment And Contingent-Assets	90	Contingent				
+F8100015	Commitment-Asset	90	Contingent				
+F8100020	Staff Loans	90	Contingent				
+F8100025	Vehicle Loan To Be Disbursed	90	Contingent				
+F8100030	Housing Loan To Be Disbursed	90	Contingent				
+F8100035	Letter Of Credit	90	Contingent				
+F8100040	Letter Of Credit In Usd	90	Contingent				
+F8100045	Letter Of Credit In Chf	90	Contingent				
+F8100050	Letter Of Credit In Gbp	90	Contingent				
+F8100055	Letter Of Credit In Cad	90	Contingent				
+F8100060	Letter Of Credit In Jpy	90	Contingent				
+F8100065	Letter Of Credit In Eur	90	Contingent				
+F8100070	Letter Of Credit In Xdr	90	Contingent				
+F8100075	Guarantee And Commisions	90	Contingent				
+F8100080	Guarantee Received From Commercial Bank	90	Contingent				
+F8100085	Guarantee Recieved From Financial Institutions	90	Contingent				
+F8100090	Consignment	90	Contingent				
+F8100095	Cheques In Usd Consignment	90	Contingent				
+F8100100	Traveller Cheques In Usd Consignment	90	Contingent				
+F8100105	Traveller Cheques In Eur Consignment	90	Contingent				
+F8100110	Banknotes Deposits In Fbu Fbu	90	Contingent				
+F8100115	Banknotes Fbu In Consignment At Commercial Banks	90	Contingent				
+F8100120	Bank Notes Green House	90	Contingent				
+F8100125	Bank Note In Green House-Assets	90	Contingent				
+F8100130	Bank Notes Out Of Green House	90	Contingent				
+F8100135	Coins In Green House-Assets	90	Contingent				
+F8100140	Coins Out Of Green House	90	Contingent				
+F8100145	Commemorative Notes And Coins	90	Contingent				
+F8100150	Commemorative Notes In Stock	90	Contingent				
+F8100155	Commemorative Notes Deposited In Head Tellers	90	Contingent				
+F8100160	Commemorative Coins In Stock	90	Contingent				
+F8100165	Commemorative Coins Deposited In Head Tellers	90	Contingent				
+F8100170	Public Debit	90	Contingent				
+F8100175	Global Account, Old Public Debt	90	Contingent				
+F8100180	Global Account, New Public Debt	90	Contingent				
+F8100185	Virtual Interal Public Debt	90	Contingent				
+F8100190	Global Account, Loan Taken On Behalf Of The Treasury	90	Contingent				
+F8100195	Global Account, Government Bonds	90	Contingent				
+F8100200	Advance To The Goverment From 7/4 To 28/10/94 To Be Adjusted 1	90	Contingent				
+F8100205	T-Bills	90	Contingent				
+F8100210	Local Treasury Bond Payables	90	Contingent				
+F8100215	Foreign Treasury Bond Payables	90	Contingent				
+F8100220	Cash Bonds To Be Amortized	90	Contingent				
+F8100225	Notes In Consignment	90	Contingent				
+F8100230	Global Account, Notes In Consignment	90	Contingent				
+F8100235	Government Loan	90	Contingent				
+F8100240	Debitors - Loan In  Usd	90	Contingent				
+F8100245	Debitors - Loan In Eur	90	Contingent				
+F8100250	Debitors - Loan In  Gbp	90	Contingent				
+F8100255	Debitors - Loan In Jpy	90	Contingent				
+F8100260	Debitors - Loan In  Zar	90	Contingent				
+F8100265	Debitors - Loan In  Chf	90	Contingent				
+F8100270	Debitors - Loan In Cny	90	Contingent				
+F8100275	Debitors - Loan  In Other Currency	90	Contingent				
+F8100280	Government Support	90	Contingent				
+F8100285	Government Supports-Assets  In Usd	90	Contingent				
+F8100290	Government Supports - Assets  In Eur	90	Contingent				
+F8100295	Government Supports-Assets In Gbp	90	Contingent				
+F8100300	Government Supports-Assets In Jpy	90	Contingent				
+F8100305	Government Supports -Assets In Zar	90	Contingent				
+F8100310	Government Supports-Assets In Chf	90	Contingent				
+F8100315	Government Supports-Assets In Cny	90	Contingent				
+F8100320	Government Supports-Assets  In Other Currencies	90	Contingent				
+F8100325	Imports Accounts	90	Contingent				
+F8100330	Imports Goods	90	Contingent				
+F8100335	Rtp Import.Goods	90	Contingent				
+F8100340	Off Balance Sheet Difference On Exchange	90	Contingent				
+F8100345	Off Balance Sheet Positive Difference On Exchange	90	Contingent				
+	Off Balance Sheet Assets	90	Contingent				
+F8100410	Financing commitments to banks and other FI	90	Contingent				
+F8100420	Financing commitments to customers	90	Contingent				
+F8100430	Unused Overdrafts commitments	90	Contingent				
+F8100440	Unused Loans  commitments	90	Contingent				
+	FINANCING COMMITMENTS GIVEN	90	Contingent				
+F8100510	Guarantees commitments to banks and other FI	90	Contingent				
+F8100520	Other guarantees commitments to banks and other FIs	90	Contingent				
+F8100530	Guarantees commitments to customers	90	Contingent				
+F8100540	Other guarantees commitments to Government	90	Contingent				
+F8100550	Other guarantees commitments to customers	90	Contingent				
+	GUARANTEES COMMITMENTS GIVEN	90	Contingent				
+F8100610	Receivable securities	90	Contingent				
+F8100620	Deliverable securities	90	Contingent				
+	COMMITMENTS ON SECURITIES	90	Contingent				
+F8100710	Interest rate derivatives	90	Contingent				
+F8100720	Foreign exchange rate derivatives	90	Contingent				
+F8100730	Other derivative instruments commitments	90	Contingent				
+	COMMITMENTS ON DERIVATIVES	90	Contingent				
+F8100810	Foreign exchange loans and borrowings	90	Contingent				
+F8100815	Deliverable granted foreign currencies	90	Contingent				
+F8100820	Receivable borrowed foreign currencies	90	Contingent				
+F8100825	Spot foreign exchange	90	Contingent				
+F8100830	Spot receivable foreign currencies	90	Contingent				
+F8100835	Spot deliverable RWF	90	Contingent				
+F8100840	Spot deliverable foreign currencies	90	Contingent				
+F8100845	Spot receivable RWF	90	Contingent				
+F8100850	Forward exchange contracts	90	Contingent				
+F8100855	Receivable forward exchange contracts	90	Contingent				
+F8100860	Deliverable RWF forward contract	90	Contingent				
+F8100865	Deliverable forward exchange contracts	90	Contingent				
+F8100870	Receivable RWF forward contract	90	Contingent				
+F8100875	Premium/Discount	90	Contingent				
+F8100910	Values for collection	90	Contingent				
+F8100915	Substandard, doubtful and loss off balance sheet commitments	90	Contingent				
+F8100920	Written off Loans	90	Contingent				
+F8100925	Other off balance Items	90	Contingent				
+	Other off balance commitments	90	Contingent				
+	Total off balance Assets	90	Contingent				
+	Commitments In Foreign Currencies	90	Contingent				
+F9100010	Commitment-Liabilities	90	Contingent				
+F9100015	Staff Loans Liabilities	90	Contingent				
+F9100020	Counterpart Of Vehicle Loan To Be Disbursed	90	Contingent				
+F9100025	Counterpart Of Housing To Be Disbursed	90	Contingent				
+F9100030	Foreign Correspondents Accounts	90	Contingent				
+F9100035	C/P Finincing Commitment In Usd	90	Contingent				
+F9100040	C/P Finincing Commitment In Gbp	90	Contingent				
+F9100045	C/P Finincing Commitment In Cad	90	Contingent				
+F9100050	C/P Finincing Commitment In Jpy	90	Contingent				
+F9100055	C/P Finincing Commitment In Eur	90	Contingent				
+F9100060	Guarantee And Commisions Liability	90	Contingent				
+F9100065	C/P Garantees And Commissions Acount In Usd	90	Contingent				
+F9100070	Cautions And  Garantees Deposited In Usd	90	Contingent				
+F9100075	Counterpart Of Caution Received From Commercial Banks	90	Contingent				
+F9100080	Counterpart Of Caution Received From Financial Institutions	90	Contingent				
+F9100085	T24 Off Balance Sheet Suspense Account	90	Contingent				
+F9100090	Contingent-Liabilities	90	Contingent				
+F9100095	Consignment Liability	90	Contingent				
+F9100100	Stock Treaveller Checks In Usd	90	Contingent				
+F9100105	Stock Treaveller Checks In Usd Consignment	90	Contingent				
+F9100110	Stock Treaveller Checks In Eur Consignment	90	Contingent				
+F9100115	Stock Bank Notes Seposits In Fbu	90	Contingent				
+F9100120	Stock Bank Notes Seposits In Fbu In Consignment	90	Contingent				
+F9100125	Values In Consignment To Commercial Banks	90	Contingent				
+F9100130	Traveller Cheques Values	90	Contingent				
+F9100135	C/P Values In Usd Due After Collection	90	Contingent				
+F9100140	C/P Values In Eur Due After Collection	90	Contingent				
+F9100145	Bank Notes	90	Contingent				
+F9100150	Bank Note In Green House-Liabilities	90	Contingent				
+F9100155	Bank Notes For Destruction	90	Contingent				
+F9100160	Coins	90	Contingent				
+F9100165	Coins In Green House-Liabilities	90	Contingent				
+F9100170	Commemorative Coins	90	Contingent				
+F9100175	Decommission Coins	90	Contingent				
+F9100180	Commemorative Coins Made	90	Contingent				
+F9100185	Creditors, Old Public Debts	90	Contingent				
+F9100190	Commercial Banks , Old Public Debts	90	Contingent				
+F9100195	Public Institution, Old Public Debts	90	Contingent				
+F9100200	Financial Institution , Old Public Debits	90	Contingent				
+F9100205	T-Bills- Liabilities	90	Contingent				
+F9100210	Commercial Bank ,Treasury	90	Contingent				
+F9100215	Public Interprise ,Treasury Bonds	90	Contingent				
+F9100220	Financial Intitution ,Treasury Bonds	90	Contingent				
+F9100225	Government ,Treasury Bonds	90	Contingent				
+F9100230	Bnr Staff ,Treasury Bonds	90	Contingent				
+F9100235	Staff Associations,Treasury Bonds	90	Contingent				
+F9100240	Treasury Bonds Depositors	90	Contingent				
+F9100245	Bnr T Bills Account Customers	90	Contingent				
+F9100250	Government Loan Liability	90	Contingent				
+F9100255	Government Advances In Rwf	90	Contingent				
+F9100260	Commercial Banks Loan For T-Bills Account In Rwf	90	Contingent				
+F9100265	Creditors-Loan In  Usd	90	Contingent				
+F9100270	Creditors- Loan In Eur	90	Contingent				
+F9100275	Creditors-Loan In Gbp	90	Contingent				
+F9100280	Creditors-Loan In  Jpy	90	Contingent				
+F9100285	Creditors-Loan In  Zar	90	Contingent				
+F9100290	Creditors-Loan Inchf	90	Contingent				
+F9100295	Creditors-Loan In Cny	90	Contingent				
+F9100300	Creditors-Loan  In Other Currency	90	Contingent				
+F9100305	Government Support Liability	90	Contingent				
+F9100310	Government Supports-Liabilities In Usd	90	Contingent				
+F9100315	Government Supports-Liabilities In Eur	90	Contingent				
+F9100320	Government Supports-Liabilities In Gbp	90	Contingent				
+F9100325	Government Supports-Liabilities In Jpy	90	Contingent				
+F9100330	Government Supports-Liabilities In Zar	90	Contingent				
+F9100335	Government Supports-Liabilities In Chf	90	Contingent				
+F9100340	Government Supports -Liabilities In Cny	90	Contingent				
+F9100345	Government Supports -Liabilities In Other Currencies	90	Contingent				
+F9100350	Imports And Exports Accounts	90	Contingent				
+F9100355	Imports And Exports Goods	90	Contingent				
+F9100360	Commercial Banks , Purchase, Coffee	90	Contingent				
+F9100365	Commercial Banks , Warehousing , Coffee	90	Contingent				
+F9100370	Commercial Banks , Exports , Coffee	90	Contingent				
+F9100375	Commercial Banks , Sundry, Coffee	90	Contingent				
+F9100380	Commercial Banks , Divers	90	Contingent				
+F9100385	Government Bonds	90	Contingent				
+F9100390	Commercial Banks , Government Bonds	90	Contingent				
+F9100395	Off Balance Sheet Difference On Exchange Liabilities	90	Contingent				
+F9100400	Off Balance Sheet Negative Difference On Exchange	90	Contingent				
+	Total Off Balance Sheet Difference On Exchange Liabilities	90	Contingent				
+F9100500	Financing commitments from banks and other FI	90	Contingent				
+F9100510	Financing commitments from customers	90	Contingent				
+	FINANCING COMMITMENTS RECEIVED	90	Contingent				
+F9100610	Guarantees commitments from banks and other FI	90	Contingent				
+F9100620	Other guarantees commitments from banks and other FI	90	Contingent				
+F9100630	Guarantees commitments from customers	90	Contingent				
+F9100640	Other Guarantees Commitments To Customers	90	Contingent				
+	GUARANTEES COMMITMENTS RECEIVED	90	Contingent				
+	Total off balance Liabilities	90	Contingent				
+F9110010	Position Account LCY	90	Contingent				
+F9110012	Position Account USD	90	Contingent				
+F9110014	Position Account GBP	90	Contingent				
+F9110016	Position Account EUR	90	Contingent				
+F9110018	Position Account JPY	90	Contingent				
+F9110020	Position Account CAD	90	Contingent				
+F9110022	Position Account AUD	90	Contingent				
+F9110024	Position Account CHF	90	Contingent				
+F9110026	Position Account INR	90	Contingent				
+F9110028	Position Account ZAR	90	Contingent				
+F9110030	Position Account TZS	90	Contingent				
+F9110032	Position Account UGX	90	Contingent				
+F9110034	Position Account MUR	90	Contingent				
+F9110036	Position Account RWF	90	Contingent				
+F9110038	Position Account CNY	90	Contingent				
+F9110040	Position Account SSP	90	Contingent				
+F9110300	Trading Accounts	90	Contingent				
+F9110500	Revaluation Provision	90	Contingent				
+F9110510	Revaluation Account	90	Contingent				
+F9110520	Foreign Exchange Position For Transfer	90	Contingent				
+F9110530	RWF Exchange Value Position Of Transfer	90	Contingent				
+F9110540	Foreign Exchange Position Of Bank Notes	90	Contingent				
+F9110550	RWF Exchange Position Of Bank Notes	90	Contingent				
+F9110560	Structural Foreign Exchange Position	90	Contingent				
+F9110570	RWF Exchange Value Of Structural Fx Position	90	Contingent				
+	Total Memo Accounts	90	Contingent				

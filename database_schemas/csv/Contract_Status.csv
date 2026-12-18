@@ -1,0 +1,7 @@
+Contract_Status	Contract_Status Description 	Explanatory Notes for Loans	Explanatory Notes for Term deposits, borrowings, securities, and placements	Insurance??	Pension??
+0	Active	To be used for active loans : When loan Contract_Id has outstanding balance. However, this status is not used when loan charged-off (Written off loans used code 6 – WritteOff)	Use when contract obligations remain valid		
+1	Pre-Matured	To be used when loan paid off/settled/has no outstanding balance before its maturity date.	When contract obligations ended before maturity		
+2	Matured	To be used when loan paid off/settled/has no outstanding balance at or after maturity date	When contract obligations ended at or after maturity.		
+3	Applied	Not applicable	Not applicable		
+4	Rejected	Not applicable	Not applicable		
+6	Writeoff	To be used when loan charged-off/written off	Not applicable		

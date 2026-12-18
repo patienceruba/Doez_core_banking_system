@@ -1,0 +1,5 @@
+Transaction_Type	Transaction_Type_Description
+C	Cash
+T	Transfer
+O	Clearing
+NA	Not Applicable

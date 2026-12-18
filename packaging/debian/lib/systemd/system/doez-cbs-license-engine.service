@@ -1,0 +1,31 @@
+[Unit]
+Description=DOEZ Core Banking System (CBS) - Cryptographic License Authority Engine
+After=network.target
+PartOf=doez-cbs.service
+
+[Service]
+Type=simple
+User=doez
+Group=doez
+WorkingDirectory=/opt/doez-cbs/backend
+EnvironmentFile=/etc/doez-cbs/doez-cbs.env
+Environment="PYTHONPATH=/opt/doez-cbs/backend"
+Environment="PGSSLMODE=disable"
+ExecStart=/opt/doez-cbs/venv/bin/uvicorn app.licensing.engine:app --host 127.0.0.1 --port 8005 --workers 2 --log-level info
+ExecReload=/bin/kill -s HUP $MAINPID
+Restart=always
+RestartSec=5s
+KillMode=mixed
+TimeoutStopSec=30
+
+# Security Hardening - Isolated License Authority Process
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+NoNewPrivileges=true
+
+# Resource Limits
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

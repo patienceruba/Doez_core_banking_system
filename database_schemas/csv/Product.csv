@@ -1,0 +1,80 @@
+Product	Product_Description	
+P1110010	Hire Purchase Loans	
+P1110020	Housing Loan - Gen Public	
+P1110030	Housing Loan - Staff	
+P1110040	Insurance Premium Finance	
+P1110050	Personal Loans	
+P1110060	Term Loans	
+P1110070	Demand Loans	
+P1110080	Bills Discounted	
+P1110090	Bills/Cheques Purchased	
+P1110100	Overdraft Accounts	
+P1110110	Credit Cards	
+P2110010	Corporate Bonds	
+P2110020	Treasury Bonds	
+P2110030	Treasury Bills	
+P2110040	Commercial Papers	
+P2110050	Call Placements	
+P2110060	Fixed Placements	
+P2110070	O/N Placements	
+P2110080	Structured Placement	
+P2310010	Bills Collections	
+P2310020	Export LCs	
+P2310030	Export Bills	
+P2310040	Import Bills	
+P2310050	Acceptances	
+P2310060	Fx Forwards	
+P2310070	Fx Spots	
+P2310080	Guarantees	
+P3110010	Call Deposits	
+P3110020	Demand Bills	
+P3110030	Fixed Deposits	
+P3110040	Recurring Deposits	
+P3110050	Current Accounts	
+P3110060	Savings Accounts	
+P3110070	Locker Deposit	
+P3110080	Margin Deposits	
+P3110090	Young Savers Account	
+P3210010	Vostro Accounts	
+P3210020	Bankers Cheques	
+P3310010	Call Borrowings	
+P3310020	Fixed Borrowings	
+P3310030	O/N Borrowings	
+P4110010	Internet Banking	
+P4110020	Mobile Banking	
+P4110030	Remittences	
+P7110020	Expense Accounts	
+P7120010	Income Accounts	
+P8110010	Contra Asset Account	
+P8130010	Contra Liability Acc	
+P9110010	Proxy Accounts	
+P9110020	System Accounts	
+P6100010	Commercial Motor insurance business	General Insurance
+P6100020	Private Motor insurance business	
+P6100030	Accident and Health insurance	
+P6100040	Medical	
+P6100050	Liability insurance	
+P6100060	Engineering insurance business	
+P6100070	Guarantee	
+P6100080	Workmen’s compensation	
+P6100090	Agriculture	
+P6100100	Livestock	
+P6100110	Other microinsurance prouducts (General)	
+P6100120	Miscellaneous	
+P6100130	Property insurance business 	
+P6100140	Transportation insurance business	
+P6200010	Traditional Whole Life Policy	Life Insurance
+P6200020	Term life	
+P6200030	Credit life	
+P6200040	Endowment policy	
+P6200050	Annuity	
+P6200060	Deposit administration plan	
+P6200070	Universal life insurance	
+P6200080	Unit Linked Insurance Plan	
+P6200090	Traditional With Profits Endowments	
+P6200100	Unit-linked endowments	
+P6200110	Microinsurance prouducts (life)	
+P6200120	Other savings products	
+P6200130	Other class Life	
+P9999998	Default Product	
+P9999999	Other Product	

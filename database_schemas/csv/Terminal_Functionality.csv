@@ -1,0 +1,7 @@
+Terminal_Functionality	Terminal_Functionality_Description	
+1	ATMs with cash withdrawal only	ATM
+2	ATMs with cash withdrawal and deposit	
+3	ATMs with payment option (Pay Water, Electricity, TV, etc)	
+4	Agent POS (Cash withdrawal and deposit function)	POS
+5	Merchant POS (For payment of goods and services)	
+6	Cash Deposit Machine	

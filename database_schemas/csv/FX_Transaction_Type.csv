@@ -1,0 +1,11 @@
+FX_Transaction_Type	FX_Transaction_Type_Description	Description	
+1	Cash - Purchase	FX Purchased from counter	
+2	Cash - Sale	FX Sold from counter	
+3	Transfer - Received	FX Received via transfer	
+4	Transfer - Sent	FX Sent via transfer	
+5	Interbank - Purchase	FX Purchased from Bank/Forex Bureau	
+6	Interbank - Sale	FX Sold to Bank/Forex Buereau	
+7	BNR Intervention - Purchase	FX Purchased from BNR	
+8	BNR Intervention - Sale	FX Sold to BNR	
+9	Cash Deposit	FX Deposited by customer	
+10	Cash Withdrawal	FX Withdrawn by customer	

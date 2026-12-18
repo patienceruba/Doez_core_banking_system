@@ -1,0 +1,190 @@
+#!/bin/bash
+set -e
+
+# ==============================================================================
+# DOEZ Core Banking System (CBS) - Debian Post-Installation Script
+# ==============================================================================
+
+APP_USER="doez"
+APP_GROUP="doez"
+INSTALL_DIR="/opt/doez-cbs"
+VENV_DIR="/opt/doez-cbs/venv"
+CONF_DIR="/etc/doez-cbs"
+LOG_DIR="/var/log/doez-cbs"
+
+echo "======================================================================"
+echo " [DOEZ CBS] Configuring DOEZ Core Banking System..."
+echo "======================================================================"
+
+# 1. Create system user and group if they do not exist
+if ! getent group "$APP_GROUP" >/dev/null 2>&1; then
+    echo " -> Creating system group: $APP_GROUP"
+    groupadd --system "$APP_GROUP"
+fi
+
+if ! getent passwd "$APP_USER" >/dev/null 2>&1; then
+    echo " -> Creating system user: $APP_USER"
+    useradd --system \
+            --gid "$APP_GROUP" \
+            --home-dir "$INSTALL_DIR" \
+            --shell /usr/sbin/nologin \
+            --comment "DOEZ CBS Service User" \
+            "$APP_USER"
+fi
+
+# 2. Ensure directories exist with correct permissions
+mkdir -p "$CONF_DIR" "$LOG_DIR" "$INSTALL_DIR" "$INSTALL_DIR/backups"
+chmod 750 "$CONF_DIR"
+chmod 755 "$LOG_DIR"
+
+# 3. Create default production environment file if not already present
+if [ ! -f "$CONF_DIR/doez-cbs.env" ]; then
+    echo " -> Generating default configuration at $CONF_DIR/doez-cbs.env"
+    if [ -f "$CONF_DIR/doez-cbs.env.example" ]; then
+        cp "$CONF_DIR/doez-cbs.env.example" "$CONF_DIR/doez-cbs.env"
+    else
+        cat << 'EOF' > "$CONF_DIR/doez-cbs.env"
+# DOEZ Core Banking System Production Environment
+PROJECT_NAME="DOEZ Core Banking System (CBS)"
+VERSION=1.1.0
+API_V1_STR=/api/v1
+
+# Database Configuration
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_USER=doez_cbs_user
+DB_PASSWORD=Star12
+DB_NAME=doez_cbs_db
+DB_SSLMODE=disable
+DATABASE_URL=postgresql://doez_cbs_user:Star12@127.0.0.1:5432/doez_cbs_db?sslmode=disable
+
+# Security & JWT Authentication
+SECRET_KEY=DOEZ_CBS_PROD_SECRET_KEY_CHANGE_IN_PRODUCTION_4f89d3c1a2e57b98
+JWT_ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=60
+REFRESH_TOKEN_EXPIRE_DAYS=7
+MAX_LOGIN_ATTEMPTS=5
+
+# Authentication & OTP Policies
+REQUIRE_OTP_LOGIN=false
+
+# Currency Exchange Rates API Integration
+API_LINK=https://v6.exchangerate-api.com/v6/e2f81ac75c8b656a9327b332/latest/USD
+EXCHANGERATE_API_KEY=e2f81ac75c8b656a9327b332
+EXCHANGERATE_API_BASE_URL=https://v6.exchangerate-api.com/v6
+EOF
+    fi
+    chmod 600 "$CONF_DIR/doez-cbs.env"
+    chown -R "$APP_USER:$APP_GROUP" "$CONF_DIR"
+fi
+
+# 4. Set up Python Virtual Environment and install dependencies
+echo " -> Setting up Python virtual environment in $VENV_DIR..."
+if [ ! -d "$VENV_DIR" ]; then
+    python3 -m venv "$VENV_DIR"
+fi
+
+echo " -> Installing / upgrading Python dependencies from requirements.txt..."
+"$VENV_DIR/bin/pip" install --upgrade pip setuptools wheel --quiet
+if [ -f "$INSTALL_DIR/backend/requirements.txt" ]; then
+    "$VENV_DIR/bin/pip" install -r "$INSTALL_DIR/backend/requirements.txt" --quiet
+fi
+
+# 5. Install transparent AES encrypted module loader hook (.pth)
+echo " -> Installing DOEZ encrypted module runtime loader hook (.pth)..."
+FOUND_PTH=0
+for sp_dir in "$VENV_DIR"/lib/python*/site-packages; do
+    if [ -d "$sp_dir" ]; then
+        cat << 'EOF' > "$sp_dir/doez-cbs.pth"
+import sys; sys.path.insert(0, '/opt/doez-cbs/backend'); import doez_loader; doez_loader.install()
+EOF
+        chmod 644 "$sp_dir/doez-cbs.pth"
+        FOUND_PTH=1
+    fi
+done
+if [ "$FOUND_PTH" -eq 1 ]; then
+    echo " ✓ Runtime loader hook active in site-packages/doez-cbs.pth"
+fi
+
+# 6. Fix file permissions
+echo " -> Setting file ownership to $APP_USER:$APP_GROUP..."
+chown -R "$APP_USER:$APP_GROUP" "$INSTALL_DIR" "$LOG_DIR" "$CONF_DIR"
+chmod -R 755 "$INSTALL_DIR/frontend/dist" 2>/dev/null || true
+chmod 755 /usr/bin/doez-cbs 2>/dev/null || true
+
+# 7. TLS / SSL Certificate Initialization for Port 443
+echo " -> Checking TLS/SSL certificate for HTTPS (Port 443)..."
+mkdir -p /etc/ssl/certs /etc/ssl/private
+chmod 700 /etc/ssl/private
+if [ ! -f "/etc/ssl/certs/doez-cbs.crt" ] || [ ! -f "/etc/ssl/private/doez-cbs.key" ]; then
+    echo " -> Generating self-signed TLS/SSL certificate..."
+    openssl req -x509 -nodes -days 3650 -newkey rsa:2048 \
+        -keyout /etc/ssl/private/doez-cbs.key \
+        -out /etc/ssl/certs/doez-cbs.crt \
+        -subj "/C=RW/ST=Kigali/L=Kigali/O=DOEZ CBS/OU=Core Banking System/CN=localhost" \
+        >/dev/null 2>&1 || true
+    chmod 600 /etc/ssl/private/doez-cbs.key
+    chmod 644 /etc/ssl/certs/doez-cbs.crt
+fi
+
+# 8. Configure Nginx Reverse Proxy (Ports 80 & 443)
+echo " -> Configuring Nginx site for DOEZ CBS (HTTP Port 80 & HTTPS Port 443)..."
+if [ -d "/etc/nginx/sites-available" ]; then
+    if [ -f "/etc/nginx/sites-available/doez-cbs.conf" ]; then
+        mkdir -p /etc/nginx/sites-enabled
+        # Disable conflicting default nginx site if present
+        if [ -f "/etc/nginx/sites-enabled/default" ]; then
+            echo " -> Disabling conflicting default Nginx welcome site..."
+            rm -f /etc/nginx/sites-enabled/default
+        fi
+        ln -sf /etc/nginx/sites-available/doez-cbs.conf /etc/nginx/sites-enabled/doez-cbs.conf
+        # Test Nginx syntax and reload if valid
+        if nginx -t >/dev/null 2>&1; then
+            systemctl reload nginx 2>/dev/null || systemctl restart nginx 2>/dev/null || true
+            echo " ✓ Nginx reverse proxy configured and active."
+        else
+            echo " [!] Notice: Nginx configuration test returned a warning. Please verify /etc/nginx/sites-available/doez-cbs.conf"
+        fi
+    fi
+fi
+
+# 9. Automated PostgreSQL Provisioning (User, Database, Schema)
+echo " -> Verifying PostgreSQL database service..."
+systemctl start postgresql 2>/dev/null || service postgresql start 2>/dev/null || true
+if systemctl is-active --quiet postgresql 2>/dev/null || pg_isready -h 127.0.0.1 -p 5432 >/dev/null 2>&1; then
+    echo " -> Provisioning local PostgreSQL role 'doez_cbs_user' and database 'doez_cbs_db'..."
+    su - postgres -c "psql -tc \"SELECT 1 FROM pg_roles WHERE rolname = 'doez_cbs_user'\" | grep -q 1 || psql -c \"CREATE USER doez_cbs_user WITH PASSWORD 'Star12';\"" 2>/dev/null || true
+    su - postgres -c "psql -tc \"SELECT 1 FROM pg_database WHERE datname = 'doez_cbs_db'\" | grep -q 1 || psql -c \"CREATE DATABASE doez_cbs_db OWNER doez_cbs_user;\"" 2>/dev/null || true
+    su - postgres -c "psql -c \"GRANT ALL PRIVILEGES ON DATABASE doez_cbs_db TO doez_cbs_user;\"" 2>/dev/null || true
+    su - postgres -c "psql -d doez_cbs_db -c \"GRANT ALL ON SCHEMA public TO doez_cbs_user;\"" 2>/dev/null || true
+
+    echo " -> Initializing database tables and seed permissions..."
+    /usr/bin/doez-cbs init-db || echo " [!] Notice: Database init-db completed with warnings. Run 'sudo doez-cbs init-db' if needed."
+else
+    echo " [!] Notice: PostgreSQL is not running locally. Please verify database connection in /etc/doez-cbs/doez-cbs.env and run 'sudo doez-cbs init-db'."
+fi
+
+# 10. Reload systemd daemon and enable service
+echo " -> Reloading systemd and enabling doez-cbs.service..."
+systemctl daemon-reload || true
+systemctl enable doez-cbs.service || true
+
+# 11. Start service
+echo " -> Starting doez-cbs.service..."
+systemctl restart doez-cbs.service || true
+
+echo "======================================================================"
+echo " 🎉 DOEZ Core Banking System (.deb) installed successfully!"
+echo "======================================================================"
+echo " Access CBS in browser:"
+echo "    - HTTPS (Port 443): https://localhost (or https://your-server-ip)"
+echo "    - HTTP  (Port 80):  http://localhost (or http://your-server-ip)"
+echo ""
+echo " Management CLI:"
+echo "    - Service status:   sudo doez-cbs status"
+echo "    - View live logs:   sudo doez-cbs logs -f"
+echo "    - Check license:    sudo doez-cbs license status"
+echo "    - DB Maintenance:   sudo doez-cbs {init-db|backup|shell}"
+echo "======================================================================"
+
+exit 0

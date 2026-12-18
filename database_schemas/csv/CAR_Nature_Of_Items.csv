@@ -1,0 +1,11 @@
+Nature_of_Item	Nature_of_Item Description	
+ND	Direct credit substitutes 	Non-Market
+NTN	Transaction-related contingencies 	
+NTD	Trade-related contingencies 	
+NO	Other commitments which can be unconditionally cancelled 	
+NI	Items not involving credit risk	
+MI	Interest Rate Related Contracts	Market (OTC Derivative contracts)
+MF	Foreign Exchange And Gold Contracts	
+MP	Precious Metal Contracts (Other Than Gold)	
+MC	Other Commodity Contracts (Other Than Precious Metals)	
+MM	Other Market-Related Contracts	

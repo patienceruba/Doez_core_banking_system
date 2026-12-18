@@ -1,0 +1,8 @@
+Account_Status	Account_Status_Description
+0	Active
+1	Inactive
+2	Closed
+3	Dormant
+4	Expired
+5	Matured
+9	Deleted

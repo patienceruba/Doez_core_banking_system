@@ -1,0 +1,23 @@
+Fraud_Scheme	Fraud_Scheme Description 	Fraud_Scheme Super Class Description 
+11	Use of stolen cheque	1. Paper based payment instruments (cheque/withdrawal slip/credit transfer)
+12	Use of counterfeit cheque	
+13	Use of forgery and altered cheques	
+14	Use of forged withrawal slips 	
+15	Transfer to wrong person  who withdraws money	
+21	Stolen card used at terminal (POS/ATM)	2. Payment Card
+22	Duplicated or skimmed card used 	
+23	Counterfeit or stolen card used online	
+31	Transfer by unauthorized person(relative/staff e.g)	3. Mobile banking
+32	Unauthorized SIM swap and money transfer 	
+33	Transfer to wrong person  who withdraws money	
+34	Security features breached (PIN stolen e.g)	
+41	Transfer by unauthorized person(relative/staff e.g)	4. Internet banking/Wire transfer 
+42	Security features breached (Password stolen e.g)	
+43	Transfer to wrong person  who withdraws money	
+51	Clien account manipulations by bank staff	5. Bank account
+61	Used forged documents to get loans	6. Loans
+71	Counterfeit currency deposit	7. Currency
+81	Larceny	8. Theft
+82	Armed roberry	
+83	Identity Theft	
+84	Embezzlement	

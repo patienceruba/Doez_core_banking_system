@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "interval_minutes": 60,
+  "backup_type": "DATABASE",
+  "retention_count": 24,
+  "last_run_at": "2026-12-09T19:57:32.205008+00:00",
+  "next_run_at": "2026-12-09T20:57:32.205008+00:00",
+  "last_status": "SUCCESS",
+  "last_backup_name": "doez_cbs_all_databases_backup_20261209_195723.zip",
+  "last_error": null
+}

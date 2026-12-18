@@ -1,0 +1,5 @@
+Cross_Border_Clearance_Type	Cross_Border_Clearance_Type_Description
+1	Transactions Executed in Rda but Settled outside Rda
+2	Transactions Executed outside Rda but Settled in Rda
+3	Real Time A/c to A/c Funds Transfer
+99	Not Applicable

@@ -1,0 +1,219 @@
+Role_Code	Role_Code_Description
+HOF	Head Of Finance
+CAF	Chief Accountant
+MFF	Manager Finance
+AMF	Assistant Manger Finance
+OFF	Officer Finance
+HOI	Head of Investment
+TRS	Head Treasury
+MTT	Manager Treasury
+MTO	Manager Treasury Ops
+AMT	Assistant Manger Treasury
+AMTO	Assistant Manger Treasury Ops
+OTT	Officer Treasury
+OTTO	Officer Treasury Ops
+HIA	Head of Internal Audit
+MAAT	Manager Audit
+AMAT	Assistant Manager Audit
+OAA	Officer Audit
+CCO	Chief Compliance Officer
+MCC	Manager Compliance
+AMCC	Assistant Manager Compliance
+OCC	Officer Compliance
+HCR	Head of Credit & Risk
+MCR	Manger Credit 
+MRR	Manager Risk
+AMCR	Assistant Manager Credit
+AMRR	Assistant Manager Risk
+CAC	Credit Analyst
+CAR	Risk Analyst
+OCR	Officer Credit & Risk
+HGA	Head of General Administration
+MAA	Manager Admin
+AMA	Assistant Manager Admin
+OAAD	Officer Admin
+HRB	Head of Retail Banking
+RMR	Regional Manager Retail
+CMR	Cluster Manger Retail
+AMR	Area Manager Retail
+BMR	Branch Manager Retail
+RM	Relationship Manager Retail
+MBO	Manager Branch Operations Retail
+AMB	Assistant Manager Branch Ops Retail
+HT	Head Teller Retail
+TEL	Teller Retail
+OBO	Officer Branch Ops Retail
+BDER	Business Development Executives R
+CSM	Customer Service Manager Retail
+CSO	Customer Services Officers Retail
+HRC	Head of Corporate 
+RMCC	Regional Manager Corporate
+CMC	Cluster Manger Corporate
+AMC	Area Manager Corporate
+BMC	Branch Manager Corporate
+RMC	Relationship Manager Corporate
+OBC	Officer Corporate
+BDEC	Business Development Executives Corp
+CSMC	Customer Service Manager Corp
+CSOC	Customer Services Officers Corp
+HRS	Head of SME 
+RMSS	Regional Manager SME
+CMS	Cluster Manger SME
+AMS	Area Manager SME
+BMS	Branch Manager SME
+RMS	Relationship Manager SME
+OBS	Officer SME
+BDES	Business Development Executives SME
+CSMS	Customer Service Manager SME
+CSOS	Customer Services Officers SME
+HHR	Head Human Resources
+MCB	Manager Comp & Ben
+AMCB	Assistant Manager Comp & Ben
+OCB	Officer Comp & Ben
+MHO	Manager HR Ops
+AMHO	Assistant Manager HR Ops
+OHO	Officer HR Ops
+HTD	Head Training & Development
+MTD	Manager Training & Development
+AMTD	Assistant Manager T&D
+OTD	Officer T&D
+HCB	Head Consumer Banking
+MCCC	Manager Consumer Credit
+MCCPC	Manager Consumer Credit Policy
+AMCCC	AM Consumer Credit
+AMCCPC	AM Consumer Credit Policy
+OCCC	Officer Consumer Credit
+OCCPC	Officer Consumer Credit Policy
+MCOC	Manager Consumer Operations
+AMCOC	AM Consumer Operations
+OCOC	Officer Consumer Operations
+HRH	Head Recovery
+HLH	Head Legal
+MRM	Manager Recoveries
+AMRAM	AM Recoveries
+ORO	Officer Recoveries
+MLSL	Manager Legal Services
+AMLSL	AM Legal Services
+OLSL	Officer Legal Services
+HOCS	Head of Cards
+HCOPS	Head Card operations
+MACD	Manager Cards
+MCOP	Manager Card Ops
+AMCARD	Assistant Manager Cards
+AMCOP	Assistant Manager Cards Ops
+OCOP	Officer Card Operations
+OMMSUPPOR	Officer Mobile Money support
+OAS	Officer Agent Support
+OFRO	Officer Reconciliation
+TLASUPPOR	Team Leader Agent Support
+PRMA	Project Manager
+NMAGENC	Network Manager Agency
+OCREMITT	Officer Clearing & Remittance
+OFPOSO	Officer POS
+BDECD	Business Development Executives Cons\
+MACQ	Manager Acquiring
+AMCQ	AM Acquiring
+OACQ	Officer Acquiring
+BA	Business Analyst
+BPM	Business Planning Manager
+PMC	Product Manager
+APMC	Asstent Product Manager
+HOOP	Head of Operations
+MOOP	Manager Operations
+AMOP	AM Operations
+OOOP	Officer Operations
+MAAG	Manager Agency
+MCCU	Manager Custody
+AMAG	AM Agency
+AMCU	AM Custody
+OAAG	Officer Agency
+OCCU	Officer Custody
+ACT	Acturay
+HRI	Head of Re insurance
+HOC	Head of Claims
+HOIT	Head of IT
+MITS	Manager IT Support
+MITM	Manager IT MIS
+MITA	Manager IT Applications
+MITN	Manager IT Network
+MITSEC	Manager IT Security
+AMITS	Assistant Manager IT Support
+AMITM	Assistant Manager IT MIS
+AMITA	Assistant Manager IT Applications
+AMITN	Assistant Manager IT Network
+AMITSEC	Assistant Manager IT Security
+OITS	Officer IT Support
+OITST	Officer IT MIS
+OITAP	Officer IT Applications
+OITNET	Officer IT Network
+OITSEC	Officer IT Security
+MAPROJ	Manager Projects
+AMPROJ	Assistant Manager Projects
+OFPROJ	Officer Projects
+DBAS	Database Administrators
+BPOIT	Business Process Officers
+MBSO	Mobile Banking Support Officers
+ASOIT	Agent Support Officers
+HMM	Head Marketing
+MAM	Manager Marketing
+AMM	Assitant Manager Marketing
+OMM	Officer Marketing
+HOSQ	Head of Service Quality
+HOCE	Head of Customer Experience
+QM	Quality Manager
+AQM	Assistant Quality Manager
+OSQ	Officer Service Quality
+MCE	Manager Customer Experience
+AMCE	AM Customer Experience
+OCE	Officer Customer Experience
+HCC	Head of Contact Center
+TL	Team Leader
+CCC	Contact Center Officer
+CEO	Chief Executive Officer
+MD	Managing Director
+CGS	Chief of Shared/General Services
+COS	Chief of Staff
+CFCO	Chief Commercial Officer
+CFO	Chief Financial Officer
+CIO	Chief Information Officer
+COO	Chief Operations Officer
+EA	Executive Assistant
+ES	Executive Secretary
+HCA	Head of Corporate Affairs
+CSE	Company Secretary
+CRO	Chief Risk Officer
+GM	General Manager
+DG	Director General
+HUD	Head of Underwriting
+DIR	Technical Director
+CLERK	Clerk
+DRIVER	Driver
+TECH	Technition
+RECP	Receptionest
+TEAB	Tea Boy
+PEON	Poen
+OBOP	Officer Back Office
+SK	Store Keeper
+OMMFI	Operations Manager MFI/SACCO
+LO	Loan Officer
+FC	Filing Clerk
+C	Cleaner
+SG	Security Guard
+MMFI	Manager MFI/SACCO
+RMMFI	Regional Manager
+CMMFI	Cluster Manger
+AMMFI	Area Manager
+BMMFI	Branch Manager
+RMMFIS	Relationship Manager
+MOMFI	Manager Branch Operations
+AOMFI	Assistant Manager Branch Ops
+HTMFI	Head Teller
+TTMFI	Teller
+ACMFI	Accountant
+OOMFI	Officer Branch Ops
+FIO	Financial Inclusion Officer
+BEMFI	Business Development Executives
+CMMFIS	Customer Service Manager
+COMFI	Customer Services Officers
+ED	Executive Director
+NED	Non-Executive Director

@@ -1,0 +1,161 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    command: ["postgres", "-c", "max_prepared_transactions=100"]
+    environment:
+      POSTGRES_USER: ${DB_USER:-doez_cbs_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-Star12}
+      POSTGRES_DB: ${DB_NAME:-doez_cbs_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-doez_cbs_user}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  identity-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.identity_service:app --host 0.0.0.0 --port 8001
+    environment:
+      SERVICE_ROLE: identity
+      DB_HOST: postgres
+    env_file: ../backend/.env
+    ports:
+      - "8001:8001"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  accounts-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.accounts_service:app --host 0.0.0.0 --port 8002
+    environment:
+      SERVICE_ROLE: accounts
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+    env_file: ../backend/.env
+    ports:
+      - "8002:8002"
+    depends_on:
+      - identity-service
+
+  ledger-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.ledger_service:app --host 0.0.0.0 --port 8003
+    environment:
+      SERVICE_ROLE: ledger
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+      ACCOUNTS_SERVICE_URL: http://accounts-service:8002
+    env_file: ../backend/.env
+    ports:
+      - "8003:8003"
+    depends_on:
+      - identity-service
+
+  loans-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.loans_service:app --host 0.0.0.0 --port 8004
+    environment:
+      SERVICE_ROLE: loans
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+      ACCOUNTS_SERVICE_URL: http://accounts-service:8002
+      LEDGER_SERVICE_URL: http://ledger-service:8003
+    env_file: ../backend/.env
+    ports:
+      - "8004:8004"
+    depends_on:
+      - identity-service
+
+  assets-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.assets_service:app --host 0.0.0.0 --port 8006
+    environment:
+      SERVICE_ROLE: assets
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+    env_file: ../backend/.env
+    ports:
+      - "8006:8006"
+    depends_on:
+      - identity-service
+
+  payments-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.payments_service:app --host 0.0.0.0 --port 8007
+    environment:
+      SERVICE_ROLE: payments
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+      ACCOUNTS_SERVICE_URL: http://accounts-service:8002
+      LEDGER_SERVICE_URL: http://ledger-service:8003
+    env_file: ../backend/.env
+    ports:
+      - "8007:8007"
+    depends_on:
+      - identity-service
+
+  reporting-service:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn services.reporting_service:app --host 0.0.0.0 --port 8009
+    environment:
+      SERVICE_ROLE: reporting
+      DB_HOST: postgres
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+      ACCOUNTS_SERVICE_URL: http://accounts-service:8002
+      LEDGER_SERVICE_URL: http://ledger-service:8003
+      LOANS_SERVICE_URL: http://loans-service:8004
+    env_file: ../backend/.env
+    ports:
+      - "8009:8009"
+    depends_on:
+      - identity-service
+
+  api-gateway:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile.service
+    command: python -m uvicorn gateway:app --host 0.0.0.0 --port 8000
+    environment:
+      SERVICE_ROLE: gateway
+      IDENTITY_SERVICE_URL: http://identity-service:8001
+      ACCOUNTS_SERVICE_URL: http://accounts-service:8002
+      LEDGER_SERVICE_URL: http://ledger-service:8003
+      LOANS_SERVICE_URL: http://loans-service:8004
+      ASSETS_SERVICE_URL: http://assets-service:8006
+      PAYMENTS_SERVICE_URL: http://payments-service:8007
+      REPORTING_SERVICE_URL: http://reporting-service:8009
+    env_file: ../backend/.env
+    ports:
+      - "8000:8000"
+    depends_on:
+      - identity-service
+      - accounts-service
+      - ledger-service
+      - loans-service
+      - assets-service
+      - payments-service
+      - reporting-service
+
+volumes:
+  pgdata:

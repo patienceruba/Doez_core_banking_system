@@ -1,0 +1,72 @@
+version: '3.8'
+
+# ==============================================================================
+# DOEZ CORE BANKING SYSTEM (CBS) - ON-PREMISE APPLIANCE STACK
+# CLIENT DISTRIBUTION MANIFEST
+# NOTE: Sovereign License Authority Engine (Port 8005) is physically excluded.
+# ==============================================================================
+
+services:
+  # 1. PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: doez-cbs-postgres
+    restart: always
+    command: ["postgres", "-c", "max_prepared_transactions=100"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-doez_cbs}
+      POSTGRES_USER: ${POSTGRES_USER:-doez_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ChangeMeInProduction_2026!}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - cbs-internal-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-doez_admin} -d ${POSTGRES_DB:-doez_cbs}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # 2. Core Banking Engine (FastAPI) - Port 8000 (Verifier Node Only)
+  cbs-core:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: doez-cbs-core
+    restart: always
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-doez_admin}:${POSTGRES_PASSWORD:-ChangeMeInProduction_2026!}@postgres:5432/${POSTGRES_DB:-doez_cbs}
+      SECRET_KEY: ${CBS_SECRET_KEY:-SUPER_SECRET_CORE_BANKING_JWT_KEY_2026}
+      JWT_ALGORITHM: HS256
+      ENVIRONMENT: PRODUCTION
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - cbs-internal-network
+
+  # 3. Web Client Interface (Nginx Reverse Proxy & Static React Bundle)
+  cbs-web:
+    image: nginx:alpine
+    container_name: doez-cbs-web
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./frontend/dist:/usr/share/nginx/html:ro
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - cbs-core
+    networks:
+      - cbs-internal-network
+
+networks:
+  cbs-internal-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local

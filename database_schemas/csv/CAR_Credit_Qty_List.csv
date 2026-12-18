@@ -1,0 +1,16 @@
+Credit_Qty_List	Credit_Qty_List Description
+1	Cr Qty 1
+2	Cr Qty 2
+3	Cr Qty 3
+45	Cr Qty 4,5
+6	Cr Qty 6
+S	Secured
+U	UNSecured
+CIR	Claim in Regulatory
+COR	Claim Outside Regulatory
+MR	Meet Resident
+NMR	NOT Meet Resident
+C	Commercial
+T	Tangibles
+E	Equity
+O	Other Assets

@@ -1,0 +1,45 @@
+Collateral_Type	Collateral_Sub_Type Description 	Collateral_Type Description 
+CA1	Cash/Compulsary Savings	Cash and Cash Equivalents
+CA2	Bank accounts	
+CA3	Gold	
+CA4	Promissory Note	
+CA5	Bill of Exchange	
+CA6	Certificate of Deposit	
+FG1	Debt Securities [Issued by Government or BNR]	Financial guarantees
+FG2	Debt Securities [Issued by Others]	
+FG3	Margin call	
+FG4	Reverse Repos - Debt securities	
+FG5	Reverse Repos - Equity	
+FG6	Certificate of Investments	
+FG7	Quoted shares/Equities	
+FG8	Unquoted shares/Equities	
+FG9	Unit trusts	
+FG10	Mutual funds	
+FG11	Sovereign/Government financial guarantee	
+FG12	Local Bank financial guarantee (bid bond, performance bond, etc)	
+FG13	Foreign Bank financial guarantee (bid bond, performance bond, etc)	
+FG14	Parent/Corporate guarantee 	
+FG15	Insurance financial guarantee (bid bond, performance bond, etc)	
+FG16	Derivatives	
+FG17	Other financial assets	
+IMA1	Commercial properties	Immovable assets/Properties 
+IMA2	Residential properties	
+IMA3	Land	
+MA1	Automobiles/Motor vehicles	Movable assets
+MA2	Other vehicles/carriers	
+MA3	Plant and machinery	
+MA4	Yielding perennial trees/forests	
+MA5	Intellectual and industrial property rights	
+MA6	livestock and crops	
+MA7	Fixings, equipment, tools, construction equipment, electronic devices of the individual/enterprise	
+MA8	Rental incomes & tenancy rights	
+IIA1	Invoice discounting-Future payments from customers (receivables)	Invoice & Inventory assets
+IIA2	Charging assets (inventory, stocks)	
+IIA3	Work in Progress	
+IIA4	Raw materials	
+OA1	Concessions and other contractual rights	Other assets
+OA2	Negative pledge	
+OA3	Supportive letters, letters of comfort	
+OA4	non-legal/personal guarantee	
+OA5	Blanket Liens	
+OA6	Other assets	

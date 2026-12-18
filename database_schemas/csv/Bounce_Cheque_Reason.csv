@@ -1,0 +1,31 @@
+Bounce_Cheque_Reason	Bounce_Cheque_Reason Description 
+01	Account Closed
+02	Account Transferred 
+03	Bank Stamp required
+04	Body and figures differ
+05	Cannot trace
+06	Change not initiated
+07	Clearing bank unidentified
+08	Counterfeit item
+09	Domicile incorrect
+10	Domicile required
+11	Drawer deceased
+12	Forged endorsement
+13	Funds frozen
+14	Funds not cleared
+15	Incorrectly listed
+16	Irregular
+17	Item listed in wrong currency
+18	No chequing privilege
+19	Not eligible for clearing
+20	NSF(No Sufficient Funds)
+21	Payment stopped
+22	Pre-approved item not correctly encoded
+23	Pre-authorised payment rejected
+24	Post/stale date
+25	Require endorsement
+26	Require guarantee
+27	Signature(s) illegible
+28	Signature(s) irregular
+29	Signature(s) required
+30	Signature(s) unauthorised

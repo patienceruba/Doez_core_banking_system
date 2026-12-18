@@ -1,0 +1,20 @@
+Fraud_Type  	Fraud_Type Description 
+E	Theft
+MC	Mobile Scam/Theft
+CC	Cyber Crime/Internet Banking Fraud
+STFPBI	Stolen or fake Paper based payment instruments (cheque/withdrawal slip/credit transfer)
+ACCF	Accounting fraud
+FRDLOAN	Fraudulent loans
+FRDDOC	Forged or fraudulent documents
+PAYCFRD	Payment card fraud
+MALWARE	Malware
+PHISH	Phishing 
+L	Loan Scam/Mortgage Fraud
+IT	Identitfy Theft
+R	Robbery
+M	Mismanagement
+P	Poor Governance
+I	Incompetence
+O	Other Criminal
+D	Disciplinary cases
+S	Suspicious

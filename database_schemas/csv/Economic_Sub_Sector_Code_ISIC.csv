@@ -1,0 +1,703 @@
+ECONOMIC_SECTOR_L5	ECONOMIC_SECTOR_L5_DESC	ECONOMIC_SUB_SECTOR	ECONOMIC_SUB_SECTOR_DESC
+01111	Growing of Cereals	011111	Growing of Wheat
+01111	Growing of Cereals	011112	Growing of Grain Maize
+01111	Growing of Cereals	011113	Growing of Sorghum
+01111	Growing of Cereals	011114	Growing of Barley
+01111	Growing of Cereals	011115	Growing of Millet
+01111	Growing of Cereals	011116	Growing of Rye
+01111	Growing of Cereals	011117	Growing of Oats
+01111	Growing of Cereals	011118	Growing of other cereals n.e.c
+01112	Growing of Leguminous	011121	Growing of beans
+01112	Growing of Leguminous	011122	Growing of broad beans
+01112	Growing of Leguminous	011123	Growing of chick peas
+01112	Growing of Leguminous	011124	Growing of cow peas
+01112	Growing of Leguminous	011125	Growing of lentils
+01112	Growing of Leguminous	011126	Growing of lupins
+01112	Growing of Leguminous	011127	Growing of peas
+01112	Growing of Leguminous	011128	Growing of pigeon peas
+01112	Growing of Leguminous	011129	Growing of other legumionous crops
+01113	Growing of Oil Seeds	011131	Growing of soya beans
+01113	Growing of Oil Seeds	011132	Growing of groundnuts
+01113	Growing of Oil Seeds	011133	Growing of castor bean
+01113	Growing of Oil Seeds	011134	Growing of linseed
+01113	Growing of Oil Seeds	011135	Growing of mustard seed
+01113	Growing of Oil Seeds	011136	Growing of niger seed
+01113	Growing of Oil Seeds	011137	Growing of rapeseed
+01113	Growing of Oil Seeds	011138	Growing of safflower seed
+01113	Growing of Oil Seeds	011139	Growing of sesame seed
+01113	Growing of Oil Seeds	011140	Growing of sunflower seed
+01113	Growing of Oil Seeds	011141	Growing of other oil seeds
+01113	Growing of Oil Seeds	011142	Growing of chia seeds
+01120	Growing of rice	011200	Growing of rice
+01131	Growing of leafy or stem vegetables	011311	Artichokes
+01131	Growing of leafy or stem vegetables	011312	Asparagus
+01131	Growing of leafy or stem vegetables	011313	Cabbages
+01131	Growing of leafy or stem vegetables	011314	Cauliflower and broccoli
+01131	Growing of leafy or stem vegetables	011315	Lettuce and chicory
+01131	Growing of leafy or stem vegetables	011316	Spinach
+01131	Growing of leafy or stem vegetables	011317	Other leafy or stem vegetables
+01132	Growing of fruit bearing vegetables	011321	Cucumbers and gherkins
+01132	Growing of fruit bearing vegetables	011322	Eggplants (aubergines)
+01132	Growing of fruit bearing vegetables	011323	Tomatoes
+01132	Growing of fruit bearing vegetables	011324	Watermelons
+01132	Growing of fruit bearing vegetables	011325	Cantaloupes
+01132	Growing of fruit bearing vegetables	011326	Other melons and fruit-bearing vegetables
+01133	Growing of root, bulb or tuberous vegetables 	011331	Carrots
+01133	Growing of root, bulb or tuberous vegetables 	011332	Turnips
+01133	Growing of root, bulb or tuberous vegetables 	011333	Garlic
+01133	Growing of root, bulb or tuberous vegetables 	011334	Onions (incl. shallots); 
+01133	Growing of root, bulb or tuberous vegetables 	011335	Leeks and other
+01133	Growing of root, bulb or tuberous vegetables 	011336	Alliaceous vegetables
+01133	Growing of root, bulb or tuberous vegetables 	011337	Other root, bulb or tuberous vegetables
+01134	Growing of root and tubers 	011341	Irish potatoes
+01134	Growing of root and tubers 	011342	Sweet potatoes
+01134	Growing of root and tubers 	011343	Cassava
+01134	Growing of root and tubers 	011344	Yams
+01134	Growing of root and tubers 	011345	Other roots and tubers
+01135	Growing of mushrooms and truffles	011350	Growing of mushrooms and truffles
+01136	Growing of vegetable seeds, except beet seeds	011360	Growing of vegetable seeds, except beet seeds
+01137	Growing of sugar beet	011370	Growing of sugar beet
+01138	Growing of other vegetables	011380	Growing of other vegetables
+01140	Growing of sugar cane	011400	Growing of sugar cane
+01150	Growing of tobacco	011500	Growing of tobacco
+01160	Growing of fibre crops	011600	Growing of fibre crops
+01191	growing of swedes, mangolds, fodder roots, clover, alfalfa, sainfoin, maize and other grasses, forage kale and similar forage products	011910	Growing of swedes, mangolds, fodder roots, clover, alfalfa, sainfoin, maize and other grasses, forage kale and similar forage products
+01192	growing of beet seeds (excluding sugar beet seeds) and seeds of forage plants	011920	Growing of beet seeds (excluding sugar beet seeds) and seeds of forage plants
+01193	growing of flowers, including production of cut flowers and flower buds	011930	Growing of flowers, including production of cut flowers and flower buds
+01194	growing of flower seeds	011940	Growing of flower seeds
+01210	Growing of grapes	012100	Growing of grapes
+01221	growing of tropical and subtropical fruits	012211	Avocados
+01221	growing of tropical and subtropical fruits	012212	Bananas and plantains
+01221	growing of tropical and subtropical fruits	012213	Dates
+01221	growing of tropical and subtropical fruits	012214	Figs
+01221	growing of tropical and subtropical fruits	012215	Mangoes
+01221	growing of tropical and subtropical fruits	012216	Papayas
+01221	growing of tropical and subtropical fruits	012217	Pineapples
+01221	growing of tropical and subtropical fruits	012218	Other tropical and subtropical fruits
+01231	growing of citrus fruits	012311	Grapefruit and pomelo
+01231	growing of citrus fruits	012312	Lemons and limes
+01231	growing of citrus fruits	012313	Oranges
+01231	growing of citrus fruits	012314	Tangerines, mandarins and clementines
+01231	growing of citrus fruits	012315	Other citrus fruits
+01241	growing of pome fruits and stone fruits	012411	Apples
+01241	growing of pome fruits and stone fruits	012412	Apricots
+01241	growing of pome fruits and stone fruits	012413	Cherries and sour cherries
+01241	growing of pome fruits and stone fruits	012414	Peaches and nectarines
+01241	growing of pome fruits and stone fruits	012415	Pears and quinces
+01241	growing of pome fruits and stone fruits	012416	Plums and sloes
+01241	growing of pome fruits and stone fruits	012417	Other pome fruits and stone fruits
+01251	growing of berries	012511	Blueberries
+01251	growing of berries	012512	Currants
+01251	growing of berries	012513	Gooseberries
+01251	growing of berries	012514	Kiwi fruit
+01251	growing of berries	012515	Raspberries
+01251	growing of berries	012516	Strawberries
+01251	growing of berries	012517	Other berries
+01252	growing of fruit seeds	012520	Growing of fruit seeds
+01253	growing of edible nuts	012531	Almonds
+01253	growing of edible nuts	012532	Cashew nuts
+01253	growing of edible nuts	012533	Chestnuts
+01253	growing of edible nuts	012534	Hazelnuts
+01253	growing of edible nuts	012535	Pistachios
+01253	growing of edible nuts	012536	Walnuts
+01253	growing of edible nuts	012537	Other nuts
+01254	growing of other tree and bush fruits	012541	Locust beans
+01261	growing of oleaginous fruits	012611	Coconuts
+01261	growing of oleaginous fruits	012612	Olives
+01261	growing of oleaginous fruits	012613	Oil palms
+01261	growing of oleaginous fruits	012614	Other oleaginous fruits
+01271	growing of beverage crops	012711	Coffee
+01271	growing of beverage crops	012712	Tea
+01271	growing of beverage crops	012713	Maté
+01271	growing of beverage crops	012714	Cocoa
+01271	growing of beverage crops	012715	Other beverage crops
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012811	Pepper (piper spp.)
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012812	Chilies and peppers (capsicum spp.)
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012813	Nutmeg, mace and cardamoms
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012814	Anise, badian and fennel
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012815	Cinnamon (canella)
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012816	Ginger
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012817	Vanilla
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012818	Hops
+01281	Growing of spices, aromatic, drug and pharmaceutical crops	012819	Other spices and aromatic crops
+01282	growing of drug and narcotic crops	012820	Growing of drug and narcotic crops
+01283	growing of plants used primarily in perfumery, in pharmacy or for insecticidal, fungi- cidal or similar purposes	012831	Pyrethrum
+01290	Growing of other perennial crops	012900	Growing of other perennial crops
+01301	growing of plants for planting	013010	Growing of plants for planting
+01302	growing of plants for ornamental purposes, including turf for transplanting	013020	Growing of plants for ornamental purposes, including turf for transplanting
+01303	growing of live plants for bulbs, tubers and roots; cuttings and slips; mushroom spawn	013030	Growing of live plants for bulbs, tubers and roots; cuttings and slips; mushroom spawn
+01304	operation of tree nurseries, except forest tree nurseries	013040	Operation of tree nurseries, except forest tree nurseries
+01411	raising and breeding of cattle and buffaloes	014110	Raising and breeding of cattle and buffaloes
+01412	production of raw cow milk from cows or buffaloes	014120	Production of raw cow milk from cows or buffaloes
+01413	production of bovine semen	014130	Production of bovine semen
+01421	raising and breeding of horses (including racing horses), asses, mules or hinnies	014210	Raising and breeding of horses (including racing horses), asses, mules or hinnies
+01431	raising and breeding of camels (dromedary) and camelids	014310	Raising and breeding of camels (dromedary) and camelids
+01441	raising and breeding of sheep and goats	014410	Raising and breeding of sheep and goats
+01442	 production of raw sheep or goat milk	014420	Production of raw sheep or goat milk
+01443	 production of raw wool	014430	Production of raw wool
+01450	Raising of swine/pigs	014500	Raising of swine/pigs
+01461	 raising and breeding of poultry	014611	Fowls of the species Gallus domesticus (chickens and capons), ducks, geese, turkeys and guinea fowls
+01462	 production of eggs	014620	Production of eggs
+01463	 operation of poultry hatcheries	014630	Operation of poultry hatcheries
+01491	raising and breeding of semi-domesticated or other live animals	014911	Ostriches and emus
+01491	raising and breeding of semi-domesticated or other live animals	014912	Other birds (except poultry)
+01491	raising and breeding of semi-domesticated or other live animals	014913	Insects
+01491	raising and breeding of semi-domesticated or other live animals	014914	Rabbits and other fur animals
+01492	 production of fur skins, reptile or bird skins from ranching operation	014920	Production of fur skins, reptile or bird skins from ranching operation
+01493	 operation of worm farms, land mollusc farms, snail farms etc.	014930	Operation of worm farms, land mollusc farms, snail farms etc.
+01494	 raising of silk worms, production of silk worm cocoons	014940	Raising of silk worms, production of silk worm cocoons
+01495	 bee-keeping and production of honey and beeswax	014950	Bee-keeping and production of honey and beeswax
+01496	 raising and breeding of pet animals (except fish)	014961	Cats and dogs
+01496	 raising and breeding of pet animals (except fish)	014962	Birds, such as parakeets etc.
+01496	 raising and breeding of pet animals (except fish)	014963	Hamsters etc.
+01497	raising of diverse animals	014970	raising of diverse animals
+01500	Mixed farming	015000	Mixed farming
+01611	agricultural activities on a fee or contract basis	016111	Preparation of fields
+01611	agricultural activities on a fee or contract basis	016112	Establishing a crop
+01611	agricultural activities on a fee or contract basis	016113	Treatment of crops
+01611	agricultural activities on a fee or contract basis	016114	Crop spraying, including by air
+01611	agricultural activities on a fee or contract basis	016115	Trimming of fruit trees and vines
+01611	agricultural activities on a fee or contract basis	016116	Transplanting of rice, thinning of beets
+01611	agricultural activities on a fee or contract basis	016117	Harvesting
+01611	agricultural activities on a fee or contract basis	016118	Pest control (including rabbits) in connection with agriculture
+01612	operation of agricultural irrigation equipment	016120	Operation of agricultural irrigation equipment
+01613	provision of agricultural machinery with operators and crew	016130	Provision of agricultural machinery with operators and crew
+01614	maintenance of land to keep it in good condition for agricultural use	016140	Maintenance of land to keep it in good condition for agricultural use
+01621	agricultural activities on a fee or contract basis	016211	Activities to promote propagation, growth and output of animals
+01621	agricultural activities on a fee or contract basis	016212	Herd testing services, droving services, agistment services, poultry caponizing, coop cleaning etc.
+01621	agricultural activities on a fee or contract basis	016213	Activities related to artificial insemination
+01621	agricultural activities on a fee or contract basis	016214	Stud services
+01621	agricultural activities on a fee or contract basis	016215	Sheep shearing
+01621	agricultural activities on a fee or contract basis	016216	Farm animal boarding and care 
+01622	activities of farriers	016220	Activities of farriers
+01631	preparation of crops for primary markets, i.e. cleaning, trimming, grading, disinfecting	016310	Preparation of crops for primary markets, i.e. cleaning, trimming, grading, disinfecting
+01632	cotton ginning	016320	Cotton ginning
+01633	preparation of tobacco leaves	016330	Preparation of tobacco leaves
+01634	preparation of cocoa beans	016340	Preparation of cocoa beans
+01635	waxing of fruit	016350	Waxing of fruit
+01636	sun-drying of fruit and vegetables	016360	Sun-drying of fruit and vegetables
+01640	Seed processing for propagation	016400	Seed processing for propagation
+01701	hunting and trapping on a commercial basis	017010	Hunting and trapping on a commercial basis
+01702	taking of animals (dead or alive) for food, fur, skin, or for use in research, in zoos or as pets	017020	Taking of animals (dead or alive) for food, fur, skin, or for use in research, in zoos or as pets
+01703	production of fur skins, reptile or bird skins from hunting or trapping activities 	017030	Production of fur skins, reptile or bird skins from hunting or trapping activities 
+01704	land-based catching of sea mammals such as walrus and seal	017040	Land-based catching of sea mammals such as walrus and seal
+02101	growing of standing timber: planting, replanting, transplanting, thinning and conserv- ing of forests and timber tracts	021010	Growing of standing timber: planting, replanting, transplanting, thinning and conserv- ing of forests and timber tracts
+02102	growing of coppice, pulpwood and fire wood	021020	Growing of coppice, pulpwood and fire wood
+02103	operation of forest tree nurseries	021030	Operation of forest tree nurseries
+02201	production of roundwood for forest-based manufacturing industries	022010	Production of roundwood for forest-based manufacturing industries
+02202	production of roundwood used in an unprocessed form such as pit-props, fence posts and utility poles	022020	Production of roundwood used in an unprocessed form such as pit-props, fence posts and utility poles
+02203	gathering and production of fire wood	022030	Gathering and production of fire wood
+02204	production of charcoal in the forest (using traditional methods)	022040	Production of charcoal in the forest (using traditional methods)
+02301	gathering of wild growing materials	023011	Mushrooms, truffles
+02301	gathering of wild growing materials	023012	Berries
+02301	gathering of wild growing materials	023013	Nuts
+02301	gathering of wild growing materials	023014	Balata and other rubber-like gums
+02301	gathering of wild growing materials	023015	Cork
+02301	gathering of wild growing materials	023016	Lac and resins
+02301	gathering of wild growing materials	023017	Balsams
+02301	gathering of wild growing materials	023018	Vegetable hair
+02301	gathering of wild growing materials	023019	Eelgrass
+02302	Other gathering of wild growing materials*	023021	Acorns, horse chestnuts
+02302	Other gathering of wild growing materials*	023022	Mosses and lichens
+02401	forestry service activities	024011	Forestry inventories
+02401	forestry service activities	024012	Forest management consulting services
+02401	forestry service activities	024013	Timber evaluation
+02401	forestry service activities	024014	Forest fire fighting and protection
+02401	forestry service activities	024015	Forest pest control
+02402	logging service activities	024021	Transport of logs within the forest
+03111	fishing on a commercial basis in ocean and coastal waters	031110	Fishing on a commercial basis in ocean and coastal waters
+03112	taking of marine crustaceans and molluscs	031120	Taking of marine crustaceans and molluscs
+03113	whale catching	031130	Whale catching
+03114	taking of marine aquatic animals: turtles, sea squirts, tunicates, sea urchins etc	031140	Taking of marine aquatic animals: turtles, sea squirts, tunicates, sea urchins etc
+03115	activities of vessels engaged both in fishing and in processing and preserving of fish	031150	Activities of vessels engaged both in fishing and in processing and preserving of fish
+03116	gathering of other marine organisms and materials: natural pearls, sponges, coral and algae	031160	Gathering of other marine organisms and materials: natural pearls, sponges, coral and algae
+03121	fishing on a commercial basis in inland waters	031210	Fishing on a commercial basis in inland waters
+03122	taking of freshwater crustaceans and molluscs	031220	Taking of freshwater crustaceans and molluscs
+03123	taking of freshwater aquatic animals 	031230	Taking of freshwater aquatic animals 
+03124	gathering of freshwater materials	031240	Gathering of freshwater materials
+03211	fish farming in sea water including farming of marine ornamental fish	032110	Fish farming in sea water including farming of marine ornamental fish
+03212	production of bivalve spat (oyster mussel etc.), lobsterlings, shrimp post-larvae, fish fry and fingerlings	032120	Production of bivalve spat (oyster mussel etc.), lobsterlings, shrimp post-larvae, fish fry and fingerlings
+03213	growing of laver and other edible seaweeds	032130	Growing of laver and other edible seaweeds
+03214	culture of crustaceans, bivalves, other molluscs and other aquatic animals in sea wa	032140	Culture of crustaceans, bivalves, other molluscs and other aquatic animals in sea wa
+03215	aquaculture activities in brackish waters	032150	Aquaculture activities in brackish waters
+03216	aquaculture activities in salt water filled tanks or reservoirs	032160	Aquaculture activities in salt water filled tanks or reservoirs
+03217	operation of fish hatcheries (marine)	032170	Operation of fish hatcheries (marine)
+03218	operation of marine worm farms	032180	Operation of marine worm farms
+03221	fish farming in freshwater including farming of freshwater ornamental fish	032210	Fish farming in freshwater including farming of freshwater ornamental fish
+03222	culture of freshwater crustaceans, bivalves, other molluscs and other aquatic animals	032220	Culture of freshwater crustaceans, bivalves, other molluscs and other aquatic animals
+03223	operation of fish hatcheries (freshwater)	032230	Operation of fish hatcheries (freshwater)
+03224	farming of frogs	032240	Farming of frogs
+05100	Mining of hard coal	051000	Mining of hard coal
+05200	Mining of lignite	052000	Mining of lignite
+06100	Extraction of crude petroleum	061000	Extraction of crude petroleum
+06200	Extraction of natural gas	062000	Extraction of natural gas
+07100	Mining of iron ores	071000	Mining of iron ores
+07210	Mining of uranium and thorium ores	072100	Mining of uranium and thorium ores
+07290	Mining of other non-ferrous metal ores	072900	Mining of other non-ferrous metal ores
+08100	Quarrying of stone, sand and clay	081000	Quarrying of stone, sand and clay
+08910	Mining of chemical and fertilizer minerals	089100	Mining of chemical and fertilizer minerals
+08920	Extraction of peat	089200	Extraction of peat
+08930	Extraction of salt	089300	Extraction of salt
+08990	Other mining and quarrying n.e.c.	089900	Other mining and quarrying n.e.c.
+09100	Support activities for petroleum and natural gas extraction	091000	Support activities for petroleum and natural gas extraction
+09900	Support activities for other mining and quarrying	099000	Support activities for other mining and quarrying
+10100	Processing and preserving of meat	101000	Processing and preserving of meat
+10200	Processing and preserving of fish, crustaceans and molluscs	102000	Processing and preserving of fish, crustaceans and molluscs
+10300	Processing and preserving of fruit and vegetables	103000	Processing and preserving of fruit and vegetables
+10400	Manufacture of vegetable and animal oils and fats	104000	Manufacture of vegetable and animal oils and fats
+10500	Manufacture of dairy products	105000	Manufacture of dairy products
+10610	Manufacture of grain mill products	106100	Manufacture of grain mill products
+10620	Manufacture of starches and starch products	106200	Manufacture of starches and starch products
+10710	Manufacture of bakery products	107100	Manufacture of bakery products
+10720	Manufacture of sugar	107200	Manufacture of sugar
+10730	Manufacture of cocoa, chocolate and sugar confectionery	107300	Manufacture of cocoa, chocolate and sugar confectionery
+10740	Manufacture of macaroni, noodles, couscous and similar farinaceous products	107400	Manufacture of macaroni, noodles, couscous and similar farinaceous products
+10750	Manufacture of prepared meals and dishes	107500	Manufacture of prepared meals and dishes
+10791	Manufacture of Coffee	107910	Manufacture of Coffee
+10792	Manufacture of Tea	107920	Manufacture of Tea
+10793	manufacture of vinegar and yeast	107930	Manufacture of vinegar
+10794	 manufacture of artificial honey and caramel	107940	Manufacture of artificial honey and caramel
+10795	manufacture of herb infusions (mint, vervain, chamomile etc.)	107950	Manufacture of herb infusions (mint, vervain, chamomile etc.)
+10796	manufacture of special foods(e.g baby foods) 	107960	Manufacture of special foods(e.g baby foods) 
+10797	 manufacture of non-dairy milk and cheese substitutes	107970	Manufacture of non-dairy milk and cheese substitutes
+10798	 manufacture of egg products, egg albumin	107980	Manufacture of egg products, egg albumin
+10799	manufacture of spices, sauces and condiments( e.g mayonnaise)	107990	Manufacture of spices, sauces and condiments( e.g mayonnaise)
+10800	Manufacture of prepared animal feeds	108000	Manufacture of prepared animal feeds
+11010	Distilling, rectifying and blending of spirits	110100	Distilling, rectifying and blending of spirits
+11020	Manufacture of wines	110200	Manufacture of wines
+11030	Manufacture of malt liquors and malt	110300	Manufacture of malt liquors and malt
+11040	Manufacture of soft drinks; production of mineral waters and other bottled waters	110400	Manufacture of soft drinks; production of mineral waters and other bottled waters
+12000	Manufacture of tobacco products	120000	Manufacture of tobacco products
+13110	Preparation and spinning of textile fibres	131100	Preparation and spinning of textile fibres
+13120	Weaving of textiles	131200	Weaving of textiles
+13130	Finishing of textiles	131300	Finishing of textiles
+13910	Manufacture of knitted and crocheted fabrics	139100	Manufacture of knitted and crocheted fabrics
+13920	Manufacture of made-up textile articles, except apparel	139200	Manufacture of made-up textile articles, except apparel
+13930	Manufacture of carpets and rugs	139300	Manufacture of carpets and rugs
+13940	Manufacture of cordage, rope, twine and netting	139400	Manufacture of cordage, rope, twine and netting
+13990	Manufacture of other textiles n.e.c.	139900	Manufacture of other textiles n.e.c.
+14100	Manufacture of wearing apparel, except fur apparel	141000	Manufacture of wearing apparel, except fur apparel
+14200	Manufacture of articles of fur	142000	Manufacture of articles of fur
+14300	Manufacture of knitted and crocheted apparel	143000	Manufacture of knitted and crocheted apparel
+15110	Tanning and dressing of leather; dressing and dyeing of fur	151100	Tanning and dressing of leather; dressing and dyeing of fur
+15120	Manufacture of luggage, handbags and the like, saddlery and harness	151200	Manufacture of luggage, handbags and the like, saddlery and harness
+15200	Manufacture of footwear	152000	Manufacture of footwear
+16100	Sawmilling and planing of wood	161000	Sawmilling and planing of wood
+16210	Manufacture of veneer sheets and wood-based panels	162100	Manufacture of veneer sheets and wood-based panels
+16220	Manufacture of builders' carpentry and joinery	162200	Manufacture of builders' carpentry and joinery
+16230	Manufacture of wooden containers	162300	Manufacture of wooden containers
+16290	Manufacture Of Other Products Of Wood; Manufacture Of Articles Of Cork	162900	Manufacture Of Other Products Of Wood; Manufacture Of Articles Of Cork
+17010	Manufacture of pulp, paper and paperboard	170100	Manufacture of pulp, paper and paperboard
+17020	Manufacture of corrugated paper and paperboard and of containers of paper and paperboard	170200	Manufacture of corrugated paper and paperboard and of containers of paper and paperboard
+17090	Manufacture of other articles of paper and paperboard	170900	Manufacture of other articles of paper and paperboard
+18110	Printing	181100	Printing
+18120	Service activities related to printing	181200	Service activities related to printing
+18200	Reproduction of recorded media	182000	Reproduction of recorded media
+19100	Manufacture of coke oven products	191000	Manufacture of coke oven products
+19200	Manufacture of refined petroleum products	192000	Manufacture of refined petroleum products
+20110	Manufacture of basic chemicals	201100	Manufacture of basic chemicals
+20120	Manufacture of fertilizers and nitrogen compounds	201200	Manufacture of fertilizers and nitrogen compounds
+20130	Manufacture of plastics and synthetic rubber in primary forms	201300	Manufacture of plastics and synthetic rubber in primary forms
+20210	Manufacture of pesticides and other agrochemical products	202100	Manufacture of pesticides and other agrochemical products
+20220	Manufacture of paints, varnishes and similar coatings, printing ink and mastics	202200	Manufacture of paints, varnishes and similar coatings, printing ink and mastics
+20230	Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations	202300	Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations
+20290	Manufacture of other chemical products n.e.c.	202900	Manufacture of other chemical products n.e.c.
+20300	Manufacture of man-made fibres	203000	Manufacture of man-made fibres
+21000	Manufacture of pharmaceuticals, medicinal chemical and botanical products	210000	Manufacture of pharmaceuticals, medicinal chemical and botanical products
+22110	Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres	221100	Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres
+22190	Manufacture of other rubber products	221900	Manufacture of other rubber products
+22200	Manufacture of plastics products	222000	Manufacture of plastics products
+23100	Manufacture of glass and glass products	231000	Manufacture of glass and glass products
+23910	Manufacture of refractory products	239100	Manufacture of refractory products
+23920	Manufacture of clay building materials	239200	Manufacture of clay building materials
+23930	Manufacture of other porcelain and ceramic products	239300	Manufacture of other porcelain and ceramic products
+23940	Manufacture of cement, lime and plaster	239400	Manufacture of cement, lime and plaster
+23950	Manufacture of articles of concrete, cement and plaster	239500	Manufacture of articles of concrete, cement and plaster
+23960	Cutting, shaping and finishing of stone	239600	Cutting, shaping and finishing of stone
+23990	Manufacture of other non-metallic mineral products n.e.c.	239900	Manufacture of other non-metallic mineral products n.e.c.
+24100	Manufacture of basic iron and steel	241000	Manufacture of basic iron and steel
+24200	Manufacture of basic precious and other non-ferrous metals	242000	Manufacture of basic precious and other non-ferrous metals
+24310	Casting of iron and steel	243100	Casting of iron and steel
+24320	Casting of non-ferrous metals	243200	Casting of non-ferrous metals
+25110	Manufacture of structural metal products	251100	Manufacture of structural metal products
+25120	Manufacture of tanks, reservoirs and containers of metal	251200	Manufacture of tanks, reservoirs and containers of metal
+25130	Manufacture of steam generators, except central heating hot water boilers	251300	Manufacture of steam generators, except central heating hot water boilers
+25200	Manufacture of weapons and ammunition	252000	Manufacture of weapons and ammunition
+25910	Forging, pressing, stamping and roll-forming of metal; powder metallurgy	259100	Forging, pressing, stamping and roll-forming of metal; powder metallurgy
+25920	Treatment and coating of metals; machining	259200	Treatment and coating of metals; machining
+25930	Manufacture of cutlery, hand tools and general hardware	259300	Manufacture of cutlery, hand tools and general hardware
+25990	Manufacture of other fabricated metal products n.e.c.	259900	Manufacture of other fabricated metal products n.e.c.
+26100	Manufacture of electronic components and boards	261000	Manufacture of electronic components and boards
+26200	Manufacture of computers and peripheral equipment	262000	Manufacture of computers and peripheral equipment
+26300	Manufacture of communication equipment	263000	Manufacture of communication equipment
+26400	Manufacture of consumer electronics	264000	Manufacture of consumer electronics
+26510	Manufacture of measuring, testing, navigating and control equipment	265100	Manufacture of measuring, testing, navigating and control equipment
+26520	Manufacture of watches and clocks	265200	Manufacture of watches and clocks
+26600	Manufacture of irradiation, electromedical and electrotherapeutic equipment	266000	Manufacture of irradiation, electromedical and electrotherapeutic equipment
+26700	Manufacture of optical instruments and photographic equipment	267000	Manufacture of optical instruments and photographic equipment
+26800	Manufacture of magnetic and optical media	268000	Manufacture of magnetic and optical media
+27100	Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus	271000	Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus
+27200	Manufacture of batteries and accumulators	272000	Manufacture of batteries and accumulators
+27310	Manufacture of fibre optic cables	273100	Manufacture of fibre optic cables
+27320	Manufacture of other electronic and electric wires and cables	273200	Manufacture of other electronic and electric wires and cables
+27330	Manufacture of wiring devices	273300	Manufacture of wiring devices
+27400	Manufacture of electric lighting equipment	274000	Manufacture of electric lighting equipment
+27500	Manufacture of domestic appliances	275000	Manufacture of domestic appliances
+27900	Manufacture of other electrical equipment	279000	Manufacture of other electrical equipment
+28110	Manufacture of engines and turbines, except aircraft, vehicle and cycle engines	281100	Manufacture of engines and turbines, except aircraft, vehicle and cycle engines
+28120	Manufacture of fluid power equipment	281200	Manufacture of fluid power equipment
+28130	Manufacture of other pumps, compressors, taps and valves	281300	Manufacture of other pumps, compressors, taps and valves
+28140	Manufacture of bearings, gears, gearing and driving elements	281400	Manufacture of bearings, gears, gearing and driving elements
+28150	Manufacture of ovens, furnaces and furnace burners	281500	Manufacture of ovens, furnaces and furnace burners
+28160	Manufacture of lifting and handling equipment	281600	Manufacture of lifting and handling equipment
+28170	Manufacture of office machinery and equipment (except computers and peripheral equipment)	281700	Manufacture of office machinery and equipment (except computers and peripheral equipment)
+28180	Manufacture of power-driven hand tools	281800	Manufacture of power-driven hand tools
+28190	Manufacture of other general-purpose machinery	281900	Manufacture of other general-purpose machinery
+28210	Manufacture of agricultural and forestry machinery	282100	Manufacture of agricultural and forestry machinery
+28220	Manufacture of metal-forming machinery and machine tools	282200	Manufacture of metal-forming machinery and machine tools
+28230	Manufacture of machinery for metallurgy	282300	Manufacture of machinery for metallurgy
+28240	Manufacture of machinery for mining, quarrying and construction	282400	Manufacture of machinery for mining, quarrying and construction
+28250	Manufacture of machinery for food, beverage and tobacco processing	282500	Manufacture of machinery for food, beverage and tobacco processing
+28260	Manufacture of machinery for textile, apparel and leather production	282600	Manufacture of machinery for textile, apparel and leather production
+28290	Manufacture of other special-purpose machinery	282900	Manufacture of other special-purpose machinery
+29100	Manufacture of motor vehicles	291000	Manufacture of motor vehicles
+29200	Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers	292000	Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers
+29300	Manufacture of parts and accessories for motor vehicles	293000	Manufacture of parts and accessories for motor vehicles
+30110	Building of ships and floating structures	301100	Building of ships and floating structures
+30120	Building of pleasure and sporting boats	301200	Building of pleasure and sporting boats
+30200	Manufacture of railway locomotives and rolling stock	302000	Manufacture of railway locomotives and rolling stock
+30300	Manufacture of air and spacecraft and related machinery	303000	Manufacture of air and spacecraft and related machinery
+30400	Manufacture of military fighting vehicles	304000	Manufacture of military fighting vehicles
+30910	Manufacture of motorcycles	309100	Manufacture of motorcycles
+30920	Manufacture of bicycles and invalid carriages	309200	Manufacture of bicycles and invalid carriages
+30990	Manufacture of other transport equipment n.e.c.	309900	Manufacture of other transport equipment n.e.c.
+31000	Manufacture of furniture	310000	Manufacture of furniture
+32110	Manufacture of jewellery and related articles	321100	Manufacture of jewellery and related articles
+32120	Manufacture of imitation jewellery and related articles	321200	Manufacture of imitation jewellery and related articles
+32200	Manufacture of musical instruments	322000	Manufacture of musical instruments
+32300	Manufacture of sports goods	323000	Manufacture of sports goods
+32400	Manufacture of games and toys	324000	Manufacture of games and toys
+32500	Manufacture of medical and dental instruments and supplies	325000	Manufacture of medical and dental instruments and supplies
+32900	Other manufacturing n.e.c.	329000	Other manufacturing n.e.c.
+33110	Repair of fabricated metal products	331100	Repair of fabricated metal products
+33120	Repair of machinery	331200	Repair of machinery
+33130	Repair of electronic and optical equipment	331300	Repair of electronic and optical equipment
+33140	Repair of electrical equipment	331400	Repair of electrical equipment
+33150	Repair of transport equipment, except motor vehicles	331500	Repair of transport equipment, except motor vehicles
+33190	Repair of other equipment	331900	Repair of other equipment
+33200	Installation of industrial machinery and equipment	332000	Installation of industrial machinery and equipment
+35100	Electric power generation, transmission and distribution	351000	Electric power generation, transmission and distribution
+35200	Manufacture of gas; distribution of gaseous fuels through mains	352000	Manufacture of gas; distribution of gaseous fuels through mains
+35300	Steam and air conditioning supply	353000	Steam and air conditioning supply
+36000	Water collection, treatment and supply	360000	Water collection, treatment and supply
+37000	Sewerage	370000	Sewerage
+38110	Collection of non-hazardous waste	381100	Collection of non-hazardous waste
+38120	Collection of hazardous waste	381200	Collection of hazardous waste
+38210	Treatment and disposal of non-hazardous waste	382100	Treatment and disposal of non-hazardous waste
+38220	Treatment and disposal of hazardous waste	382200	Treatment and disposal of hazardous waste
+38300	Materials recovery	383000	Materials recovery
+39000	Remediation activities and other waste management services	390000	Remediation activities and other waste management services
+41001	construction of all types of residential buildings	410011	Single-family houses
+41001	construction of all types of residential buildings	410012	Multi-family buildings, including high-rise buildings
+41002	construction of all types of non-residential buildings	410021	Buildings for industrial production, e.g. factories, workshops, assembly plants etc.
+41002	construction of all types of non-residential buildings	410022	Hospitals
+41002	construction of all types of non-residential buildings	410023	Schools
+41002	construction of all types of non-residential buildings	410024	Office buildings
+41002	construction of all types of non-residential buildings	410025	Hotels
+41002	construction of all types of non-residential buildings	410026	Stores
+41002	construction of all types of non-residential buildings	410027	Shopping malls
+41002	construction of all types of non-residential buildings	410028	Restaurants
+41002	construction of all types of non-residential buildings	410029	Airport buildings
+41003	construction of all types of other non-residential buildings	410031	Indoor sports facilities
+41003	construction of all types of other non-residential buildings	410032	Parking garages, including underground parking garages
+41003	construction of all types of other non-residential buildings	410033	Warehouses
+41003	construction of all types of other non-residential buildings	410034	Religious buildings
+41004	Assembly and erection of prefabricated constructions on the site	410040	Assembly and erection of prefabricated constructions on the site
+41005	Remodeling or renovating existing residential structures	410050	Remodeling or renovating existing residential structures
+42101	Construction of motorways, streets, roads, other vehicular and pedestrian ways	421010	Construction of motorways, streets, roads, other vehicular and pedestrian ways
+42102	Surface work on streets, roads, highways, bridges or tunnels	421020	Surface work on streets, roads, highways, bridges or tunnels
+42103	Construction of bridges, including those for elevated highways	421030	Construction of bridges, including those for elevated highways
+42104	Construction of tunnels	421040	Construction of tunnels
+42105	Construction of railways and subways	421050	Construction of railways and subways
+42106	Construction of airfield runways	421060	Construction of airfield runways
+42201	Construction of civil engineering constructions 	422011	Long-distance pipelines, communication and power lines
+42201	Construction of civil engineering constructions 	422012	Urban pipelines, urban communication and power lines; ancillary urban works
+42201	Construction of civil engineering constructions 	422013	Water main and line construction
+42201	Construction of civil engineering constructions 	422014	Irrigation systems (canals)
+42201	Construction of civil engineering constructions 	422015	Reservoirs
+42202	Construction of  sewer systems, including repair	422020	Construction of  sewer systems, including repair
+42203	Construction of   sewage disposal plants	422030	Construction of   sewage disposal plants
+42204	Construction of   pumping stations	422040	Construction of   pumping stations
+42205	Construction of   power plants	422050	Construction of   power plants
+42206	Water well drilling	422060	Water well drilling
+42901	construction of industrial facilities, except buildings, such as:  refineries,  chemical plants	429010	construction of industrial facilities, except buildings, such as:  refineries,  chemical plants
+42902	construction Of  waterways, harbour and river works, pleasure ports (marinas), locks, etc.	429020	construction Of  waterways, harbour and river works, pleasure ports (marinas), locks, etc.
+42903	Dams and dykes	429030	Dams and dykes
+42904	Dredging of waterways	429040	Dredging of waterways
+42905	Construction work, other than buildings, such as  outdoor sports facilities	429050	Construction work, other than buildings, such as  outdoor sports facilities
+42906	Land subdivision with land improvement (e.g. adding of roads, utility infrastructure etc.)	429060	Land subdivision with land improvement (e.g. adding of roads, utility infrastructure etc.)
+43110	Demolition  ( of buildings and other structures)	431100	Demolition  ( of buildings and other structures)
+43120	Site preparation	431200	Site preparation
+43210	Electrical installation	432100	Electrical installation
+43220	Plumbing, heat and air-conditioning installation	432200	Plumbing, heat and air-conditioning installation
+43290	Other construction installation	432900	Other construction installation
+43300	Building completion and finishing	433000	Building completion and finishing
+43900	Other specialized construction activities	439000	Other specialized construction activities
+45101	wholesale and retail sale of new and used vehicles	451010	Wholesale and retail sale of new and used vehicles
+45102	wholesale and retail sale of off-road motor vehicles (jeeps, etc.)	451020	Wholesale and retail sale of off-road motor vehicles (jeeps, etc.)
+45103	 wholesale and retail sale by commission agents	451030	Wholesale and retail sale by commission agents
+45104	 Car auctions	451040	Car auctions
+45200	Maintenance and repair of motor vehicles	452000	Maintenance and repair of motor vehicles
+45300	Sale of motor vehicle parts and accessories	453000	Sale of motor vehicle parts and accessories
+45400	Sale, maintenance and repair of motorcycles and related parts and accessories	454000	Sale, maintenance and repair of motorcycles and related parts and accessories
+46100	Wholesale on a fee or contract basis	461000	Wholesale on a fee or contract basis
+46200	Wholesale of agricultural raw materials and live animals	462000	Wholesale of agricultural raw materials and live animals
+46301	wholesale of fruit and vegetables	463010	Wholesale of fruit and vegetables
+46302	 wholesale of dairy products	463020	Wholesale of dairy products
+46303	 wholesale of eggs and egg products	463030	Wholesale of eggs and egg products
+46304	 wholesale of edible oils and fats of animal or vegetable origin	463040	Wholesale of edible oils and fats of animal or vegetable origin
+46305	 wholesale of meat and meat products	463050	Wholesale of meat and meat products
+46306	 wholesale of fishery products	463060	Wholesale of fishery products
+46307	 wholesale of sugar, chocolate and sugar confectionery	463070	Wholesale of sugar, chocolate and sugar confectionery
+46308	 wholesale of bakery products	463080	Wholesale of bakery products
+46309	 wholesale of beverages, tobacco and other foods	463091	Wholesale of coffee, 
+46309	 wholesale of beverages, tobacco and other foods	463092	Wholesale of  tea, 
+46309	 wholesale of beverages, tobacco and other foods	463093	Wholesale of cocoa and spices
+46309	 wholesale of beverages, tobacco and other foods	463094	Buying of wine in bulk and bottling without transformation
+46309	 wholesale of beverages, tobacco and other foods	463095	wholesale of tobacco products
+46309	 wholesale of beverages, tobacco and other foods	463096	wholesale of feed for pet animals
+46410	Wholesale of textiles, clothing and footwear	464100	Wholesale of textiles, clothing and footwear
+46490	Wholesale of other household goods	464900	Wholesale of other household goods
+46510	Wholesale of computers, computer peripheral equipment and software	465100	Wholesale of computers, computer peripheral equipment and software
+46520	Wholesale of electronic and telecommunications equipment and parts	465200	Wholesale of electronic and telecommunications equipment and parts
+46530	Wholesale of agricultural machinery, equipment and supplies	465300	Wholesale of agricultural machinery, equipment and supplies
+46590	Wholesale of other machinery and equipment	465900	Wholesale of other machinery and equipment
+46610	Wholesale of solid, liquid and gaseous fuels and related products	466100	Wholesale of solid, liquid and gaseous fuels and related products
+46620	Wholesale of metals and metal ores	466200	Wholesale of metals and metal ores
+46630	Wholesale of construction materials, hardware, plumbing and heating equipment and supplies	466300	Wholesale of construction materials, hardware, plumbing and heating equipment and supplies
+46690	Wholesale of waste and scrap and other products n.e.c.	466900	Wholesale of waste and scrap and other products n.e.c.
+46900	Non-specialized wholesale trade	469000	Non-specialized wholesale trade
+47110	Retail sale in non-specialized stores with food, beverages or tobacco predominating	471100	Retail sale in non-specialized stores with food, beverages or tobacco predominating
+47190	Other retail sale in non-specialized stores	471900	Other retail sale in non-specialized stores
+47210	Retail sale of food in specialized stores	472100	Retail sale of food in specialized stores
+47220	Retail sale of beverages in specialized stores	472200	Retail sale of beverages in specialized stores
+47230	Retail sale of tobacco products in specialized stores	472300	Retail sale of tobacco products in specialized stores
+47300	Retail sale of automotive fuel in specialized stores	473000	Retail sale of automotive fuel in specialized stores
+47410	Retail sale of computers, peripheral units, software and telecommunications equipment in specialized stores	474100	Retail sale of computers, peripheral units, software and telecommunications equipment in specialized stores
+47420	Retail sale of audio and video equipment in specialized stores	474200	Retail sale of audio and video equipment in specialized stores
+47510	Retail sale of textiles in specialized stores	475100	Retail sale of textiles in specialized stores
+47520	Retail sale of hardware, paints and glass in specialized stores	475200	Retail sale of hardware, paints and glass in specialized stores
+47530	Retail sale of carpets, rugs, wall and floor coverings in specialized stores	475300	Retail sale of carpets, rugs, wall and floor coverings in specialized stores
+47590	Retail sale of electrical household appliances, furniture, lighting equipment and other household articles in specialized stores	475900	Retail sale of electrical household appliances, furniture, lighting equipment and other household articles in specialized stores
+47610	Retail sale of books, newspapers and stationary in specialized stores	476100	Retail sale of books, newspapers and stationary in specialized stores
+47620	Retail sale of music and video recordings in specialized stores	476200	Retail sale of music and video recordings in specialized stores
+47630	Retail sale of sporting equipment in specialized stores	476300	Retail sale of sporting equipment in specialized stores
+47640	Retail sale of games and toys in specialized stores	476400	Retail sale of games and toys in specialized stores
+47710	Retail sale of clothing, footwear and leather articles in specialized stores	477100	Retail sale of clothing, footwear and leather articles in specialized stores
+47720	Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores	477200	Retail sale of pharmaceutical and medical goods, cosmetic and toilet articles in specialized stores
+47730	Other retail sale of new goods in specialized stores	477300	Other retail sale of new goods in specialized stores
+47740	Retail sale of second-hand goods	477400	Retail sale of second-hand goods
+47810	Retail sale via stalls and markets of food, beverages and tobacco products	478100	Retail sale via stalls and markets of food, beverages and tobacco products
+47820	Retail sale via stalls and markets of textiles, clothing and footwear	478200	Retail sale via stalls and markets of textiles, clothing and footwear
+47890	Retail sale via stalls and markets of other goods	478900	Retail sale via stalls and markets of other goods
+47910	Retail sale via mail order houses or via Internet	479100	Retail sale via mail order houses or via Internet
+47990	Other retail sale not in stores, stalls or markets	479900	Other retail sale not in stores, stalls or markets
+49110	Passenger rail transport, interurban	491100	Passenger rail transport, interurban
+49120	Freight rail transport	491200	Freight rail transport
+49210	Urban and suburban passenger land transport	492100	Urban and suburban passenger land transport
+49220	Other passenger land transport	492200	Other passenger land transport
+49230	Freight transport by road	492300	Freight transport by road
+49300	Transport via pipeline	493000	Transport via pipeline
+50110	Sea and coastal passenger water transport	501100	Sea and coastal passenger water transport
+50120	Sea and coastal freight water transport	501200	Sea and coastal freight water transport
+50210	Inland passenger water transport	502100	Inland passenger water transport
+50220	Inland freight water transport	502200	Inland freight water transport
+51100	Passenger air transport	511000	Passenger air transport
+51200	Freight air transport	512000	Freight air transport
+52100	Warehousing and storage	521000	Warehousing and storage
+52210	Service activities incidental to land transportation	522100	Service activities incidental to land transportation
+52220	Service activities incidental to water transportation	522200	Service activities incidental to water transportation
+52230	Service activities incidental to air transportation	522300	Service activities incidental to air transportation
+52240	Cargo handling	522400	Cargo handling
+52290	Other transportation support activities	522900	Other transportation support activities
+53100	Postal activities	531000	Postal activities
+53200	Courier activities	532000	Courier activities
+55100	Short term accommodation activities	551000	Short term accommodation activities
+55200	Camping grounds, recreational vehicle parks and trailer parks	552000	Camping grounds, recreational vehicle parks and trailer parks
+55900	Other accommodation	559000	Other accommodation
+56100	Restaurants and mobile food service activities	561000	Restaurants and mobile food service activities
+56210	Event catering	562100	Event catering
+56290	Other food service activities	562900	Other food service activities
+56300	Beverage serving activities	563000	Beverage serving activities
+58110	Book publishing	581100	Book publishing
+58120	Publishing of directories and mailing lists	581200	Publishing of directories and mailing lists
+58130	Publishing of newspapers, journals and periodicals	581300	Publishing of newspapers, journals and periodicals
+58190	Other publishing activities	581900	Other publishing activities
+58200	Software publishing	582000	Software publishing
+59110	Motion picture, video and television programme production activities	591100	Motion picture, video and television programme production activities
+59120	Motion picture, video and television programme post-production activities	591200	Motion picture, video and television programme post-production activities
+59130	Motion picture, video and television programme distribution activities	591300	Motion picture, video and television programme distribution activities
+59140	Motion picture projection activities	591400	Motion picture projection activities
+59200	Sound recording and music publishing activities	592000	Sound recording and music publishing activities
+60100	Radio broadcasting	601000	Radio broadcasting
+60200	Television programming and broadcasting activities	602000	Television programming and broadcasting activities
+61100	Wired telecommunications activities	611000	Wired telecommunications activities
+61200	Wireless telecommunications activities	612000	Wireless telecommunications activities
+61300	Satellite telecommunications activities	613000	Satellite telecommunications activities
+61900	Other telecommunications activities	619000	Other telecommunications activities
+62010	Computer programming activities	620100	Computer programming activities
+62020	Computer consultancy and computer facilities management activities	620200	Computer consultancy and computer facilities management activities
+62090	Other information technology and computer service activities	620900	Other information technology and computer service activities
+63110	Data processing, hosting and related activities	631100	Data processing, hosting and related activities
+63120	Web portals	631200	Web portals
+63910	News agency activities	639100	News agency activities
+63990	Other information service activities n.e.c.	639900	Other information service activities n.e.c.
+64110	Central banking	641100	Central banking
+64190	Other monetary intermediation	641900	Other monetary intermediation
+64200	Activities of holding companies	642000	Activities of holding companies
+64300	Trusts, funds and similar financial entities	643000	Trusts, funds and similar financial entities
+64910	Financial leasing	649100	Financial leasing
+64920	Other credit granting	649200	Other credit granting
+64990	Other financial service activities, except insurance and pension funding activities, n.e.c.	649900	Other financial service activities, except insurance and pension funding activities, n.e.c.
+65110	Life insurance	651100	Life insurance
+65120	Non-life insurance	651200	Non-life insurance
+65200	Reinsurance	652000	Reinsurance
+65300	Pension funding	653000	Pension funding
+66110	Administration of financial markets	661100	Administration of financial markets
+66120	Security and commodity contracts brokerage	661200	Security and commodity contracts brokerage
+66190	Other activities auxiliary to financial service activities	661900	Other activities auxiliary to financial service activities
+66210	Risk and damage evaluation	662100	Risk and damage evaluation
+66220	Activities of insurance agents and brokers	662200	Activities of insurance agents and brokers
+66290	Other activities auxiliary to insurance and pension funding	662900	Other activities auxiliary to insurance and pension funding
+66300	Fund management activities	663000	Fund management activities
+68101	Buying, selling, renting and operating of self-owned or leased real estate, such as:	681011	Apartment buildings and dwellings
+68101	Buying, selling, renting and operating of self-owned or leased real estate, such as:	681012	Non-residential buildings, including exhibition halls, self-storage facilities, malls and shopping centers
+68101	Buying, selling, renting and operating of self-owned or leased real estate, such as:	681013	Land
+68102	Provision of homes and furnished or unfurnished flats or apartments for more perma- nent use, typically on a monthly or annual basis	681020	Provision of homes and furnished or unfurnished flats or apartments for more perma- nent use, typically on a monthly or annual basis
+68103	Development of building projects for own operation, i.e. for renting of space in these buildings	681030	Development of building projects for own operation, i.e. for renting of space in these buildings
+68104	Subdividing real estate into lots, without land improvement	681040	Subdividing real estate into lots, without land improvement
+68105	Operation of residential mobile home sites	681050	Operation of residential mobile home sites
+68201	Activities of real estate agents and brokers	682010	Activities of real estate agents and brokers
+68202	Intermediation in buying, selling and renting of real estate on a fee or contract basis	682020	Intermediation in buying, selling and renting of real estate on a fee or contract basis
+68203	Management of real estate on a fee or contract basis	682030	Management of real estate on a fee or contract basis
+68204	Appraisal services for real estate	682040	Appraisal services for real estate
+68205	Activities of real estate escrow agents	682050	Activities of real estate escrow agents
+69100	Legal activities	691000	Legal activities
+69200	Accounting, bookkeeping and auditing activities; tax consultancy	692000	Accounting, bookkeeping and auditing activities; tax consultancy
+70100	Activities of head offices	701000	Activities of head offices
+70200	Management consultancy activities	702000	Management consultancy activities
+71100	Architectural and engineering activities and related technical consultancy	711000	Architectural and engineering activities and related technical consultancy
+71200	Technical testing and analysis	712000	Technical testing and analysis
+72100	Research and experimental development on natural sciences and engineering	721000	Research and experimental development on natural sciences and engineering
+72200	Research and experimental development on social sciences and humanities	722000	Research and experimental development on social sciences and humanities
+73100	Advertising	731000	Advertising
+73200	Market research and public opinion polling	732000	Market research and public opinion polling
+74100	Specialized design activities	741000	Specialized design activities
+74200	Photographic activities	742000	Photographic activities
+74900	Other professional, scientific and technical activities n.e.c.	749000	Other professional, scientific and technical activities n.e.c.
+75000	Veterinary activities	750000	Veterinary activities
+77100	Renting and leasing of motor vehicles	771000	Renting and leasing of motor vehicles
+77210	Renting and leasing of recreational and sports goods	772100	Renting and leasing of recreational and sports goods
+77220	Renting of video tapes and disks	772200	Renting of video tapes and disks
+77290	Renting and leasing of other personal and household goods	772900	Renting and leasing of other personal and household goods
+77300	Renting and leasing of other machinery, equipment and tangible goods	773000	Renting and leasing of other machinery, equipment and tangible goods
+77400	Leasing of intellectual property and similar products, except copyrighted works	774000	Leasing of intellectual property and similar products, except copyrighted works
+78100	Activities of employment placement agencies	781000	Activities of employment placement agencies
+78200	Temporary employment agency activities	782000	Temporary employment agency activities
+78300	Other human resources provision	783000	Other human resources provision
+79110	Travel agency activities	791100	Travel agency activities
+79120	Tour operator activities	791200	Tour operator activities
+79900	Other reservation service and related activities	799000	Other reservation service and related activities
+80100	Private security activities	801000	Private security activities
+80200	Security systems service activities	802000	Security systems service activities
+80300	Investigation activities	803000	Investigation activities
+81100	Combined facilities support activities	811000	Combined facilities support activities
+81210	General cleaning of buildings	812100	General cleaning of buildings
+81290	Other building and industrial cleaning activities	812900	Other building and industrial cleaning activities
+81300	Landscape care and maintenance service activities	813000	Landscape care and maintenance service activities
+82110	Combined office administrative service activities	821100	Combined office administrative service activities
+82190	Photocopying, document preparation and other specialized office support activities	821900	Photocopying, document preparation and other specialized office support activities
+82200	Activities of call centres	822000	Activities of call centres
+82300	Organization of conventions and trade shows	823000	Organization of conventions and trade shows
+82910	Activities of collection agencies and credit bureaus	829100	Activities of collection agencies and credit bureaus
+82920	Packaging activities	829200	Packaging activities
+82990	Other business support service activities n.e.c.	829900	Other business support service activities n.e.c.
+84110	General public administration activities	841100	General public administration activities
+84121	 Public administration of programmes aimed to increase personal well-being	841211	Health
+84121	 Public administration of programmes aimed to increase personal well-being	841212	Education
+84121	 Public administration of programmes aimed to increase personal well-being	841213	Culture
+84121	 Public administration of programmes aimed to increase personal well-being	841214	Sport
+84121	 Public administration of programmes aimed to increase personal well-being	841215	Recreation
+84121	 Public administration of programmes aimed to increase personal well-being	841216	Environment
+84121	 Public administration of programmes aimed to increase personal well-being	841217	Housing
+84121	 Public administration of programmes aimed to increase personal well-being	841218	Social services
+84122	Public administration of R&D policies and associated funds for these areas	841221	sponsoring of recreational and cultural activities
+84122	Public administration of R&D policies and associated funds for these areas	841222	Distribution of public grants to artists
+84122	Public administration of R&D policies and associated funds for these areas	841223	Administration of potable water supply programmes
+84122	Public administration of R&D policies and associated funds for these areas	841224	Administration of waste collection and disposal operations
+84122	Public administration of R&D policies and associated funds for these areas	841225	Administration of environmental protection programmes
+84122	Public administration of R&D policies and associated funds for these areas	841226	Administration of housing programmes
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841311	Agriculture
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841312	Land use
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841313	Energy and mining resources
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841314	Infrastructure
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841315	Transport
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841316	Communication
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841317	Hotels and tourism
+84131	Public administration and regulation, including subsidy allocation, for different economic sectors:	841318	Wholesale and retail trade
+84132	Administration of R&D policies and associated funds to improve economic performance	841320	Administration of R&D policies and associated funds to improve economic performance
+84133	 Administration of general labour affairs	841330	Administration of general labour affairs
+84134	 Implementation of regional development policy measures, e.g. to reduce unemploy- ment	841340	Implementation of regional development policy measures, e.g. to reduce unemploy- ment
+84210	Foreign affairs	842100	Foreign affairs
+84220	Defence activities	842200	Defence activities
+84230	Public order and safety activities	842300	Public order and safety activities
+84300	Compulsory social security activities	843000	Compulsory social security activities
+85100	Pre-primary and primary education	851000	Pre-primary and primary education
+85210	General secondary education	852100	General secondary education
+85220	Technical and vocational secondary education	852200	Technical and vocational secondary education
+85300	Higher education	853000	Higher education
+85410	Sports and recreation education	854100	Sports and recreation education
+85420	Cultural education	854200	Cultural education
+85490	Other education n.e.c.	854900	Other education n.e.c.
+85500	Educational support activities	855000	Educational support activities
+86100	Hospital activities	861000	Hospital activities
+86200	Medical and dental practice activities	862000	Medical and dental practice activities
+86900	Other human health activities	869000	Other human health activities
+87100	Residential nursing care facilities	871000	Residential nursing care facilities
+87200	Residential care activities for mental retardation, mental health and substance abuse	872000	Residential care activities for mental retardation, mental health and substance abuse
+87300	Residential care activities for the elderly and disabled	873000	Residential care activities for the elderly and disabled
+87900	Other residential care activities	879000	Other residential care activities
+88100	Social work activities without accommodation for the elderly and disabled	881000	Social work activities without accommodation for the elderly and disabled
+88900	Other social work activities without accommodation	889000	Other social work activities without accommodation
+90000	Creative, arts and entertainment activities	900000	Creative, arts and entertainment activities
+91010	Library and archives activities	910100	Library and archives activities
+91021	Operation of museums of all kinds	910210	Operation of museums of all kinds
+91022	Operation of historical sites and buildings	910220	Operation of historical sites and buildings
+91030	Botanical and zoological gardens and nature reserves activities	910300	Botanical and zoological gardens and nature reserves activities
+92000	Gambling and betting activities	920000	Gambling and betting activities
+93110	Operation of sports facilities	931100	Operation of sports facilities
+93120	Activities of sports clubs	931200	Activities of sports clubs
+93190	Other sports activities	931900	Other sports activities
+93210	Activities of amusement parks and theme parks	932100	Activities of amusement parks and theme parks
+93290	Other amusement and recreation activities n.e.c.	932900	Other amusement and recreation activities n.e.c.
+94110	Activities of business and employers membership organizations	941100	Activities of business and employers membership organizations
+94120	Activities of professional membership organizations	941200	Activities of professional membership organizations
+94200	Activities of trade unions	942000	Activities of trade unions
+94910	Activities of religious organizations	949100	Activities of religious organizations
+94920	Activities of political organizations	949200	Activities of political organizations
+94990	Activities of other membership organizations n.e.c.	949900	Activities of other membership organizations n.e.c.
+95110	Repair of computers and peripheral equipment	951100	Repair of computers and peripheral equipment
+95120	Repair of communication equipment	951200	Repair of communication equipment
+95210	Repair of consumer electronics	952100	Repair of consumer electronics
+95220	Repair of household appliances and home and garden equipment	952200	Repair of household appliances and home and garden equipment
+95230	Repair of footwear and leather goods	952300	Repair of footwear and leather goods
+95240	Repair of furniture and home furnishings	952400	Repair of furniture and home furnishings
+95290	Repair of other personal and household goods	952900	Repair of other personal and household goods
+96010	Washing and (dry-) cleaning of textile and fur products	960100	Washing and (dry-) cleaning of textile and fur products
+96020	Hairdressing and other beauty treatment	960200	Hairdressing and other beauty treatment
+96030	Funeral and related activities	960300	Funeral and related activities
+96090	Other personal service activities n.e.c.	960900	Other personal service activities n.e.c.
+97000	Activities of households as employers of domestic personnel	970000	Activities of households as employers of domestic personnel
+98100	Undifferentiated goods-producing activities of private households for own use	981000	Undifferentiated goods-producing activities of private households for own use
+98200	Undifferentiated service-producing activities of private households for own use	982000	Undifferentiated service-producing activities of private households for own use
+99000	Activities of extraterritorial organizations and bodies	990000	Activities of extraterritorial organizations and bodies
